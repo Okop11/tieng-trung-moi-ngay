@@ -22626,6 +22626,454 @@ null,
 ]
 },
 {
+"n": 21,
+"han": "温",
+"title": [
+"第三次复习",
+"Dì-sān cì fùxí",
+"Ôn tập bài 15 đến bài 20"
+],
+"topic": "Ôn tập, kiểm tra",
+"test": [
+{
+"q": [
+"他换了工作，每个月的＿＿比以前高。",
+"Tā huàn le gōngzuò, měi ge yuè de ＿＿ bǐ yǐqián gāo.",
+"Anh ấy đổi việc, ＿＿ mỗi tháng cao hơn trước."
+],
+"o": [
+[
+"温度",
+"wēndù",
+"nhiệt độ"
+],
+[
+"收入",
+"shōurù",
+"thu nhập"
+],
+[
+"密码",
+"mìmǎ",
+"mật khẩu"
+]
+],
+"a": 1
+},
+{
+"q": [
+"我刚搬到北方，还不＿＿这里的天气。",
+"Wǒ gāng bān dào běifāng, hái bù ＿＿ zhèlǐ de tiānqì.",
+"Tôi vừa chuyển lên miền Bắc, còn chưa ＿＿ thời tiết ở đây."
+],
+"o": [
+[
+"适应",
+"shìyìng",
+"thích nghi"
+],
+[
+"参观",
+"cānguān",
+"tham quan"
+],
+[
+"申请",
+"shēnqǐng",
+"xin, đăng ký xin"
+]
+],
+"a": 0
+},
+{
+"q": [
+"孩子做得好，父母应该＿＿他。",
+"Háizi zuò de hǎo, fùmǔ yīnggāi ＿＿ tā.",
+"Con làm tốt thì bố mẹ nên ＿＿ con."
+],
+"o": [
+[
+"批评",
+"pīpíng",
+"phê bình"
+],
+[
+"填写",
+"tiánxiě",
+"điền"
+],
+[
+"表扬",
+"biǎoyáng",
+"khen ngợi"
+]
+],
+"a": 2
+},
+{
+"q": [
+"姐姐的＿＿很好，大家都喜欢她。",
+"Jiějie de ＿＿ hěn hǎo, dàjiā dōu xǐhuan tā.",
+"＿＿ của chị gái rất tốt, ai cũng quý chị."
+],
+"o": [
+[
+"气候",
+"qìhòu",
+"khí hậu"
+],
+[
+"性格",
+"xìnggé",
+"tính cách"
+],
+[
+"世纪",
+"shìjì",
+"thế kỷ"
+]
+],
+"a": 1
+},
+{
+"q": [
+"他学习很努力，拿到了＿＿。",
+"Tā xuéxí hěn nǔlì, nádào le ＿＿.",
+"Cậu ấy học rất chăm, đã nhận được ＿＿."
+],
+"o": [
+[
+"奖学金",
+"jiǎngxuéjīn",
+"học bổng"
+],
+[
+"互联网",
+"hùliánwǎng",
+"Internet"
+],
+[
+"森林",
+"sēnlín",
+"rừng"
+]
+],
+"a": 0
+},
+{
+"q": [
+"我忘了手机的＿＿，打不开了。",
+"Wǒ wàng le shǒujī de ＿＿, dǎ bù kāi le.",
+"Tôi quên ＿＿ điện thoại, không mở được nữa."
+],
+"o": [
+[
+"专业",
+"zhuānyè",
+"chuyên ngành"
+],
+[
+"植物",
+"zhíwù",
+"thực vật"
+],
+[
+"密码",
+"mìmǎ",
+"mật khẩu"
+]
+],
+"a": 2
+},
+{
+"q": [
+"学生们下午去＿＿博物馆。",
+"Xuéshengmen xiàwǔ qù ＿＿ bówùguǎn.",
+"Buổi chiều học sinh đi ＿＿ bảo tàng."
+],
+"o": [
+[
+"参观",
+"cānguān",
+"tham quan"
+],
+[
+"改变",
+"gǎibiàn",
+"thay đổi"
+],
+[
+"理解",
+"lǐjiě",
+"hiểu, thông cảm"
+]
+],
+"a": 0
+},
+{
+"q": [
+"这个城市给我留下了很深的＿＿。",
+"Zhège chéngshì gěi wǒ liúxià le hěn shēn de ＿＿.",
+"Thành phố này để lại cho tôi ＿＿ rất sâu sắc."
+],
+"o": [
+[
+"收入",
+"shōurù",
+"thu nhập"
+],
+[
+"消息",
+"xiāoxi",
+"tin, tin tức"
+],
+[
+"印象",
+"yìnxiàng",
+"ấn tượng"
+]
+],
+"a": 2
+},
+{
+"q": [
+"今天的＿＿只有五度，多穿点儿衣服。",
+"Jīntiān de ＿＿ zhǐ yǒu wǔ dù, duō chuān diǎnr yīfu.",
+"＿＿ hôm nay chỉ có năm độ, mặc thêm áo vào."
+],
+"o": [
+[
+"性格",
+"xìnggé",
+"tính cách"
+],
+[
+"温度",
+"wēndù",
+"nhiệt độ"
+],
+[
+"作品",
+"zuòpǐn",
+"tác phẩm"
+]
+],
+"a": 1
+},
+{
+"q": [
+"网上的＿＿不一定都是真的。",
+"Wǎngshang de ＿＿ bù yīdìng dōu shì zhēn de.",
+"＿＿ trên mạng chưa chắc đều là thật."
+],
+"o": [
+[
+"消息",
+"xiāoxi",
+"tin, tin tức"
+],
+[
+"教授",
+"jiàoshòu",
+"giáo sư"
+],
+[
+"地球",
+"dìqiú",
+"trái đất"
+]
+],
+"a": 0
+}
+],
+"gtest": [
+{
+"q": [
+"＿＿天气不好，因此飞机不能起飞。",
+"＿＿ tiānqì bù hǎo, yīncǐ fēijī bù néng qǐfēi.",
+"＿＿ thời tiết xấu nên máy bay không thể cất cánh."
+],
+"o": [
+[
+"由于",
+"yóuyú",
+"do, bởi vì"
+],
+[
+"既然",
+"jìrán",
+"đã … thì"
+],
+[
+"通过",
+"tōngguò",
+"thông qua, nhờ"
+]
+],
+"a": 0
+},
+{
+"q": [
+"＿＿你已经决定了，我就支持你。",
+"＿＿ nǐ yǐjīng juédìng le, wǒ jiù zhīchí nǐ.",
+"＿＿ bạn quyết định rồi thì tôi ủng hộ bạn."
+],
+"o": [
+[
+"甚至",
+"shènzhì",
+"thậm chí"
+],
+[
+"否则",
+"fǒuzé",
+"nếu không thì"
+],
+[
+"既然",
+"jìrán",
+"đã … thì"
+]
+],
+"a": 2
+},
+{
+"q": [
+"你要带伞，＿＿会感冒。",
+"Nǐ yào dài sǎn, ＿＿ huì gǎnmào.",
+"Bạn phải mang ô, ＿＿ sẽ bị cảm."
+],
+"o": [
+[
+"因此",
+"yīncǐ",
+"do đó"
+],
+[
+"否则",
+"fǒuzé",
+"nếu không thì"
+],
+[
+"甚至",
+"shènzhì",
+"thậm chí"
+]
+],
+"a": 1
+},
+{
+"q": [
+"他太忙了，＿＿没有时间吃饭。",
+"Tā tài máng le, ＿＿ méiyǒu shíjiān chī fàn.",
+"Anh ấy bận quá, ＿＿ không có thời gian ăn cơm."
+],
+"o": [
+[
+"甚至",
+"shènzhì",
+"thậm chí"
+],
+[
+"否则",
+"fǒuzé",
+"nếu không thì"
+],
+[
+"由于",
+"yóuyú",
+"do, bởi vì"
+]
+],
+"a": 0
+},
+{
+"q": [
+"＿＿看电影，我学会了很多新词。",
+"＿＿ kàn diànyǐng, wǒ xuéhuì le hěn duō xīn cí.",
+"＿＿ xem phim, tôi học được nhiều từ mới."
+],
+"o": [
+[
+"既然",
+"jìrán",
+"đã … thì"
+],
+[
+"通过",
+"tōngguò",
+"thông qua, nhờ"
+],
+[
+"不得不",
+"bùdébù",
+"đành phải, buộc phải"
+]
+],
+"a": 1
+},
+{
+"q": [
+"没有公共汽车了，我们＿＿走路回家。",
+"Méiyǒu gōnggòng qìchē le, wǒmen ＿＿ zǒulù huí jiā.",
+"Hết xe buýt rồi, chúng tôi ＿＿ đi bộ về nhà."
+],
+"o": [
+[
+"因此",
+"yīncǐ",
+"do đó"
+],
+[
+"通过",
+"tōngguò",
+"thông qua, nhờ"
+],
+[
+"不得不",
+"bùdébù",
+"đành phải, buộc phải"
+]
+],
+"a": 2
+}
+],
+"essay": "Viết đoạn văn 80–100 chữ kể về một thay đổi lớn trong cuộc sống của bạn. Dùng ít nhất 4 từ và 2 mẫu câu của bài 15 đến bài 20.",
+"write": [
+[
+"由于工作的关系，去年我搬到了大城市。",
+"Yóuyú gōngzuò de guānxi, qùnián wǒ bān dào le dà chéngshì.",
+"Do công việc, năm ngoái tôi chuyển lên thành phố lớn."
+],
+[
+"刚开始，我很不适应，甚至想回老家。",
+"Gāng kāishǐ, wǒ hěn bù shìyìng, shènzhì xiǎng huí lǎojiā.",
+"Lúc đầu tôi rất không quen, thậm chí muốn về quê."
+],
+[
+"父母很理解我，常常给我打电话。",
+"Fùmǔ hěn lǐjiě wǒ, chángcháng gěi wǒ dǎ diànhuà.",
+"Bố mẹ rất hiểu tôi, thường gọi điện cho tôi."
+],
+[
+"妈妈说：“既然去了，就要继续努力。”",
+"Māma shuō: “Jìrán qù le, jiù yào jìxù nǔlì.”",
+"Mẹ nói: “Đã đi rồi thì phải tiếp tục cố gắng.”"
+],
+[
+"周末，我去参观博物馆，通过这些活动认识了新朋友。",
+"Zhōumò, wǒ qù cānguān bówùguǎn, tōngguò zhèxiē huódòng rènshi le xīn péngyou.",
+"Cuối tuần tôi đi tham quan bảo tàng, qua những hoạt động này quen được bạn mới."
+],
+[
+"现在，我的收入高了，生活也更丰富了。",
+"Xiànzài, wǒ de shōurù gāo le, shēnghuó yě gèng fēngfù le.",
+"Bây giờ thu nhập của tôi cao hơn, cuộc sống cũng phong phú hơn."
+]
+],
+"lv": 4
+},
+{
 "n": 501,
 "han": "压",
 "title": [

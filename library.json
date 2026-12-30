@@ -1,5 +1,96 @@
 [
 {
+"id": "ngam-chim-thanh-do",
+"kind": "Thời sự",
+"l": "28/12/2026",
+"title": [
+"三个小时能看到多少种鸟？",
+"Sān ge xiǎoshí néng kàndào duōshao zhǒng niǎo?",
+"Ba tiếng thấy được bao nhiêu loài chim?"
+],
+"src": [
+"Phong Diện Tân Văn, Sohu đăng lại",
+"https://www.sohu.com/a/1120914433_120952561"
+],
+"s": [
+[
+"十二月二十七日，成都举行了一场看鸟的比赛。",
+"Shí'èryuè èrshíqī rì, Chéngdū jǔxíng le yī chǎng kàn niǎo de bǐsài.",
+"Ngày 27 tháng 12, Thành Đô tổ chức một cuộc thi ngắm chim."
+],
+[
+"比赛在兴隆湖，从早上八点半到十一点半，一共三个小时。",
+"Bǐsài zài Xīnglóng Hú, cóng zǎoshang bā diǎn bàn dào shíyī diǎn bàn, yīgòng sān ge xiǎoshí.",
+"Cuộc thi ở hồ Hưng Long, từ 8 giờ rưỡi đến 11 giờ rưỡi sáng, tổng cộng ba tiếng."
+],
+[
+"参加比赛的有一百一十四个人，他们分成八十个队。",
+"Cānjiā bǐsài de yǒu yībǎi yīshísì ge rén, tāmen fēnchéng bāshí ge duì.",
+"Có 114 người dự thi, chia thành 80 đội."
+],
+[
+"最后，大家一共找到了九十一种鸟。",
+"Zuìhòu, dàjiā yīgòng zhǎodào le jiǔshíyī zhǒng niǎo.",
+"Cuối cùng, mọi người tìm được tổng cộng 91 loài chim."
+],
+[
+"那天，湖上大约有六千只水鸟。",
+"Nà tiān, hú shang dàyuē yǒu liùqiān zhī shuǐniǎo.",
+"Hôm đó, trên hồ có khoảng 6.000 con chim nước."
+],
+[
+"这样的比赛，成都已经举行了十二次。",
+"Zhèyàng de bǐsài, Chéngdū yǐjīng jǔxíng le shí'èr cì.",
+"Cuộc thi như thế này, Thành Đô đã tổ chức mười hai lần."
+]
+],
+"extra": [
+[
+"成都",
+"Chéngdū",
+"Thành Đô"
+],
+[
+"湖",
+"hú",
+"hồ"
+],
+[
+"水鸟",
+"shuǐniǎo",
+"chim nước"
+]
+],
+"q": [
+{
+"q": [
+"大家一共找到了多少种鸟？",
+"Dàjiā yīgòng zhǎodào le duōshao zhǒng niǎo?",
+"Mọi người tìm được bao nhiêu loài chim?"
+],
+"o": [
+[
+"八十种",
+"bāshí zhǒng",
+"80 loài"
+],
+[
+"九十一种",
+"jiǔshíyī zhǒng",
+"91 loài"
+],
+[
+"一百一十四种",
+"yībǎi yīshísì zhǒng",
+"114 loài"
+]
+],
+"a": 1
+}
+],
+"lv": 4
+},
+{
 "id": "tet-duong-2027",
 "kind": "Thời sự",
 "l": "28/12/2026",
