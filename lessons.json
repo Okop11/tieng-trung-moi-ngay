@@ -23074,6 +23074,424 @@ null,
 "lv": 4
 },
 {
+"n": 22,
+"han": "情",
+"title": [
+"别让坏心情影响你",
+"Bié ràng huài xīnqíng yǐngxiǎng nǐ",
+"Đừng để tâm trạng xấu ảnh hưởng bạn"
+],
+"topic": "Cảm xúc",
+"review": [
+[
+"压力",
+"yālì",
+"áp lực"
+],
+[
+"误会",
+"wùhuì",
+"hiểu lầm"
+],
+[
+"道歉",
+"dàoqiàn",
+"xin lỗi"
+],
+[
+"理解",
+"lǐjiě",
+"hiểu, thông cảm"
+],
+[
+"性格",
+"xìnggé",
+"tính cách"
+]
+],
+"words": [
+{
+"h": "心情",
+"p": "xīnqíng",
+"t": "danh từ",
+"v": "tâm trạng",
+"l": 4,
+"ex": [
+"今天天气好，我的心情也很好。",
+"Jīntiān tiānqì hǎo, wǒ de xīnqíng yě hěn hǎo.",
+"Hôm nay trời đẹp, tâm trạng tôi cũng rất tốt."
+]
+},
+{
+"h": "脾气",
+"p": "píqi",
+"t": "danh từ",
+"v": "tính nóng, tính khí",
+"l": 4,
+"ex": [
+"爷爷的脾气很好，从来不生气。",
+"Yéye de píqi hěn hǎo, cónglái bù shēngqì.",
+"Tính ông rất hiền, chưa bao giờ nổi giận."
+]
+},
+{
+"h": "冷静",
+"p": "lěngjìng",
+"t": "tính từ",
+"v": "bình tĩnh",
+"l": 4,
+"ex": [
+"遇到问题的时候，要冷静一点儿。",
+"Yùdào wèntí de shíhou, yào lěngjìng yīdiǎnr.",
+"Khi gặp vấn đề, cần bình tĩnh một chút."
+]
+},
+{
+"h": "伤心",
+"p": "shāngxīn",
+"t": "tính từ",
+"v": "đau lòng",
+"l": 4,
+"ex": [
+"小狗不见了，妹妹很伤心。",
+"Xiǎo gǒu bù jiàn le, mèimei hěn shāngxīn.",
+"Chú chó con đi mất, em gái rất đau lòng."
+]
+},
+{
+"h": "幽默",
+"p": "yōumò",
+"t": "tính từ",
+"v": "hài hước",
+"l": 4,
+"ex": [
+"我们老师很幽默，大家都喜欢他。",
+"Wǒmen lǎoshī hěn yōumò, dàjiā dōu xǐhuan tā.",
+"Thầy giáo chúng tôi rất hài hước, ai cũng thích thầy."
+]
+},
+{
+"h": "于是",
+"p": "yúshì",
+"t": "liên từ",
+"v": "thế là",
+"l": 4,
+"ex": [
+"外面下雨了，于是我们没去公园。",
+"Wàimian xiàyǔ le, yúshì wǒmen méi qù gōngyuán.",
+"Bên ngoài trời mưa, thế là chúng tôi không đi công viên."
+]
+},
+{
+"h": "相信",
+"p": "xiāngxìn",
+"t": "động từ",
+"v": "tin tưởng",
+"l": 3,
+"ex": [
+"我相信你能做好这件事。",
+"Wǒ xiāngxìn nǐ néng zuòhǎo zhè jiàn shì.",
+"Tôi tin bạn có thể làm tốt việc này."
+]
+}
+],
+"gram": {
+"name": [
+"……，于是……",
+"…, yúshì …",
+"…, thế là …"
+],
+"form": "Việc xảy ra trước, 于是 + (chủ ngữ) + việc xảy ra sau",
+"why": "Việc sau xảy ra tiếp ngay sau việc trước, và thường là do việc trước mà có. Hay dùng khi kể chuyện.",
+"note": "因此 và 所以 nhấn mạnh kết quả, 于是 nhấn mạnh trình tự “xảy ra việc này, thế là làm việc kia”. 于是 không đi cặp với 因为, và thường không dùng cho việc chưa xảy ra.",
+"ex": [
+[
+"我饿了，于是去厨房做了一碗面。",
+"Wǒ è le, yúshì qù chúfáng zuò le yī wǎn miàn.",
+"Tôi đói, thế là vào bếp nấu một bát mì."
+],
+[
+"他听不懂，于是又问了一遍。",
+"Tā tīng bù dǒng, yúshì yòu wèn le yī biàn.",
+"Anh ấy nghe không hiểu, thế là hỏi lại một lần nữa."
+],
+[
+"公共汽车一直没来，于是我们走路回家了。",
+"Gōnggòng qìchē yīzhí méi lái, yúshì wǒmen zǒulù huí jiā le.",
+"Xe buýt mãi không đến, thế là chúng tôi đi bộ về nhà."
+]
+]
+},
+"read": [
+[
+"小林最近工作压力很大，常常发脾气。",
+"Xiǎo Lín zuìjìn gōngzuò yālì hěn dà, chángcháng fā píqi.",
+"Dạo này Tiểu Lâm áp lực công việc rất lớn, hay nổi nóng."
+],
+[
+"昨天，因为一件小事，她对妈妈大声说话，妈妈很伤心。",
+"Zuótiān, yīnwèi yī jiàn xiǎoshì, tā duì māma dàshēng shuōhuà, māma hěn shāngxīn.",
+"Hôm qua, vì một chuyện nhỏ, cô ấy lớn tiếng với mẹ, mẹ rất đau lòng."
+],
+[
+"小林后来冷静了，心里很难受，于是给一个朋友打电话。",
+"Xiǎo Lín hòulái lěngjìng le, xīnli hěn nánshòu, yúshì gěi yī ge péngyou dǎ diànhuà.",
+"Sau đó Tiểu Lâm bình tĩnh lại, trong lòng rất khó chịu, thế là gọi điện cho một người bạn."
+],
+[
+"朋友很幽默，他说：“坏心情像雨天，不会天天都有。”",
+"Péngyou hěn yōumò, tā shuō: “Huài xīnqíng xiàng yǔtiān, bù huì tiāntiān dōu yǒu.”",
+"Người bạn rất hài hước, anh ấy nói: “Tâm trạng xấu giống ngày mưa, không phải ngày nào cũng có.”"
+],
+[
+"小林笑了，她先向妈妈道歉，然后跟妈妈一起做晚饭。",
+"Xiǎo Lín xiào le, tā xiān xiàng māma dàoqiàn, ránhòu gēn māma yīqǐ zuò wǎnfàn.",
+"Tiểu Lâm bật cười, cô ấy xin lỗi mẹ trước, rồi cùng mẹ nấu bữa tối."
+],
+[
+"妈妈说：“没关系，我相信明天会更好。”",
+"Māma shuō: “Méi guānxi, wǒ xiāngxìn míngtiān huì gèng hǎo.”",
+"Mẹ nói: “Không sao, mẹ tin ngày mai sẽ tốt hơn.”"
+]
+],
+"extra": [
+[
+"发脾气",
+"fā píqi",
+"nổi nóng"
+],
+[
+"雨天",
+"yǔtiān",
+"ngày mưa"
+]
+],
+"qs": [
+{
+"q": [
+"妈妈为什么很伤心？",
+"Māma wèishénme hěn shāngxīn?",
+"Vì sao mẹ rất đau lòng?"
+],
+"o": [
+[
+"因为她工作很累。",
+"Yīnwèi tā gōngzuò hěn lèi.",
+"Vì mẹ làm việc rất mệt."
+],
+[
+"因为小林对她大声说话。",
+"Yīnwèi Xiǎo Lín duì tā dàshēng shuōhuà.",
+"Vì Tiểu Lâm lớn tiếng với mẹ."
+],
+[
+"因为昨天下雨了。",
+"Yīnwèi zuótiān xiàyǔ le.",
+"Vì hôm qua trời mưa."
+]
+],
+"a": 1
+},
+{
+"q": [
+"给朋友打电话以后，小林先做了什么？",
+"Gěi péngyou dǎ diànhuà yǐhòu, Xiǎo Lín xiān zuò le shénme?",
+"Sau khi gọi cho bạn, Tiểu Lâm làm gì trước?"
+],
+"o": [
+[
+"向妈妈道歉。",
+"Xiàng māma dàoqiàn.",
+"Xin lỗi mẹ."
+],
+[
+"做晚饭。",
+"Zuò wǎnfàn.",
+"Nấu bữa tối."
+],
+[
+"去公司上班。",
+"Qù gōngsī shàngbān.",
+"Đến công ty làm việc."
+]
+],
+"a": 0
+}
+],
+"fill": [
+{
+"q": [
+"别着急，先＿＿下来，再想办法。",
+"Bié zháojí, xiān ＿＿ xiàlái, zài xiǎng bànfǎ.",
+"Đừng sốt ruột, hãy ＿＿ lại trước rồi nghĩ cách."
+],
+"o": [
+[
+"幽默",
+"yōumò",
+"hài hước"
+],
+[
+"冷静",
+"lěngjìng",
+"bình tĩnh"
+],
+[
+"伤心",
+"shāngxīn",
+"đau lòng"
+]
+],
+"a": 1
+},
+{
+"q": [
+"他说话很＿＿，大家听了都笑。",
+"Tā shuōhuà hěn ＿＿, dàjiā tīng le dōu xiào.",
+"Anh ấy nói chuyện rất ＿＿, ai nghe cũng cười."
+],
+"o": [
+[
+"幽默",
+"yōumò",
+"hài hước"
+],
+[
+"伤心",
+"shāngxīn",
+"đau lòng"
+],
+[
+"冷静",
+"lěngjìng",
+"bình tĩnh"
+]
+],
+"a": 0
+},
+{
+"q": [
+"听音乐以后，我的＿＿好多了。",
+"Tīng yīnyuè yǐhòu, wǒ de ＿＿ hǎo duō le.",
+"Nghe nhạc xong, ＿＿ của tôi tốt hơn nhiều."
+],
+"o": [
+[
+"脾气",
+"píqi",
+"tính nóng, tính khí"
+],
+[
+"于是",
+"yúshì",
+"thế là"
+],
+[
+"心情",
+"xīnqíng",
+"tâm trạng"
+]
+],
+"a": 2
+}
+],
+"trans": [
+[
+"我累了，于是早早地睡觉了。",
+"Wǒ lèi le, yúshì zǎozǎo de shuìjiào le.",
+"Tôi mệt, thế là đi ngủ thật sớm."
+],
+[
+"他的脾气不好，但是对孩子很好。",
+"Tā de píqi bù hǎo, dànshì duì háizi hěn hǎo.",
+"Tính anh ấy nóng nhưng đối với trẻ con rất tốt."
+],
+[
+"我相信你说的话。",
+"Wǒ xiāngxìn nǐ shuō de huà.",
+"Tôi tin lời bạn nói."
+]
+],
+"cloze": {
+"p": [
+[
+"心情不好的时候，你会做什么？",
+"Xīnqíng bù hǎo de shíhou, nǐ huì zuò shénme?",
+"Khi tâm trạng không tốt, bạn sẽ làm gì?"
+],
+null,
+[
+"走半个小时，我就慢慢冷静了。",
+"Zǒu bàn ge xiǎoshí, wǒ jiù mànmàn lěngjìng le.",
+"Đi nửa tiếng là tôi dần bình tĩnh lại."
+],
+null,
+[
+"说完以后，我觉得轻松多了。",
+"Shuōwán yǐhòu, wǒ juéde qīngsōng duō le.",
+"Nói xong, tôi thấy nhẹ nhõm hơn nhiều."
+]
+],
+"o": [
+[
+"我常常一个人去公园走路。",
+"Wǒ chángcháng yī ge rén qù gōngyuán zǒulù.",
+"Tôi thường một mình ra công viên đi bộ."
+],
+[
+"有时候，我也会给好朋友打电话，说说心里话。",
+"Yǒu shíhou, wǒ yě huì gěi hǎo péngyou dǎ diànhuà, shuōshuo xīnli huà.",
+"Đôi khi tôi cũng gọi cho bạn thân, nói những lời trong lòng."
+],
+[
+"这家商店今天不开门。",
+"Zhè jiā shāngdiàn jīntiān bù kāimén.",
+"Cửa hàng này hôm nay không mở cửa."
+]
+],
+"a": [
+0,
+1
+]
+},
+"speak": [
+[
+"小林压力很大，对妈妈发了脾气。",
+"Xiǎo Lín yālì hěn dà, duì māma fā le píqi.",
+"Tiểu Lâm áp lực rất lớn, đã nổi nóng với mẹ."
+],
+[
+"她心里很难受，于是给朋友打电话。",
+"Tā xīnli hěn nánshòu, yúshì gěi péngyou dǎ diànhuà.",
+"Trong lòng cô ấy rất khó chịu, thế là gọi điện cho bạn."
+],
+[
+"后来她向妈妈道歉，她们一起做了晚饭。",
+"Hòulái tā xiàng māma dàoqiàn, tāmen yīqǐ zuò le wǎnfàn.",
+"Sau đó cô ấy xin lỗi mẹ, hai mẹ con cùng nấu bữa tối."
+]
+],
+"write": [
+[
+"昨天我的心情不太好。",
+"Zuótiān wǒ de xīnqíng bù tài hǎo.",
+"Hôm qua tâm trạng tôi không tốt lắm."
+],
+[
+"我不想发脾气，于是一个人去公园跑步。",
+"Wǒ bù xiǎng fā píqi, yúshì yī ge rén qù gōngyuán pǎobù.",
+"Tôi không muốn nổi nóng, thế là một mình ra công viên chạy bộ."
+],
+[
+"跑完以后，我冷静多了，也不伤心了。",
+"Pǎowán yǐhòu, wǒ lěngjìng duō le, yě bù shāngxīn le.",
+"Chạy xong, tôi bình tĩnh hơn nhiều, cũng không còn buồn nữa."
+]
+],
+"task": "Viết 3 câu về một lần tâm trạng bạn không tốt và cách bạn vui trở lại, có ít nhất một câu dùng 于是.",
+"lv": 4
+},
+{
 "n": 501,
 "han": "压",
 "title": [

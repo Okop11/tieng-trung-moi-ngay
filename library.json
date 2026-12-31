@@ -1,5 +1,96 @@
 [
 {
+"id": "bao-tang-dem-giao-thua",
+"kind": "Thời sự",
+"l": "31/12/2026",
+"title": [
+"新年前一天，博物馆晚上也开门",
+"Xīnnián qián yī tiān, bówùguǎn wǎnshang yě kāimén",
+"Đêm trước năm mới, bảo tàng mở cửa cả buổi tối"
+],
+"src": [
+"Tân Kinh báo, Thiên Long đăng lại",
+"https://beijing.qianlong.com/2026/1231/8769716.shtml"
+],
+"s": [
+[
+"十二月三十一日晚上，北京有几家博物馆关门比平时晚。",
+"Shí'èryuè sānshíyī rì wǎnshang, Běijīng yǒu jǐ jiā bówùguǎn guānmén bǐ píngshí wǎn.",
+"Tối 31 tháng 12, ở Bắc Kinh có vài bảo tàng đóng cửa muộn hơn ngày thường."
+],
+[
+"首都博物馆开到晚上十点，还有人给大家讲解。",
+"Shǒudū Bówùguǎn kāi dào wǎnshang shí diǎn, hái yǒu rén gěi dàjiā jiǎngjiě.",
+"Bảo tàng Thủ đô mở đến 10 giờ tối, còn có người thuyết minh cho mọi người."
+],
+[
+"智化寺开到晚上九点，游客可以在那里听音乐。",
+"Zhìhuà Sì kāi dào wǎnshang jiǔ diǎn, yóukè kěyǐ zài nàlǐ tīng yīnyuè.",
+"Chùa Trí Hóa mở đến 9 giờ tối, du khách có thể nghe nhạc ở đó."
+],
+[
+"新年到来的时候，大钟寺的大钟要响一百零八下。",
+"Xīnnián dàolái de shíhou, Dàzhōng Sì de dà zhōng yào xiǎng yībǎi líng bā xià.",
+"Khi năm mới đến, quả chuông lớn ở chùa Đại Chung sẽ vang 108 tiếng."
+],
+[
+"同时，八达岭长城上也有人打鼓。",
+"Tóngshí, Bādálǐng Chángchéng shang yě yǒu rén dǎgǔ.",
+"Cùng lúc đó, trên Vạn Lý Trường Thành đoạn Bát Đạt Lĩnh cũng có người đánh trống."
+],
+[
+"一月一日，万寿寺还教大家做新年历。",
+"Yīyuè yī rì, Wànshòu Sì hái jiāo dàjiā zuò xīnnián lì.",
+"Ngày 1 tháng 1, chùa Vạn Thọ còn dạy mọi người làm lịch năm mới."
+]
+],
+"extra": [
+[
+"讲解",
+"jiǎngjiě",
+"thuyết minh"
+],
+[
+"钟",
+"zhōng",
+"cái chuông"
+],
+[
+"打鼓",
+"dǎgǔ",
+"đánh trống"
+]
+],
+"q": [
+{
+"q": [
+"大钟寺的大钟要响多少下？",
+"Dàzhōng Sì de dà zhōng yào xiǎng duōshao xià?",
+"Chuông lớn ở chùa Đại Chung sẽ vang bao nhiêu tiếng?"
+],
+"o": [
+[
+"九下",
+"jiǔ xià",
+"9 tiếng"
+],
+[
+"三十一下",
+"sānshíyī xià",
+"31 tiếng"
+],
+[
+"一百零八下",
+"yībǎi líng bā xià",
+"108 tiếng"
+]
+],
+"a": 2
+}
+],
+"lv": 4
+},
+{
 "id": "ngam-chim-thanh-do",
 "kind": "Thời sự",
 "l": "28/12/2026",
