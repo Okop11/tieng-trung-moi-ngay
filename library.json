@@ -1,5 +1,101 @@
 [
 {
+"id": "binh-minh-truong-thanh",
+"kind": "Thời sự",
+"l": "30/12/2026",
+"title": [
+"在长城上看新年的第一个日出",
+"Zài Chángchéng shang kàn xīnnián de dì-yī ge rìchū",
+"Ngắm bình minh đầu năm trên Vạn Lý Trường Thành"
+],
+"src": [
+"Bắc Kinh Hoài Nhu, Tân Kinh báo đăng lại",
+"https://www.bjnews.com.cn/detail/1798608123019345.html"
+],
+"s": [
+[
+"很多人想在长城上看新年的第一个日出。",
+"Hěn duō rén xiǎng zài Chángchéng shang kàn xīnnián de dì-yī ge rìchū.",
+"Nhiều người muốn ngắm bình minh đầu tiên của năm mới trên Vạn Lý Trường Thành."
+],
+[
+"所以，北京的慕田峪长城一月一日早上五点就开门。",
+"Suǒyǐ, Běijīng de Mùtiányù Chángchéng yīyuè yī rì zǎoshang wǔ diǎn jiù kāimén.",
+"Vì vậy, Trường Thành Mộ Điền Dục ở Bắc Kinh mở cửa từ 5 giờ sáng ngày 1 tháng 1."
+],
+[
+"等太阳出来的时候，游客不会觉得无聊。",
+"Děng tàiyáng chūlái de shíhou, yóukè bù huì juéde wúliáo.",
+"Trong lúc đợi mặt trời mọc, du khách sẽ không thấy chán."
+],
+[
+"按照计划，六点有人表演舞龙和舞狮。",
+"Ànzhào jìhuà, liù diǎn yǒu rén biǎoyǎn wǔ lóng hé wǔ shī.",
+"Theo kế hoạch, 6 giờ có biểu diễn múa rồng và múa lân."
+],
+[
+"六点半，机器人也会出来跳舞。",
+"Liù diǎn bàn, jīqìrén yě huì chūlái tiàowǔ.",
+"6 giờ rưỡi, robot cũng ra nhảy múa."
+],
+[
+"快七点的时候，还有人在长城上唱歌，唱的是侗族大歌，没有音乐，也没有指挥。",
+"Kuài qī diǎn de shíhou, hái yǒu rén zài Chángchéng shang chànggē, chàng de shì Dòngzú dàgē, méiyǒu yīnyuè, yě méiyǒu zhǐhuī.",
+"Gần 7 giờ còn có người hát trên Trường Thành, hát dân ca của dân tộc Động, không có nhạc đệm, cũng không có người chỉ huy."
+]
+],
+"extra": [
+[
+"日出",
+"rìchū",
+"mặt trời mọc"
+],
+[
+"舞龙",
+"wǔ lóng",
+"múa rồng"
+],
+[
+"机器人",
+"jīqìrén",
+"robot"
+],
+[
+"指挥",
+"zhǐhuī",
+"người chỉ huy"
+]
+],
+"q": [
+{
+"q": [
+"六点半谁会出来跳舞？",
+"Liù diǎn bàn shéi huì chūlái tiàowǔ?",
+"6 giờ rưỡi ai ra nhảy múa?"
+],
+"o": [
+[
+"学生",
+"xuésheng",
+"học sinh"
+],
+[
+"机器人",
+"jīqìrén",
+"robot"
+],
+[
+"老师",
+"lǎoshī",
+"giáo viên"
+]
+],
+"a": 1
+}
+],
+"lv": 4
+},
+{
 "id": "bao-tang-dem-giao-thua",
 "kind": "Thời sự",
 "l": "31/12/2026",
@@ -5376,5 +5472,9041 @@
 }
 ],
 "task": "Viết 200 chữ: bạn đứng về phía Trang Tử hay Huệ Tử? Vì sao?"
+},
+{
+"id": "ky1-1",
+"kind": "Truyện dài kỳ",
+"lv": 3,
+"l": "HSK 3",
+"title": [
+"旧房子里的信（一）搬家",
+"Jiù fángzi lǐ de xìn (yī) Bānjiā",
+"Lá thư trong ngôi nhà cũ, kỳ 1: Chuyển nhà"
+],
+"s": [
+[
+"小美今年二十五岁，在一家书店工作。",
+"Xiǎo Měi jīnnián èrshíwǔ suì, zài yī jiā shūdiàn gōngzuò.",
+"Tiểu Mỹ năm nay hai mươi lăm tuổi, làm việc ở một hiệu sách."
+],
+[
+"上个星期六，她搬进了一个旧房子。",
+"Shàng gè xīngqīliù, tā bānjìnle yī gè jiù fángzi.",
+"Thứ bảy tuần trước, cô chuyển vào một ngôi nhà cũ."
+],
+[
+"房子很小，但是很安静，窗户外边有一棵大树。",
+"Fángzi hěn xiǎo, dànshì hěn ānjìng, chuānghu wàibian yǒu yī kē dà shù.",
+"Nhà rất nhỏ nhưng yên tĩnh, ngoài cửa sổ có một cây to."
+],
+[
+"房间里有一张旧桌子，是以前的人留下来的。",
+"Fángjiān lǐ yǒu yī zhāng jiù zhuōzi, shì yǐqián de rén liú xiàlái de.",
+"Trong phòng có một chiếc bàn cũ do người ở trước để lại."
+],
+[
+"晚上，小美一个人打扫房间。",
+"Wǎnshang, Xiǎo Měi yī gè rén dǎsǎo fángjiān.",
+"Buổi tối, Tiểu Mỹ một mình dọn phòng."
+],
+[
+"她搬桌子的时候，听见里面有声音。",
+"Tā bān zhuōzi de shíhou, tīngjiàn lǐmiàn yǒu shēngyīn.",
+"Khi dời chiếc bàn, cô nghe bên trong có tiếng động."
+],
+[
+"她打开桌子，看见了一封旧信。",
+"Tā dǎkāi zhuōzi, kànjiànle yī fēng jiù xìn.",
+"Cô mở bàn ra, nhìn thấy một lá thư cũ."
+],
+[
+"信上写着四个字：“给王老师”。",
+"Xìn shang xiězhe sì gè zì: “Gěi Wáng lǎoshī”.",
+"Trên thư viết bốn chữ: “Gửi thầy Vương”."
+],
+[
+"这封信从来没有人打开过。",
+"Zhè fēng xìn cónglái méiyǒu rén dǎkāiguo.",
+"Lá thư này chưa từng có ai mở."
+]
+],
+"extra": [
+[
+"旧",
+"jiù",
+"cũ"
+],
+[
+"封",
+"fēng",
+"lượng từ của thư"
+],
+[
+"留下来",
+"liú xiàlái",
+"để lại"
+]
+],
+"q": [
+{
+"q": [
+"小美在哪儿工作？",
+"Xiǎo Měi zài nǎr gōngzuò?",
+"Tiểu Mỹ làm việc ở đâu?"
+],
+"o": [
+[
+"学校",
+"xuéxiào",
+"trường học"
+],
+[
+"书店",
+"shūdiàn",
+"hiệu sách"
+],
+[
+"饭馆",
+"fànguǎn",
+"quán ăn"
+]
+],
+"a": 1
+},
+{
+"q": [
+"小美在哪儿找到了信？",
+"Xiǎo Měi zài nǎr zhǎodàole xìn?",
+"Tiểu Mỹ tìm thấy thư ở đâu?"
+],
+"o": [
+[
+"桌子里",
+"zhuōzi lǐ",
+"trong bàn"
+],
+[
+"窗户外边",
+"chuānghu wàibian",
+"ngoài cửa sổ"
+],
+[
+"门口",
+"ménkǒu",
+"trước cửa"
+]
+],
+"a": 0
+}
+],
+"task": "Viết 3 câu: theo bạn, trong thư viết gì?"
+},
+{
+"id": "ky1-2",
+"kind": "Truyện dài kỳ",
+"lv": 3,
+"l": "HSK 3",
+"title": [
+"旧房子里的信（二）打开还是不打开？",
+"Jiù fángzi lǐ de xìn (èr) Dǎkāi háishi bù dǎkāi?",
+"Lá thư trong ngôi nhà cũ, kỳ 2: Mở hay không mở?"
+],
+"s": [
+[
+"小美拿着信，不知道应该怎么办。",
+"Xiǎo Měi názhe xìn, bù zhīdào yīnggāi zěnme bàn.",
+"Tiểu Mỹ cầm lá thư, không biết nên làm thế nào."
+],
+[
+"这是别人的信，她不应该打开。",
+"Zhè shì biérén de xìn, tā bù yīnggāi dǎkāi.",
+"Đây là thư của người khác, cô không nên mở."
+],
+[
+"但是如果不打开，她怎么知道王老师是谁呢？",
+"Dànshì rúguǒ bù dǎkāi, tā zěnme zhīdào Wáng lǎoshī shì shéi ne?",
+"Nhưng nếu không mở, làm sao cô biết thầy Vương là ai?"
+],
+[
+"第二天，她把这件事告诉了同事小张。",
+"Dì-èr tiān, tā bǎ zhè jiàn shì gàosule tóngshì Xiǎo Zhāng.",
+"Hôm sau, cô kể chuyện này cho đồng nghiệp Tiểu Trương."
+],
+[
+"小张说：“先别打开，你看看信的后面有没有名字。”",
+"Xiǎo Zhāng shuō: “Xiān bié dǎkāi, nǐ kànkan xìn de hòumiàn yǒu méiyǒu míngzi.”",
+"Tiểu Trương nói: “Đừng mở vội, cô xem phía sau thư có tên không.”"
+],
+[
+"小美一看，后面真的有一行小字。",
+"Xiǎo Měi yī kàn, hòumiàn zhēn de yǒu yī háng xiǎo zì.",
+"Tiểu Mỹ nhìn, đằng sau quả có một dòng chữ nhỏ."
+],
+[
+"上面写着：“学生李文，二〇〇五年六月”。",
+"Shàngmiàn xiězhe: “Xuésheng Lǐ Wén, èr líng líng wǔ nián liù yuè”.",
+"Trên đó viết: “Học trò Lý Văn, tháng sáu năm 2005”."
+],
+[
+"“二十多年了！”小美说，“李文为什么没有把信送出去呢？”",
+"“Èrshí duō nián le!” Xiǎo Měi shuō, “Lǐ Wén wèi shénme méiyǒu bǎ xìn sòng chūqù ne?”",
+"“Hơn hai mươi năm rồi!”, Tiểu Mỹ nói, “Vì sao Lý Văn không gửi thư đi nhỉ?”"
+],
+[
+"他们决定一起找王老师。",
+"Tāmen juédìng yīqǐ zhǎo Wáng lǎoshī.",
+"Họ quyết định cùng đi tìm thầy Vương."
+]
+],
+"extra": [
+[
+"行",
+"háng",
+"dòng, hàng"
+],
+[
+"决定",
+"juédìng",
+"quyết định"
+]
+],
+"q": [
+{
+"q": [
+"小美为什么不打开信？",
+"Xiǎo Měi wèi shénme bù dǎkāi xìn?",
+"Vì sao Tiểu Mỹ không mở thư?"
+],
+"o": [
+[
+"信坏了",
+"xìn huài le",
+"thư hỏng rồi"
+],
+[
+"那是别人的信",
+"nà shì biérén de xìn",
+"đó là thư người khác"
+],
+[
+"她很忙",
+"tā hěn máng",
+"cô ấy bận"
+]
+],
+"a": 1
+},
+{
+"q": [
+"信是谁写的？",
+"Xìn shì shéi xiě de?",
+"Thư do ai viết?"
+],
+"o": [
+[
+"小张",
+"Xiǎo Zhāng",
+"Tiểu Trương"
+],
+[
+"王老师",
+"Wáng lǎoshī",
+"thầy Vương"
+],
+[
+"李文",
+"Lǐ Wén",
+"Lý Văn"
+]
+],
+"a": 2
+}
+],
+"task": "Viết 3 câu: nếu là bạn, bạn có mở lá thư không, vì sao?"
+},
+{
+"id": "ky1-3",
+"kind": "Truyện dài kỳ",
+"lv": 3,
+"l": "HSK 3",
+"title": [
+"旧房子里的信（三）邻居奶奶",
+"Jiù fángzi lǐ de xìn (sān) Línjū nǎinai",
+"Lá thư trong ngôi nhà cũ, kỳ 3: Bà hàng xóm"
+],
+"s": [
+[
+"下班以后，小美去问邻居。",
+"Xiàbān yǐhòu, Xiǎo Měi qù wèn línjū.",
+"Tan làm, Tiểu Mỹ đi hỏi hàng xóm."
+],
+[
+"楼下住着一位老奶奶，她在这里住了四十年。",
+"Lóuxià zhùzhe yī wèi lǎo nǎinai, tā zài zhèlǐ zhùle sìshí nián.",
+"Tầng dưới có một bà cụ, bà sống ở đây bốn mươi năm."
+],
+[
+"“李文？我记得他！”奶奶笑着说。",
+"“Lǐ Wén? Wǒ jìde tā!” nǎinai xiàozhe shuō.",
+"“Lý Văn à? Bà nhớ cậu ấy!”, bà cụ cười nói."
+],
+[
+"“他以前就住在你的房子里，那时候他还在上中学。”",
+"“Tā yǐqián jiù zhù zài nǐ de fángzi lǐ, nà shíhou tā hái zài shàng zhōngxué.”",
+"“Trước đây cậu ấy ở chính căn nhà của cháu, hồi đó còn học trung học.”"
+],
+[
+"“他喜欢画画儿，可是他爸爸不同意。”",
+"“Tā xǐhuan huà huàr, kěshì tā bàba bù tóngyì.”",
+"“Cậu ấy thích vẽ, nhưng bố không đồng ý.”"
+],
+[
+"“后来呢？”小美着急地问。",
+"“Hòulái ne?” Xiǎo Měi zháojí de wèn.",
+"“Rồi sao ạ?”, Tiểu Mỹ sốt ruột hỏi."
+],
+[
+"“后来他们搬走了，搬得很突然。”",
+"“Hòulái tāmen bānzǒu le, bān de hěn tūrán.”",
+"“Sau đó họ chuyển đi, chuyển rất đột ngột.”"
+],
+[
+"“您认识王老师吗？”",
+"“Nín rènshi Wáng lǎoshī ma?”",
+"“Bà có biết thầy Vương không ạ?”"
+],
+[
+"“当然认识！他是旁边那个中学的美术老师。”",
+"“Dāngrán rènshi! Tā shì pángbiān nàge zhōngxué de měishù lǎoshī.”",
+"“Tất nhiên! Thầy ấy là giáo viên mỹ thuật ở trường trung học bên cạnh.”"
+]
+],
+"extra": [
+[
+"邻居",
+"línjū",
+"hàng xóm"
+],
+[
+"突然",
+"tūrán",
+"đột ngột"
+],
+[
+"美术",
+"měishù",
+"mỹ thuật"
+]
+],
+"q": [
+{
+"q": [
+"李文以前喜欢做什么？",
+"Lǐ Wén yǐqián xǐhuan zuò shénme?",
+"Trước đây Lý Văn thích làm gì?"
+],
+"o": [
+[
+"画画儿",
+"huà huàr",
+"vẽ tranh"
+],
+[
+"唱歌",
+"chànggē",
+"hát"
+],
+[
+"踢足球",
+"tī zúqiú",
+"đá bóng"
+]
+],
+"a": 0
+},
+{
+"q": [
+"王老师教什么？",
+"Wáng lǎoshī jiāo shénme?",
+"Thầy Vương dạy gì?"
+],
+"o": [
+[
+"汉语",
+"Hànyǔ",
+"tiếng Trung"
+],
+[
+"数学",
+"shùxué",
+"toán"
+],
+[
+"美术",
+"měishù",
+"mỹ thuật"
+]
+],
+"a": 2
+}
+],
+"task": "Viết 3 câu về sở thích hồi nhỏ của bạn."
+},
+{
+"id": "ky1-4",
+"kind": "Truyện dài kỳ",
+"lv": 3,
+"l": "HSK 3",
+"title": [
+"旧房子里的信（四）在中学",
+"Jiù fángzi lǐ de xìn (sì) Zài zhōngxué",
+"Lá thư trong ngôi nhà cũ, kỳ 4: Ở trường trung học"
+],
+"s": [
+[
+"星期五下午，小美和小张去了那个中学。",
+"Xīngqīwǔ xiàwǔ, Xiǎo Měi hé Xiǎo Zhāng qùle nàge zhōngxué.",
+"Chiều thứ sáu, Tiểu Mỹ và Tiểu Trương đến trường trung học đó."
+],
+[
+"可是学校的人说，王老师五年前就不教书了。",
+"Kěshì xuéxiào de rén shuō, Wáng lǎoshī wǔ nián qián jiù bù jiāoshū le.",
+"Nhưng người ở trường nói thầy Vương đã thôi dạy từ năm năm trước."
+],
+[
+"“您知道他现在住在哪儿吗？”小美问。",
+"“Nín zhīdào tā xiànzài zhù zài nǎr ma?” Xiǎo Měi wèn.",
+"“Anh có biết giờ thầy ở đâu không ạ?”, Tiểu Mỹ hỏi."
+],
+[
+"“不太清楚，不过他每个周末都去公园画画儿。”",
+"“Bù tài qīngchu, bùguò tā měi gè zhōumò dōu qù gōngyuán huà huàr.”",
+"“Không rõ lắm, nhưng cuối tuần nào thầy cũng ra công viên vẽ tranh.”"
+],
+[
+"离开以前，小美在墙上看见了很多画儿。",
+"Líkāi yǐqián, Xiǎo Měi zài qiáng shang kànjiànle hěn duō huàr.",
+"Trước khi về, Tiểu Mỹ nhìn thấy nhiều bức tranh trên tường."
+],
+[
+"有一张画的是一个旧房子和一棵大树。",
+"Yǒu yī zhāng huà de shì yī gè jiù fángzi hé yī kē dà shù.",
+"Có một bức vẽ một ngôi nhà cũ và một cây to."
+],
+[
+"“小张，快看！这不是我家吗？”",
+"“Xiǎo Zhāng, kuài kàn! Zhè bù shì wǒ jiā ma?”",
+"“Tiểu Trương, nhìn này! Đây chẳng phải nhà em sao?”"
+],
+[
+"画儿的下面写着两个字：李文。",
+"Huàr de xiàmiàn xiězhe liǎng gè zì: Lǐ Wén.",
+"Phía dưới bức tranh viết hai chữ: Lý Văn."
+]
+],
+"extra": [
+[
+"墙",
+"qiáng",
+"tường"
+],
+[
+"教书",
+"jiāoshū",
+"dạy học"
+],
+[
+"离开",
+"líkāi",
+"rời đi"
+]
+],
+"q": [
+{
+"q": [
+"王老师周末常常去哪儿？",
+"Wáng lǎoshī zhōumò chángcháng qù nǎr?",
+"Cuối tuần thầy Vương hay đi đâu?"
+],
+"o": [
+[
+"学校",
+"xuéxiào",
+"trường học"
+],
+[
+"公园",
+"gōngyuán",
+"công viên"
+],
+[
+"书店",
+"shūdiàn",
+"hiệu sách"
+]
+],
+"a": 1
+},
+{
+"q": [
+"墙上的那张画儿画的是什么？",
+"Qiáng shang de nà zhāng huàr huà de shì shénme?",
+"Bức tranh trên tường vẽ gì?"
+],
+"o": [
+[
+"王老师",
+"Wáng lǎoshī",
+"thầy Vương"
+],
+[
+"一只猫",
+"yī zhī māo",
+"một con mèo"
+],
+[
+"小美住的房子",
+"Xiǎo Měi zhù de fángzi",
+"ngôi nhà Tiểu Mỹ ở"
+]
+],
+"a": 2
+}
+],
+"task": "Viết 3 câu tả ngôi nhà bạn đang ở."
+},
+{
+"id": "ky1-5",
+"kind": "Truyện dài kỳ",
+"lv": 3,
+"l": "HSK 3",
+"title": [
+"旧房子里的信（五）公园里的老人",
+"Jiù fángzi lǐ de xìn (wǔ) Gōngyuán lǐ de lǎorén",
+"Lá thư trong ngôi nhà cũ, kỳ 5: Ông lão trong công viên"
+],
+"s": [
+[
+"星期天早上，天气很好，公园里人很多。",
+"Xīngqītiān zǎoshang, tiānqì hěn hǎo, gōngyuán lǐ rén hěn duō.",
+"Sáng chủ nhật, trời đẹp, công viên đông người."
+],
+[
+"小美看见一位老人坐在河边画画儿。",
+"Xiǎo Měi kànjiàn yī wèi lǎorén zuò zài hé biān huà huàr.",
+"Tiểu Mỹ thấy một ông lão ngồi bên sông vẽ tranh."
+],
+[
+"“请问，您是王老师吗？”",
+"“Qǐngwèn, nín shì Wáng lǎoshī ma?”",
+"“Xin hỏi, ông có phải thầy Vương không ạ?”"
+],
+[
+"老人抬起头：“我是。你是我的学生吗？”",
+"Lǎorén tái qǐ tóu: “Wǒ shì. Nǐ shì wǒ de xuésheng ma?”",
+"Ông lão ngẩng lên: “Đúng. Cháu là học trò của ông à?”"
+],
+[
+"“不是，但是我有一封您学生写的信。”",
+"“Bù shì, dànshì wǒ yǒu yī fēng nín xuésheng xiě de xìn.”",
+"“Không ạ, nhưng cháu có một lá thư do học trò của thầy viết.”"
+],
+[
+"王老师慢慢地打开信，看了很久。",
+"Wáng lǎoshī mànmàn de dǎkāi xìn, kànle hěn jiǔ.",
+"Thầy Vương từ từ mở thư, đọc rất lâu."
+],
+[
+"信里写着：“王老师，对不起，我不能参加画画儿比赛了。”",
+"Xìn lǐ xiězhe: “Wáng lǎoshī, duìbuqǐ, wǒ bù néng cānjiā huà huàr bǐsài le.”",
+"Trong thư viết: “Thầy Vương, em xin lỗi, em không thể dự thi vẽ nữa.”"
+],
+[
+"“爸爸说我们明天就要搬家。但是我不会忘记您的话，我会一直画下去。”",
+"“Bàba shuō wǒmen míngtiān jiù yào bānjiā. Dànshì wǒ bù huì wàngjì nín de huà, wǒ huì yīzhí huà xiàqù.”",
+"“Bố em nói ngày mai phải chuyển nhà. Nhưng em sẽ không quên lời thầy, em sẽ vẽ mãi.”"
+],
+[
+"老人的眼睛红了。",
+"Lǎorén de yǎnjing hóng le.",
+"Mắt ông lão đỏ hoe."
+]
+],
+"extra": [
+[
+"抬",
+"tái",
+"ngẩng, nâng"
+],
+[
+"比赛",
+"bǐsài",
+"cuộc thi"
+],
+[
+"忘记",
+"wàngjì",
+"quên"
+]
+],
+"q": [
+{
+"q": [
+"李文为什么不能参加比赛？",
+"Lǐ Wén wèi shénme bù néng cānjiā bǐsài?",
+"Vì sao Lý Văn không dự thi được?"
+],
+"o": [
+[
+"他生病了",
+"tā shēngbìng le",
+"cậu ấy ốm"
+],
+[
+"他要搬家",
+"tā yào bānjiā",
+"cậu ấy phải chuyển nhà"
+],
+[
+"他不喜欢画画儿",
+"tā bù xǐhuan huà huàr",
+"cậu ấy không thích vẽ"
+]
+],
+"a": 1
+},
+{
+"q": [
+"王老师看信以后怎么样？",
+"Wáng lǎoshī kàn xìn yǐhòu zěnmeyàng?",
+"Đọc thư xong thầy Vương thế nào?"
+],
+"o": [
+[
+"很生气",
+"hěn shēngqì",
+"rất giận"
+],
+[
+"想哭",
+"xiǎng kū",
+"muốn khóc"
+],
+[
+"很害怕",
+"hěn hàipà",
+"rất sợ"
+]
+],
+"a": 1
+}
+],
+"task": "Viết một lá thư ngắn 3 câu gửi thầy cô cũ của bạn."
+},
+{
+"id": "ky1-6",
+"kind": "Truyện dài kỳ",
+"lv": 3,
+"l": "HSK 3",
+"title": [
+"旧房子里的信（六）老师和学生",
+"Jiù fángzi lǐ de xìn (liù) Lǎoshī hé xuésheng",
+"Lá thư trong ngôi nhà cũ, kỳ 6: Thầy và trò"
+],
+"s": [
+[
+"小美把这个故事写下来，放在了网上。",
+"Xiǎo Měi bǎ zhège gùshi xiě xiàlái, fàng zàile wǎngshàng.",
+"Tiểu Mỹ viết lại câu chuyện và đăng lên mạng."
+],
+[
+"没想到，很多人看了以后都帮她找李文。",
+"Méi xiǎngdào, hěn duō rén kànle yǐhòu dōu bāng tā zhǎo Lǐ Wén.",
+"Không ngờ nhiều người đọc xong đều giúp cô tìm Lý Văn."
+],
+[
+"三天以后，她接到了一个电话。",
+"Sān tiān yǐhòu, tā jiēdàole yī gè diànhuà.",
+"Ba ngày sau, cô nhận được một cuộc điện thoại."
+],
+[
+"“你好，我就是李文。”",
+"“Nǐ hǎo, wǒ jiù shì Lǐ Wén.”",
+"“Chào cô, tôi chính là Lý Văn.”"
+],
+[
+"原来，李文现在是上海的一位美术老师。",
+"Yuánlái, Lǐ Wén xiànzài shì Shànghǎi de yī wèi měishù lǎoshī.",
+"Hóa ra Lý Văn giờ là một giáo viên mỹ thuật ở Thượng Hải."
+],
+[
+"那个周末，他坐了四个小时的火车来见王老师。",
+"Nàge zhōumò, tā zuòle sì gè xiǎoshí de huǒchē lái jiàn Wáng lǎoshī.",
+"Cuối tuần đó, anh ngồi tàu bốn tiếng đến gặp thầy Vương."
+],
+[
+"两个人在大树下见了面，又哭又笑。",
+"Liǎng gè rén zài dà shù xià jiànle miàn, yòu kū yòu xiào.",
+"Hai người gặp nhau dưới gốc cây to, vừa khóc vừa cười."
+],
+[
+"李文对王老师说：“我现在也常常对学生说您的那句话。”",
+"Lǐ Wén duì Wáng lǎoshī shuō: “Wǒ xiànzài yě chángcháng duì xuésheng shuō nín de nà jù huà.”",
+"Lý Văn nói với thầy Vương: “Bây giờ em cũng hay nói với học trò câu ấy của thầy.”"
+],
+[
+"“哪句话？”小美问。",
+"“Nǎ jù huà?” Xiǎo Měi wèn.",
+"“Câu nào ạ?”, Tiểu Mỹ hỏi."
+],
+[
+"两个人一起说：“喜欢的事，慢慢做，别放下。”",
+"Liǎng gè rén yīqǐ shuō: “Xǐhuan de shì, mànmàn zuò, bié fàngxià.”",
+"Hai người cùng nói: “Việc mình thích thì cứ làm từ từ, đừng bỏ.”"
+]
+],
+"extra": [
+[
+"原来",
+"yuánlái",
+"hóa ra"
+],
+[
+"接到",
+"jiēdào",
+"nhận được"
+],
+[
+"放下",
+"fàngxià",
+"bỏ xuống"
+]
+],
+"q": [
+{
+"q": [
+"李文现在做什么工作？",
+"Lǐ Wén xiànzài zuò shénme gōngzuò?",
+"Bây giờ Lý Văn làm nghề gì?"
+],
+"o": [
+[
+"医生",
+"yīshēng",
+"bác sĩ"
+],
+[
+"美术老师",
+"měishù lǎoshī",
+"giáo viên mỹ thuật"
+],
+[
+"司机",
+"sījī",
+"lái xe"
+]
+],
+"a": 1
+},
+{
+"q": [
+"他们在哪儿见面？",
+"Tāmen zài nǎr jiànmiàn?",
+"Họ gặp nhau ở đâu?"
+],
+"o": [
+[
+"火车站",
+"huǒchēzhàn",
+"ga tàu"
+],
+[
+"上海",
+"Shànghǎi",
+"Thượng Hải"
+],
+[
+"大树下",
+"dà shù xià",
+"dưới gốc cây to"
+]
+],
+"a": 2
+}
+],
+"task": "Viết 4 câu về một việc bạn thích và muốn kiên trì làm."
+},
+{
+"id": "ky2-1",
+"kind": "Truyện dài kỳ",
+"lv": 4,
+"l": "HSK 4",
+"title": [
+"最后一班地铁（一）红色的雨伞",
+"Zuìhòu yī bān dìtiě (yī) Hóngsè de yǔsǎn",
+"Chuyến tàu cuối, kỳ 1: Chiếc ô màu đỏ"
+],
+"s": [
+[
+"林浩是一名地铁司机，每天晚上开最后一班车。",
+"Lín Hào shì yī míng dìtiě sījī, měi tiān wǎnshang kāi zuìhòu yī bān chē.",
+"Lâm Hạo là lái tàu điện ngầm, tối nào cũng lái chuyến cuối."
+],
+[
+"工作八年了，他已经习惯了安静的车站。",
+"Gōngzuò bā nián le, tā yǐjīng xíguànle ānjìng de chēzhàn.",
+"Làm tám năm, anh đã quen với nhà ga yên tĩnh."
+],
+[
+"最近，他发现了一件奇怪的事。",
+"Zuìjìn, tā fāxiànle yī jiàn qíguài de shì.",
+"Gần đây, anh phát hiện một chuyện lạ."
+],
+[
+"每个星期五，都有一位老人坐在第一节车厢里。",
+"Měi gè xīngqīwǔ, dōu yǒu yī wèi lǎorén zuò zài dì-yī jié chēxiāng lǐ.",
+"Thứ sáu nào cũng có một ông cụ ngồi ở toa đầu tiên."
+],
+[
+"无论是晴天还是下雨，他手里总是拿着一把红色的雨伞。",
+"Wúlùn shì qíngtiān háishi xià yǔ, tā shǒu lǐ zǒngshì názhe yī bǎ hóngsè de yǔsǎn.",
+"Bất kể trời nắng hay mưa, tay ông luôn cầm một chiếc ô màu đỏ."
+],
+[
+"到了最后一站，老人不出站，只是站在那儿等十分钟，然后一个人离开。",
+"Dàole zuìhòu yī zhàn, lǎorén bù chū zhàn, zhǐshì zhàn zài nàr děng shí fēnzhōng, ránhòu yī gè rén líkāi.",
+"Đến ga cuối, ông không ra khỏi ga, chỉ đứng đó đợi mười phút rồi một mình rời đi."
+],
+[
+"林浩很好奇：他到底在等谁呢？",
+"Lín Hào hěn hàoqí: tā dàodǐ zài děng shéi ne?",
+"Lâm Hạo rất tò mò: rốt cuộc ông đang đợi ai?"
+],
+[
+"这个星期五，他决定过去问一问。",
+"Zhège xīngqīwǔ, tā juédìng guòqù wèn yī wèn.",
+"Thứ sáu này, anh quyết định đến hỏi."
+]
+],
+"extra": [
+[
+"司机",
+"sījī",
+"tài xế"
+],
+[
+"车厢",
+"chēxiāng",
+"toa tàu"
+],
+[
+"无论",
+"wúlùn",
+"bất kể"
+],
+[
+"好奇",
+"hàoqí",
+"tò mò"
+]
+],
+"q": [
+{
+"q": [
+"老人每个星期五手里拿着什么？",
+"Lǎorén měi gè xīngqīwǔ shǒu lǐ názhe shénme?",
+"Thứ sáu nào ông cụ cũng cầm gì?"
+],
+"o": [
+[
+"一封信",
+"yī fēng xìn",
+"một lá thư"
+],
+[
+"一把雨伞",
+"yī bǎ yǔsǎn",
+"một chiếc ô"
+],
+[
+"一本书",
+"yī běn shū",
+"một quyển sách"
+]
+],
+"a": 1
+},
+{
+"q": [
+"到了最后一站，老人做什么？",
+"Dàole zuìhòu yī zhàn, lǎorén zuò shénme?",
+"Đến ga cuối ông cụ làm gì?"
+],
+"o": [
+[
+"马上回家",
+"mǎshàng huí jiā",
+"về nhà ngay"
+],
+[
+"跟司机聊天儿",
+"gēn sījī liáotiānr",
+"nói chuyện với lái tàu"
+],
+[
+"站着等十分钟",
+"zhànzhe děng shí fēnzhōng",
+"đứng đợi mười phút"
+]
+],
+"a": 2
+}
+],
+"task": "Viết 3 câu: theo bạn, ông cụ đang đợi ai?"
+},
+{
+"id": "ky2-2",
+"kind": "Truyện dài kỳ",
+"lv": 4,
+"l": "HSK 4",
+"title": [
+"最后一班地铁（二）三十年前的约定",
+"Zuìhòu yī bān dìtiě (èr) Sānshí nián qián de yuēdìng",
+"Chuyến tàu cuối, kỳ 2: Lời hẹn ba mươi năm trước"
+],
+"s": [
+[
+"星期五晚上，老人又来了。",
+"Xīngqīwǔ wǎnshang, lǎorén yòu lái le.",
+"Tối thứ sáu, ông cụ lại đến."
+],
+[
+"车到了最后一站，林浩下车，走到老人旁边。",
+"Chē dàole zuìhòu yī zhàn, Lín Hào xià chē, zǒudào lǎorén pángbiān.",
+"Tàu đến ga cuối, Lâm Hạo xuống tàu, đi đến cạnh ông."
+],
+[
+"“您好，您是在等人吗？需要我帮忙吗？”",
+"“Nín hǎo, nín shì zài děng rén ma? Xūyào wǒ bāngmáng ma?”",
+"“Chào ông, ông đang đợi người ạ? Có cần cháu giúp không?”"
+],
+[
+"老人看了看他，慢慢地说：“我在等一个朋友。”",
+"Lǎorén kànle kàn tā, mànmàn de shuō: “Wǒ zài děng yī gè péngyou.”",
+"Ông nhìn anh, chậm rãi nói: “Ông đang đợi một người bạn.”"
+],
+[
+"“三十年前，一个下大雨的晚上，有个年轻人把这把伞借给了我。”",
+"“Sānshí nián qián, yī gè xià dàyǔ de wǎnshang, yǒu gè niánqīngrén bǎ zhè bǎ sǎn jiègěile wǒ.”",
+"“Ba mươi năm trước, một đêm mưa to, có một thanh niên cho ông mượn chiếc ô này.”"
+],
+[
+"“他说，下个星期五，还是这个车站，还给他就行。”",
+"“Tā shuō, xià gè xīngqīwǔ, háishi zhège chēzhàn, huán gěi tā jiù xíng.”",
+"“Cậu ấy nói thứ sáu tuần sau, vẫn ở ga này, trả lại cậu ấy là được.”"
+],
+[
+"“可是第二天，我妈妈突然生病了，我只好回老家。”",
+"“Kěshì dì-èr tiān, wǒ māma tūrán shēngbìng le, wǒ zhǐhǎo huí lǎojiā.”",
+"“Nhưng hôm sau mẹ ông đột nhiên ốm, ông đành về quê.”"
+],
+[
+"“今年我才搬回这个城市。我答应过他，所以一定要来。”",
+"“Jīnnián wǒ cái bānhuí zhège chéngshì. Wǒ dāyingguo tā, suǒyǐ yīdìng yào lái.”",
+"“Năm nay ông mới chuyển về thành phố này. Ông đã hứa với cậu ấy nên nhất định phải đến.”"
+]
+],
+"extra": [
+[
+"约定",
+"yuēdìng",
+"lời hẹn"
+],
+[
+"借",
+"jiè",
+"mượn, cho mượn"
+],
+[
+"只好",
+"zhǐhǎo",
+"đành phải"
+],
+[
+"答应",
+"dāying",
+"hứa, đồng ý"
+]
+],
+"q": [
+{
+"q": [
+"雨伞是谁的？",
+"Yǔsǎn shì shéi de?",
+"Chiếc ô là của ai?"
+],
+"o": [
+[
+"老人的妈妈",
+"lǎorén de māma",
+"mẹ của ông cụ"
+],
+[
+"一个年轻人",
+"yī gè niánqīngrén",
+"một thanh niên"
+],
+[
+"林浩",
+"Lín Hào",
+"Lâm Hạo"
+]
+],
+"a": 1
+},
+{
+"q": [
+"老人当时为什么没有还伞？",
+"Lǎorén dāngshí wèi shénme méiyǒu huán sǎn?",
+"Vì sao hồi đó ông không trả ô?"
+],
+"o": [
+[
+"他忘了",
+"tā wàng le",
+"ông quên"
+],
+[
+"伞坏了",
+"sǎn huài le",
+"ô hỏng"
+],
+[
+"他妈妈病了",
+"tā māma bìng le",
+"mẹ ông ốm"
+]
+],
+"a": 2
+}
+],
+"task": "Viết 3 câu: bạn đã từng hứa điều gì với ai chưa?"
+},
+{
+"id": "ky2-3",
+"kind": "Truyện dài kỳ",
+"lv": 4,
+"l": "HSK 4",
+"title": [
+"最后一班地铁（三）伞上的名字",
+"Zuìhòu yī bān dìtiě (sān) Sǎn shang de míngzi",
+"Chuyến tàu cuối, kỳ 3: Cái tên trên chiếc ô"
+],
+"s": [
+[
+"听了老人的故事，林浩非常感动。",
+"Tīngle lǎorén de gùshi, Lín Hào fēicháng gǎndòng.",
+"Nghe chuyện của ông, Lâm Hạo rất cảm động."
+],
+[
+"他问：“那个人叫什么名字？长什么样子？”",
+"Tā wèn: “Nàge rén jiào shénme míngzi? Zhǎng shénme yàngzi?”",
+"Anh hỏi: “Người đó tên gì ạ? Trông thế nào?”"
+],
+[
+"老人摇摇头：“那时候太着急，忘了问他的名字。”",
+"Lǎorén yáoyao tóu: “Nà shíhou tài zháojí, wàngle wèn tā de míngzi.”",
+"Ông lắc đầu: “Lúc đó vội quá, quên hỏi tên cậu ấy.”"
+],
+[
+"“我只记得他个子很高，笑起来很好看。”",
+"“Wǒ zhǐ jìde tā gèzi hěn gāo, xiào qǐlái hěn hǎokàn.”",
+"“Ông chỉ nhớ cậu ấy rất cao, cười lên rất đẹp.”"
+],
+[
+"林浩仔细地看了看那把伞。",
+"Lín Hào zǐxì de kànle kàn nà bǎ sǎn.",
+"Lâm Hạo nhìn kỹ chiếc ô."
+],
+[
+"伞虽然旧了，却保护得很好。",
+"Sǎn suīrán jiù le, què bǎohù de hěn hǎo.",
+"Chiếc ô tuy cũ nhưng được giữ gìn rất tốt."
+],
+[
+"突然，他发现伞上有两个很小的字：“地铁”。",
+"Tūrán, tā fāxiàn sǎn shang yǒu liǎng gè hěn xiǎo de zì: “Dìtiě”.",
+"Bỗng anh thấy trên ô có hai chữ rất nhỏ: “Tàu điện”."
+],
+[
+"“这不是普通的雨伞，以前地铁站的工作人员才有这种伞！”他激动地说。",
+"“Zhè bù shì pǔtōng de yǔsǎn, yǐqián dìtiězhàn de gōngzuò rényuán cái yǒu zhè zhǒng sǎn!” tā jīdòng de shuō.",
+"“Đây không phải ô bình thường, ngày trước chỉ nhân viên ga tàu mới có loại ô này!”, anh xúc động nói."
+]
+],
+"extra": [
+[
+"样子",
+"yàngzi",
+"dáng vẻ"
+],
+[
+"仔细",
+"zǐxì",
+"kỹ lưỡng"
+],
+[
+"保护",
+"bǎohù",
+"giữ gìn, bảo vệ"
+],
+[
+"激动",
+"jīdòng",
+"xúc động"
+]
+],
+"q": [
+{
+"q": [
+"关于借伞的人，老人记得什么？",
+"Guānyú jiè sǎn de rén, lǎorén jìde shénme?",
+"Về người cho mượn ô, ông cụ nhớ điều gì?"
+],
+"o": [
+[
+"他的名字",
+"tā de míngzi",
+"tên anh ấy"
+],
+[
+"他个子很高",
+"tā gèzi hěn gāo",
+"anh ấy rất cao"
+],
+[
+"他的地址",
+"tā de dìzhǐ",
+"địa chỉ anh ấy"
+]
+],
+"a": 1
+},
+{
+"q": [
+"借伞的人可能做什么工作？",
+"Jiè sǎn de rén kěnéng zuò shénme gōngzuò?",
+"Người cho mượn ô có thể làm nghề gì?"
+],
+"o": [
+[
+"在地铁站工作",
+"zài dìtiězhàn gōngzuò",
+"làm ở ga tàu điện"
+],
+[
+"卖雨伞",
+"mài yǔsǎn",
+"bán ô"
+],
+[
+"当医生",
+"dāng yīshēng",
+"làm bác sĩ"
+]
+],
+"a": 0
+}
+],
+"task": "Viết 3 câu tả ngoại hình một người bạn nhớ mãi."
+},
+{
+"id": "ky2-4",
+"kind": "Truyện dài kỳ",
+"lv": 4,
+"l": "HSK 4",
+"title": [
+"最后一班地铁（四）老照片",
+"Zuìhòu yī bān dìtiě (sì) Lǎo zhàopiàn",
+"Chuyến tàu cuối, kỳ 4: Tấm ảnh cũ"
+],
+"s": [
+[
+"第二天，林浩去办公室找以前的材料。",
+"Dì-èr tiān, Lín Hào qù bàngōngshì zhǎo yǐqián de cáiliào.",
+"Hôm sau, Lâm Hạo đến văn phòng tìm tài liệu cũ."
+],
+[
+"经理听说以后，也很愿意帮忙。",
+"Jīnglǐ tīngshuō yǐhòu, yě hěn yuànyì bāngmáng.",
+"Quản lý nghe chuyện cũng rất sẵn lòng giúp."
+],
+[
+"他们找了整整一个上午，终于找到了一张老照片。",
+"Tāmen zhǎole zhěngzhěng yī gè shàngwǔ, zhōngyú zhǎodàole yī zhāng lǎo zhàopiàn.",
+"Họ tìm suốt cả buổi sáng, cuối cùng thấy một tấm ảnh cũ."
+],
+[
+"照片上有十几个年轻人，都穿着蓝色的衣服。",
+"Zhàopiàn shang yǒu shíjǐ gè niánqīngrén, dōu chuānzhe lánsè de yīfu.",
+"Trong ảnh có mười mấy thanh niên, đều mặc áo xanh."
+],
+[
+"站在最右边的那个人，个子最高，笑得也最开心。",
+"Zhàn zài zuì yòubian de nàge rén, gèzi zuì gāo, xiào de yě zuì kāixīn.",
+"Người đứng ngoài cùng bên phải cao nhất, cười cũng tươi nhất."
+],
+[
+"林浩看着照片，一句话也说不出来。",
+"Lín Hào kànzhe zhàopiàn, yī jù huà yě shuō bù chūlái.",
+"Lâm Hạo nhìn tấm ảnh, không nói nên lời."
+],
+[
+"“你怎么了？认识他吗？”经理问。",
+"“Nǐ zěnme le? Rènshi tā ma?” jīnglǐ wèn.",
+"“Cậu sao thế? Quen người này à?”, quản lý hỏi."
+],
+[
+"“认识，”林浩小声说，“他是我父亲。”",
+"“Rènshi,” Lín Hào xiǎoshēng shuō, “tā shì wǒ fùqīn.”",
+"“Quen ạ”, Lâm Hạo nói khẽ, “ông ấy là bố tôi.”"
+]
+],
+"extra": [
+[
+"材料",
+"cáiliào",
+"tài liệu"
+],
+[
+"整整",
+"zhěngzhěng",
+"trọn, suốt"
+],
+[
+"终于",
+"zhōngyú",
+"cuối cùng"
+],
+[
+"父亲",
+"fùqīn",
+"bố"
+]
+],
+"q": [
+{
+"q": [
+"林浩在哪儿找到了照片？",
+"Lín Hào zài nǎr zhǎodàole zhàopiàn?",
+"Lâm Hạo tìm thấy ảnh ở đâu?"
+],
+"o": [
+[
+"家里",
+"jiā lǐ",
+"ở nhà"
+],
+[
+"办公室",
+"bàngōngshì",
+"văn phòng"
+],
+[
+"图书馆",
+"túshūguǎn",
+"thư viện"
+]
+],
+"a": 1
+},
+{
+"q": [
+"照片上最高的人是谁？",
+"Zhàopiàn shang zuì gāo de rén shì shéi?",
+"Người cao nhất trong ảnh là ai?"
+],
+"o": [
+[
+"经理",
+"jīnglǐ",
+"quản lý"
+],
+[
+"那位老人",
+"nà wèi lǎorén",
+"ông cụ"
+],
+[
+"林浩的父亲",
+"Lín Hào de fùqīn",
+"bố của Lâm Hạo"
+]
+],
+"a": 2
+}
+],
+"task": "Viết 3 câu tả một tấm ảnh cũ của gia đình bạn."
+},
+{
+"id": "ky2-5",
+"kind": "Truyện dài kỳ",
+"lv": 4,
+"l": "HSK 4",
+"title": [
+"最后一班地铁（五）父亲的回忆",
+"Zuìhòu yī bān dìtiě (wǔ) Fùqīn de huíyì",
+"Chuyến tàu cuối, kỳ 5: Ký ức của bố"
+],
+"s": [
+[
+"下班以后，林浩马上回了父母家。",
+"Xiàbān yǐhòu, Lín Hào mǎshàng huíle fùmǔ jiā.",
+"Tan làm, Lâm Hạo về ngay nhà bố mẹ."
+],
+[
+"父亲正在厨房做饭，看见儿子很吃惊。",
+"Fùqīn zhèngzài chúfáng zuò fàn, kànjiàn érzi hěn chījīng.",
+"Bố đang nấu cơm trong bếp, thấy con trai thì rất ngạc nhiên."
+],
+[
+"“爸，您还记得一把红色的雨伞吗？”",
+"“Bà, nín hái jìde yī bǎ hóngsè de yǔsǎn ma?”",
+"“Bố, bố còn nhớ một chiếc ô màu đỏ không ạ?”"
+],
+[
+"父亲想了很久，忽然笑了。",
+"Fùqīn xiǎngle hěn jiǔ, hūrán xiào le.",
+"Bố nghĩ rất lâu, bỗng bật cười."
+],
+[
+"“当然记得！那是我第一天上班发的伞，我借给了一个没带伞的人。”",
+"“Dāngrán jìde! Nà shì wǒ dì-yī tiān shàngbān fā de sǎn, wǒ jiègěile yī gè méi dài sǎn de rén.”",
+"“Nhớ chứ! Đó là chiếc ô được phát ngày đầu đi làm, bố cho một người không mang ô mượn.”"
+],
+[
+"“您不生气吗？他没有还给您。”",
+"“Nín bù shēngqì ma? Tā méiyǒu huán gěi nín.”",
+"“Bố không giận ạ? Người ta không trả lại bố.”"
+],
+[
+"“一把伞算什么？我只是担心他那天晚上有没有安全到家。”",
+"“Yī bǎ sǎn suàn shénme? Wǒ zhǐshì dānxīn tā nà tiān wǎnshang yǒu méiyǒu ānquán dào jiā.”",
+"“Một chiếc ô thì đáng gì? Bố chỉ lo đêm đó cậu ấy có về nhà an toàn không.”"
+],
+[
+"林浩说：“星期五晚上，您跟我去一个地方吧。”",
+"Lín Hào shuō: “Xīngqīwǔ wǎnshang, nín gēn wǒ qù yī gè dìfang ba.”",
+"Lâm Hạo nói: “Tối thứ sáu, bố đi với con đến một nơi nhé.”"
+]
+],
+"extra": [
+[
+"厨房",
+"chúfáng",
+"bếp"
+],
+[
+"吃惊",
+"chījīng",
+"ngạc nhiên"
+],
+[
+"忽然",
+"hūrán",
+"bỗng nhiên"
+],
+[
+"安全",
+"ānquán",
+"an toàn"
+]
+],
+"q": [
+{
+"q": [
+"父亲的伞是从哪儿来的？",
+"Fùqīn de sǎn shì cóng nǎr lái de?",
+"Chiếc ô của bố từ đâu mà có?"
+],
+"o": [
+[
+"上班的时候发的",
+"shàngbān de shíhou fā de",
+"được phát khi đi làm"
+],
+[
+"朋友送的",
+"péngyou sòng de",
+"bạn tặng"
+],
+[
+"自己买的",
+"zìjǐ mǎi de",
+"tự mua"
+]
+],
+"a": 0
+},
+{
+"q": [
+"父亲当时担心什么？",
+"Fùqīn dāngshí dānxīn shénme?",
+"Hồi đó bố lo điều gì?"
+],
+"o": [
+[
+"伞会坏",
+"sǎn huì huài",
+"ô sẽ hỏng"
+],
+[
+"那个人是否安全",
+"nàge rén shìfǒu ānquán",
+"người đó có an toàn không"
+],
+[
+"没有新伞",
+"méiyǒu xīn sǎn",
+"không có ô mới"
+]
+],
+"a": 1
+}
+],
+"task": "Viết 3 câu: bạn đã giúp một người lạ việc gì?"
+},
+{
+"id": "ky2-6",
+"kind": "Truyện dài kỳ",
+"lv": 4,
+"l": "HSK 4",
+"title": [
+"最后一班地铁（六）星期五晚上",
+"Zuìhòu yī bān dìtiě (liù) Xīngqīwǔ wǎnshang",
+"Chuyến tàu cuối, kỳ 6: Tối thứ sáu"
+],
+"s": [
+[
+"星期五晚上，外面下着大雨，跟三十年前一样。",
+"Xīngqīwǔ wǎnshang, wàimiàn xiàzhe dàyǔ, gēn sānshí nián qián yīyàng.",
+"Tối thứ sáu, bên ngoài mưa to, giống hệt ba mươi năm trước."
+],
+[
+"最后一班车到站了，老人拿着伞走下来。",
+"Zuìhòu yī bān chē dào zhàn le, lǎorén názhe sǎn zǒu xiàlái.",
+"Chuyến cuối vào ga, ông cụ cầm ô bước xuống."
+],
+[
+"站台上已经有一个人在等他了。",
+"Zhàntái shang yǐjīng yǒu yī gè rén zài děng tā le.",
+"Trên sân ga đã có một người đang đợi ông."
+],
+[
+"那个人的头发白了，可是个子还是那么高，笑起来还是那么好看。",
+"Nàge rén de tóufa bái le, kěshì gèzi háishi nàme gāo, xiào qǐlái háishi nàme hǎokàn.",
+"Người đó tóc đã bạc, nhưng vẫn cao như thế, cười lên vẫn đẹp như thế."
+],
+[
+"老人的眼睛红了：“对不起，我来晚了，晚了三十年。”",
+"Lǎorén de yǎnjing hóng le: “Duìbuqǐ, wǒ láiwǎn le, wǎnle sānshí nián.”",
+"Mắt ông cụ đỏ lên: “Xin lỗi, tôi đến muộn, muộn mất ba mươi năm.”"
+],
+[
+"父亲接过伞，说：“不晚，你来得正好，外面正下雨呢。”",
+"Fùqīn jiēguò sǎn, shuō: “Bù wǎn, nǐ lái de zhènghǎo, wàimiàn zhèng xià yǔ ne.”",
+"Bố đón lấy chiếc ô, nói: “Không muộn, anh đến đúng lúc lắm, ngoài kia đang mưa mà.”"
+],
+[
+"两个人一起打着那把红色的伞，慢慢地走出了车站。",
+"Liǎng gè rén yīqǐ dǎzhe nà bǎ hóngsè de sǎn, mànmàn de zǒuchūle chēzhàn.",
+"Hai người cùng che chiếc ô đỏ, chậm rãi bước ra khỏi ga."
+],
+[
+"林浩站在后面看着他们，觉得这是他开过的最好的一班车。",
+"Lín Hào zhàn zài hòumiàn kànzhe tāmen, juéde zhè shì tā kāiguo de zuì hǎo de yī bān chē.",
+"Lâm Hạo đứng phía sau nhìn họ, thấy đây là chuyến tàu đẹp nhất anh từng lái."
+]
+],
+"extra": [
+[
+"站台",
+"zhàntái",
+"sân ga"
+],
+[
+"正好",
+"zhènghǎo",
+"đúng lúc, vừa khéo"
+],
+[
+"打伞",
+"dǎ sǎn",
+"che ô"
+]
+],
+"q": [
+{
+"q": [
+"老人为什么说对不起？",
+"Lǎorén wèi shénme shuō duìbuqǐ?",
+"Vì sao ông cụ xin lỗi?"
+],
+"o": [
+[
+"他把伞弄丢了",
+"tā bǎ sǎn nòngdiū le",
+"ông làm mất ô"
+],
+[
+"他来得太晚了",
+"tā lái de tài wǎn le",
+"ông đến quá muộn"
+],
+[
+"他不认识父亲",
+"tā bù rènshi fùqīn",
+"ông không nhận ra người bố"
+]
+],
+"a": 1
+},
+{
+"q": [
+"最后他们怎么离开车站的？",
+"Zuìhòu tāmen zěnme líkāi chēzhàn de?",
+"Cuối cùng họ rời ga thế nào?"
+],
+"o": [
+[
+"一起打着伞",
+"yīqǐ dǎzhe sǎn",
+"cùng che ô"
+],
+[
+"坐出租车",
+"zuò chūzūchē",
+"đi taxi"
+],
+[
+"各走各的",
+"gè zǒu gè de",
+"mỗi người một ngả"
+]
+],
+"a": 0
+}
+],
+"task": "Viết 4 đến 5 câu kể lại toàn bộ câu chuyện bằng lời của bạn."
+},
+{
+"id": "ky3-1",
+"kind": "Truyện dài kỳ",
+"lv": 3,
+"l": "HSK 3",
+"title": [
+"会说话的自行车（一）二手车",
+"Huì shuōhuà de zìxíngchē (yī) Èrshǒu chē",
+"Chiếc xe đạp biết nói, kỳ 1: Xe cũ"
+],
+"s": [
+[
+"大明在一家小公司上班，每天坐公共汽车。",
+"Dàmíng zài yī jiā xiǎo gōngsī shàngbān, měi tiān zuò gōnggòng qìchē.",
+"Đại Minh làm ở một công ty nhỏ, ngày nào cũng đi xe buýt."
+],
+[
+"车上人太多，他常常迟到。",
+"Chē shang rén tài duō, tā chángcháng chídào.",
+"Xe quá đông, anh hay đến muộn."
+],
+[
+"周末，他在旧东西市场看见一辆绿色的自行车。",
+"Zhōumò, tā zài jiù dōngxi shìchǎng kànjiàn yī liàng lǜsè de zìxíngchē.",
+"Cuối tuần, anh thấy một chiếc xe đạp màu xanh ở chợ đồ cũ."
+],
+[
+"车很旧，但是只要五十块。",
+"Chē hěn jiù, dànshì zhǐ yào wǔshí kuài.",
+"Xe rất cũ nhưng chỉ năm mươi tệ."
+],
+[
+"卖车的老人说：“这辆车有点儿奇怪，你真的要买吗？”",
+"Mài chē de lǎorén shuō: “Zhè liàng chē yǒudiǎnr qíguài, nǐ zhēn de yào mǎi ma?”",
+"Ông già bán xe nói: “Chiếc xe này hơi lạ, cậu mua thật à?”"
+],
+[
+"大明笑着说：“便宜就好！”",
+"Dàmíng xiàozhe shuō: “Piányi jiù hǎo!”",
+"Đại Minh cười: “Rẻ là được!”"
+],
+[
+"第二天早上，他骑上车，突然听见一个声音：“你太重了！”",
+"Dì-èr tiān zǎoshang, tā qíshàng chē, tūrán tīngjiàn yī gè shēngyīn: “Nǐ tài zhòng le!”",
+"Sáng hôm sau, anh vừa leo lên xe, bỗng nghe một giọng nói: “Anh nặng quá!”"
+]
+],
+"extra": [
+[
+"迟到",
+"chídào",
+"đến muộn"
+],
+[
+"市场",
+"shìchǎng",
+"chợ"
+],
+[
+"突然",
+"tūrán",
+"đột nhiên"
+]
+],
+"q": [
+{
+"q": [
+"自行车多少钱？",
+"Zìxíngchē duōshao qián?",
+"Xe đạp bao nhiêu tiền?"
+],
+"o": [
+[
+"十五块",
+"shíwǔ kuài",
+"mười lăm tệ"
+],
+[
+"五十块",
+"wǔshí kuài",
+"năm mươi tệ"
+],
+[
+"五百块",
+"wǔbǎi kuài",
+"năm trăm tệ"
+]
+],
+"a": 1
+},
+{
+"q": [
+"大明以前为什么常常迟到？",
+"Dàmíng yǐqián wèi shénme chángcháng chídào?",
+"Trước đây vì sao Đại Minh hay đến muộn?"
+],
+"o": [
+[
+"车上人太多",
+"chē shang rén tài duō",
+"xe quá đông"
+],
+[
+"起得太晚",
+"qǐ de tài wǎn",
+"dậy quá muộn"
+]
+],
+"a": 0
+}
+],
+"task": "Viết 3 câu: nếu xe của bạn biết nói, nó sẽ nói gì?"
+},
+{
+"id": "ky3-2",
+"kind": "Truyện dài kỳ",
+"lv": 3,
+"l": "HSK 3",
+"title": [
+"会说话的自行车（二）秘密",
+"Huì shuōhuà de zìxíngchē (èr) Mìmì",
+"Chiếc xe đạp biết nói, kỳ 2: Bí mật"
+],
+"s": [
+[
+"大明往左看，往右看，旁边没有人。",
+"Dàmíng wǎng zuǒ kàn, wǎng yòu kàn, pángbiān méiyǒu rén.",
+"Đại Minh nhìn trái, nhìn phải, bên cạnh không có ai."
+],
+[
+"“别看了，是我，你的自行车。”",
+"“Bié kàn le, shì wǒ, nǐ de zìxíngchē.”",
+"“Đừng nhìn nữa, là tôi, xe đạp của anh đây.”"
+],
+[
+"大明害怕极了，差点儿从车上掉下来。",
+"Dàmíng hàipà jí le, chàdiǎnr cóng chē shang diào xiàlái.",
+"Đại Minh sợ quá, suýt ngã khỏi xe."
+],
+[
+"自行车说：“我叫小绿。我知道这个城市的每一条路。”",
+"Zìxíngchē shuō: “Wǒ jiào Xiǎo Lǜ. Wǒ zhīdào zhège chéngshì de měi yī tiáo lù.”",
+"Xe đạp nói: “Tôi tên Tiểu Lục. Tôi biết mọi con đường trong thành phố này.”"
+],
+[
+"“前面的路口堵车，往右走，那条小街没有人。”",
+"“Qiánmiàn de lùkǒu dǔchē, wǎng yòu zǒu, nà tiáo xiǎo jiē méiyǒu rén.”",
+"“Ngã tư phía trước tắc, rẽ phải đi, con phố nhỏ đó không có ai.”"
+],
+[
+"大明听了它的话，十五分钟就到了公司。",
+"Dàmíng tīngle tā de huà, shíwǔ fēnzhōng jiù dàole gōngsī.",
+"Đại Minh nghe theo, mười lăm phút đã đến công ty."
+],
+[
+"经理很吃惊：“大明，你今天怎么这么早？”",
+"Jīnglǐ hěn chījīng: “Dàmíng, nǐ jīntiān zěnme zhème zǎo?”",
+"Quản lý rất ngạc nhiên: “Đại Minh, sao hôm nay đến sớm thế?”"
+],
+[
+"大明想了想，只说：“我换了一辆新车。”",
+"Dàmíng xiǎngle xiǎng, zhǐ shuō: “Wǒ huànle yī liàng xīn chē.”",
+"Đại Minh nghĩ một chút, chỉ nói: “Em đổi xe mới ạ.”"
+]
+],
+"extra": [
+[
+"堵车",
+"dǔchē",
+"tắc đường"
+],
+[
+"差点儿",
+"chàdiǎnr",
+"suýt nữa"
+],
+[
+"吃惊",
+"chījīng",
+"ngạc nhiên"
+]
+],
+"q": [
+{
+"q": [
+"小绿知道什么？",
+"Xiǎo Lǜ zhīdào shénme?",
+"Tiểu Lục biết điều gì?"
+],
+"o": [
+[
+"城市里的每一条路",
+"chéngshì lǐ de měi yī tiáo lù",
+"mọi con đường trong thành phố"
+],
+[
+"大明的生日",
+"Dàmíng de shēngrì",
+"sinh nhật Đại Minh"
+]
+],
+"a": 0
+},
+{
+"q": [
+"大明多长时间就到了公司？",
+"Dàmíng duō cháng shíjiān jiù dàole gōngsī?",
+"Đại Minh mất bao lâu đến công ty?"
+],
+"o": [
+[
+"五分钟",
+"wǔ fēnzhōng",
+"năm phút"
+],
+[
+"十五分钟",
+"shíwǔ fēnzhōng",
+"mười lăm phút"
+],
+[
+"五十分钟",
+"wǔshí fēnzhōng",
+"năm mươi phút"
+]
+],
+"a": 1
+}
+],
+"task": "Viết 3 câu: bạn có kể bí mật này cho người khác không?"
+},
+{
+"id": "ky3-3",
+"kind": "Truyện dài kỳ",
+"lv": 3,
+"l": "HSK 3",
+"title": [
+"会说话的自行车（三）下雨的晚上",
+"Huì shuōhuà de zìxíngchē (sān) Xià yǔ de wǎnshang",
+"Chiếc xe đạp biết nói, kỳ 3: Đêm mưa"
+],
+"s": [
+[
+"大明和小绿成了好朋友，每天一边骑一边聊天儿。",
+"Dàmíng hé Xiǎo Lǜ chéngle hǎo péngyou, měi tiān yībiān qí yībiān liáotiānr.",
+"Đại Minh và Tiểu Lục thành bạn thân, ngày nào cũng vừa đạp vừa nói chuyện."
+],
+[
+"一天晚上下大雨，路上几乎没有人。",
+"Yī tiān wǎnshang xià dàyǔ, lùshang jīhū méiyǒu rén.",
+"Một tối mưa to, trên đường gần như không có ai."
+],
+[
+"小绿突然停下来：“你听，有人在哭。”",
+"Xiǎo Lǜ tūrán tíng xiàlái: “Nǐ tīng, yǒu rén zài kū.”",
+"Tiểu Lục bỗng dừng lại: “Nghe này, có người đang khóc.”"
+],
+[
+"在公园门口，他们看见一个五六岁的小男孩儿。",
+"Zài gōngyuán ménkǒu, tāmen kànjiàn yī gè wǔ liù suì de xiǎo nánháir.",
+"Ở cổng công viên, họ thấy một cậu bé năm sáu tuổi."
+],
+[
+"“我找不到妈妈了。”小男孩儿说。",
+"“Wǒ zhǎo bù dào māma le.” xiǎo nánháir shuō.",
+"“Cháu không tìm thấy mẹ”, cậu bé nói."
+],
+[
+"大明把自己的雨衣给了他，问他住在哪儿。",
+"Dàmíng bǎ zìjǐ de yǔyī gěile tā, wèn tā zhù zài nǎr.",
+"Đại Minh đưa áo mưa của mình cho cậu bé, hỏi nhà ở đâu."
+],
+[
+"孩子不知道地址，只记得楼下有一家面包店。",
+"Háizi bù zhīdào dìzhǐ, zhǐ jìde lóu xià yǒu yī jiā miànbāodiàn.",
+"Đứa bé không biết địa chỉ, chỉ nhớ dưới nhà có một tiệm bánh mì."
+],
+[
+"小绿小声说：“我知道那家店！快上车！”",
+"Xiǎo Lǜ xiǎoshēng shuō: “Wǒ zhīdào nà jiā diàn! Kuài shàng chē!”",
+"Tiểu Lục nói nhỏ: “Tôi biết tiệm đó! Mau lên xe!”"
+]
+],
+"extra": [
+[
+"哭",
+"kū",
+"khóc"
+],
+[
+"雨衣",
+"yǔyī",
+"áo mưa"
+],
+[
+"地址",
+"dìzhǐ",
+"địa chỉ"
+]
+],
+"q": [
+{
+"q": [
+"小男孩儿为什么哭？",
+"Xiǎo nánháir wèi shénme kū?",
+"Vì sao cậu bé khóc?"
+],
+"o": [
+[
+"找不到妈妈",
+"zhǎo bù dào māma",
+"không tìm thấy mẹ"
+],
+[
+"肚子疼",
+"dùzi téng",
+"đau bụng"
+],
+[
+"没有雨衣",
+"méiyǒu yǔyī",
+"không có áo mưa"
+]
+],
+"a": 0
+},
+{
+"q": [
+"孩子记得什么？",
+"Háizi jìde shénme?",
+"Đứa bé nhớ điều gì?"
+],
+"o": [
+[
+"家里的电话",
+"jiā lǐ de diànhuà",
+"số điện thoại nhà"
+],
+[
+"楼下的面包店",
+"lóu xià de miànbāodiàn",
+"tiệm bánh mì dưới nhà"
+]
+],
+"a": 1
+}
+],
+"task": "Viết 3 câu: gặp một em bé lạc mẹ, bạn sẽ làm gì?"
+},
+{
+"id": "ky3-4",
+"kind": "Truyện dài kỳ",
+"lv": 3,
+"l": "HSK 3",
+"title": [
+"会说话的自行车（四）老人的故事",
+"Huì shuōhuà de zìxíngchē (sì) Lǎorén de gùshi",
+"Chiếc xe đạp biết nói, kỳ 4: Câu chuyện của ông già"
+],
+"s": [
+[
+"二十分钟以后，他们找到了那家面包店。",
+"Èrshí fēnzhōng yǐhòu, tāmen zhǎodàole nà jiā miànbāodiàn.",
+"Hai mươi phút sau, họ tìm được tiệm bánh mì đó."
+],
+[
+"孩子的妈妈站在门口，看见孩子就跑过来。",
+"Háizi de māma zhàn zài ménkǒu, kànjiàn háizi jiù pǎo guòlái.",
+"Mẹ đứa bé đứng ở cửa, thấy con liền chạy tới."
+],
+[
+"店里走出来一位老人，大明认识他，他就是卖车的人！",
+"Diàn lǐ zǒu chūlái yī wèi lǎorén, Dàmíng rènshi tā, tā jiù shì mài chē de rén!",
+"Từ trong tiệm bước ra một ông già, Đại Minh nhận ra ông, chính là người bán xe!"
+],
+[
+"老人看着小绿，说：“它又帮助人了。”",
+"Lǎorén kànzhe Xiǎo Lǜ, shuō: “Tā yòu bāngzhù rén le.”",
+"Ông nhìn Tiểu Lục, nói: “Nó lại giúp người rồi.”"
+],
+[
+"“以前它是我的，我们一起送了三十年面包。”",
+"“Yǐqián tā shì wǒ de, wǒmen yīqǐ sòngle sānshí nián miànbāo.”",
+"“Trước đây nó là của ta, chúng ta cùng giao bánh mì ba mươi năm.”"
+],
+[
+"“现在我老了，骑不动了，但是它还想每天出去看看。”",
+"“Xiànzài wǒ lǎo le, qí bù dòng le, dànshì tā hái xiǎng měi tiān chūqù kànkan.”",
+"“Giờ ta già rồi, không đạp nổi nữa, nhưng nó vẫn muốn ngày nào cũng ra ngoài.”"
+],
+[
+"大明说：“您放心，我每个周末都带它回来看您。”",
+"Dàmíng shuō: “Nín fàngxīn, wǒ měi gè zhōumò dōu dài tā huílái kàn nín.”",
+"Đại Minh nói: “Bác yên tâm, cuối tuần nào cháu cũng đưa nó về thăm bác.”"
+],
+[
+"小绿高兴地说：“好啊！不过，你还是太重了！”",
+"Xiǎo Lǜ gāoxìng de shuō: “Hǎo a! Bùguò, nǐ háishi tài zhòng le!”",
+"Tiểu Lục vui vẻ nói: “Hay quá! Nhưng mà anh vẫn nặng quá!”"
+]
+],
+"extra": [
+[
+"面包",
+"miànbāo",
+"bánh mì"
+],
+[
+"放心",
+"fàngxīn",
+"yên tâm"
+],
+[
+"骑不动",
+"qí bù dòng",
+"không đạp nổi"
+]
+],
+"q": [
+{
+"q": [
+"老人为什么卖了自行车？",
+"Lǎorén wèi shénme màile zìxíngchē?",
+"Vì sao ông già bán xe?"
+],
+"o": [
+[
+"车坏了",
+"chē huài le",
+"xe hỏng"
+],
+[
+"他老了，骑不动了",
+"tā lǎo le, qí bù dòng le",
+"ông già, không đạp nổi nữa"
+],
+[
+"他要买新车",
+"tā yào mǎi xīn chē",
+"ông muốn mua xe mới"
+]
+],
+"a": 1
+},
+{
+"q": [
+"大明周末要做什么？",
+"Dàmíng zhōumò yào zuò shénme?",
+"Cuối tuần Đại Minh sẽ làm gì?"
+],
+"o": [
+[
+"带小绿看老人",
+"dài Xiǎo Lǜ kàn lǎorén",
+"đưa Tiểu Lục đến thăm ông"
+],
+[
+"去市场卖车",
+"qù shìchǎng mài chē",
+"ra chợ bán xe"
+]
+],
+"a": 0
+}
+],
+"task": "Viết 4 câu kể tiếp câu chuyện: sau đó Tiểu Lục và Đại Minh còn làm gì?"
+},
+{
+"id": "ky4-1",
+"kind": "Truyện dài kỳ",
+"lv": 3,
+"l": "HSK 3",
+"title": [
+"第十三层（一）电梯",
+"Dì-shísān céng (yī) Diàntī",
+"Tầng mười ba, kỳ 1: Thang máy"
+],
+"s": [
+[
+"小安在一个旧办公楼里上班，楼一共有十二层。",
+"Xiǎo Ān zài yī gè jiù bàngōnglóu lǐ shàngbān, lóu yīgòng yǒu shí'èr céng.",
+"Tiểu An làm việc trong một tòa nhà văn phòng cũ, cả tòa có mười hai tầng."
+],
+[
+"星期五晚上，她工作到九点才下班。",
+"Xīngqīwǔ wǎnshang, tā gōngzuò dào jiǔ diǎn cái xiàbān.",
+"Tối thứ sáu, cô làm đến chín giờ mới về."
+],
+[
+"办公室里一个人也没有，外面下着大雨。",
+"Bàngōngshì lǐ yī gè rén yě méiyǒu, wàimiàn xiàzhe dàyǔ.",
+"Trong văn phòng không còn ai, bên ngoài mưa to."
+],
+[
+"她走进电梯，想去一层，可是灯突然灭了。",
+"Tā zǒujìn diàntī, xiǎng qù yī céng, kěshì dēng tūrán miè le.",
+"Cô bước vào thang máy, định xuống tầng một, nhưng đèn bỗng tắt."
+],
+[
+"过了一会儿，灯又亮了，电梯开始往上走。",
+"Guòle yīhuìr, dēng yòu liàng le, diàntī kāishǐ wǎng shàng zǒu.",
+"Một lúc sau đèn lại sáng, thang máy bắt đầu đi lên."
+],
+[
+"“十、十一、十二……”小安看着数字。",
+"“Shí, shíyī, shí'èr……” Xiǎo Ān kànzhe shùzì.",
+"“Mười, mười một, mười hai…” Tiểu An nhìn con số."
+],
+[
+"电梯没有停，上面出现了一个新的数字：十三。",
+"Diàntī méiyǒu tíng, shàngmiàn chūxiànle yī gè xīn de shùzì: shísān.",
+"Thang máy không dừng, phía trên hiện ra một con số mới: mười ba."
+],
+[
+"门慢慢地打开了。",
+"Mén mànmàn de dǎkāi le.",
+"Cửa từ từ mở ra."
+]
+],
+"extra": [
+[
+"层",
+"céng",
+"tầng"
+],
+[
+"灭",
+"miè",
+"tắt"
+],
+[
+"数字",
+"shùzì",
+"con số"
+],
+[
+"出现",
+"chūxiàn",
+"xuất hiện"
+]
+],
+"q": [
+{
+"q": [
+"这个楼有几层？",
+"Zhège lóu yǒu jǐ céng?",
+"Tòa nhà này có mấy tầng?"
+],
+"o": [
+[
+"十层",
+"shí céng",
+"mười tầng"
+],
+[
+"十二层",
+"shí'èr céng",
+"mười hai tầng"
+],
+[
+"十三层",
+"shísān céng",
+"mười ba tầng"
+]
+],
+"a": 1
+},
+{
+"q": [
+"小安为什么九点才下班？",
+"Xiǎo Ān wèi shénme jiǔ diǎn cái xiàbān?",
+"Vì sao Tiểu An chín giờ mới về?"
+],
+"o": [
+[
+"工作很多",
+"gōngzuò hěn duō",
+"nhiều việc"
+],
+[
+"在等朋友",
+"zài děng péngyou",
+"đợi bạn"
+]
+],
+"a": 0
+}
+],
+"task": "Đoán xem sau cánh cửa có gì. Viết 3 câu."
+},
+{
+"id": "ky4-2",
+"kind": "Truyện dài kỳ",
+"lv": 3,
+"l": "HSK 3",
+"title": [
+"第十三层（二）忘了的东西",
+"Dì-shísān céng (èr) Wàngle de dōngxi",
+"Tầng mười ba, kỳ 2: Những thứ bị quên"
+],
+"s": [
+[
+"门外是一个很长很安静的房间。",
+"Mén wài shì yī gè hěn cháng hěn ānjìng de fángjiān.",
+"Ngoài cửa là một căn phòng rất dài và rất yên tĩnh."
+],
+[
+"房间里到处都是东西：雨伞、手机、书、钥匙，还有小孩子的鞋。",
+"Fángjiān lǐ dàochù dōu shì dōngxi: yǔsǎn, shǒujī, shū, yàoshi, hái yǒu xiǎo háizi de xié.",
+"Trong phòng chỗ nào cũng có đồ: ô, điện thoại, sách, chìa khóa, cả giày trẻ con."
+],
+[
+"每个东西上面都有一张小纸，纸上写着名字。",
+"Měi gè dōngxi shàngmiàn dōu yǒu yī zhāng xiǎo zhǐ, zhǐ shang xiězhe míngzi.",
+"Trên mỗi món có một mẩu giấy nhỏ, trên giấy ghi tên."
+],
+[
+"一位老奶奶坐在桌子后面喝茶。",
+"Yī wèi lǎo nǎinai zuò zài zhuōzi hòumiàn hē chá.",
+"Một bà cụ ngồi sau bàn uống trà."
+],
+[
+"她看见小安，笑着说：“你来了。这里是第十三层。”",
+"Tā kànjiàn Xiǎo Ān, xiàozhe shuō: “Nǐ lái le. Zhèlǐ shì dì-shísān céng.”",
+"Bà thấy Tiểu An, cười nói: “Cháu đến rồi à. Đây là tầng mười ba.”"
+],
+[
+"“人们忘了的东西，都会来到这里。”",
+"“Rénmen wàngle de dōngxi, dōu huì láidào zhèlǐ.”",
+"“Những thứ người ta quên đều sẽ đến đây.”"
+],
+[
+"小安说：“可是我没忘什么东西啊。”",
+"Xiǎo Ān shuō: “Kěshì wǒ méi wàng shénme dōngxi a.”",
+"Tiểu An nói: “Nhưng cháu có quên gì đâu.”"
+],
+[
+"老奶奶看着她说：“真的吗？你再好好想想。”",
+"Lǎo nǎinai kànzhe tā shuō: “Zhēn de ma? Nǐ zài hǎohǎo xiǎngxiang.”",
+"Bà cụ nhìn cô nói: “Thật không? Cháu nghĩ kỹ lại xem.”"
+]
+],
+"extra": [
+[
+"雨伞",
+"yǔsǎn",
+"ô"
+],
+[
+"钥匙",
+"yàoshi",
+"chìa khóa"
+],
+[
+"到处",
+"dàochù",
+"khắp nơi"
+]
+],
+"q": [
+{
+"q": [
+"房间里的东西是哪儿来的？",
+"Fángjiān lǐ de dōngxi shì nǎr lái de?",
+"Đồ trong phòng từ đâu ra?"
+],
+"o": [
+[
+"老奶奶买的",
+"lǎo nǎinai mǎi de",
+"bà cụ mua"
+],
+[
+"人们忘了的",
+"rénmen wàngle de",
+"người ta bỏ quên"
+],
+[
+"小安带来的",
+"Xiǎo Ān dàilái de",
+"Tiểu An mang tới"
+]
+],
+"a": 1
+},
+{
+"q": [
+"小安觉得自己忘了东西吗？",
+"Xiǎo Ān juéde zìjǐ wàngle dōngxi ma?",
+"Tiểu An có nghĩ mình quên gì không?"
+],
+"o": [
+[
+"没有",
+"méiyǒu",
+"không"
+],
+[
+"忘了很多",
+"wàngle hěn duō",
+"quên nhiều"
+]
+],
+"a": 0
+}
+],
+"task": "Bạn từng bỏ quên món gì? Viết 3 câu."
+},
+{
+"id": "ky4-3",
+"kind": "Truyện dài kỳ",
+"lv": 3,
+"l": "HSK 3",
+"title": [
+"第十三层（三）红色的盒子",
+"Dì-shísān céng (sān) Hóngsè de hézi",
+"Tầng mười ba, kỳ 3: Chiếc hộp đỏ"
+],
+"s": [
+[
+"小安一边走一边看，想找到自己的名字。",
+"Xiǎo Ān yībiān zǒu yībiān kàn, xiǎng zhǎodào zìjǐ de míngzi.",
+"Tiểu An vừa đi vừa nhìn, muốn tìm tên mình."
+],
+[
+"在房间的最后，她看见了一个红色的盒子。",
+"Zài fángjiān de zuìhòu, tā kànjiànle yī gè hóngsè de hézi.",
+"Ở cuối phòng, cô thấy một chiếc hộp đỏ."
+],
+[
+"盒子上写着“小安，八岁”。",
+"Hézi shang xiězhe “Xiǎo Ān, bā suì”.",
+"Trên hộp ghi “Tiểu An, tám tuổi”."
+],
+[
+"她打开盒子，里面有一张画和一支铅笔。",
+"Tā dǎkāi hézi, lǐmiàn yǒu yī zhāng huà hé yī zhī qiānbǐ.",
+"Cô mở hộp, bên trong có một bức tranh và một cây bút chì."
+],
+[
+"画上有一个女孩儿和一位老人，他们在河边画画儿。",
+"Huà shang yǒu yī gè nǚháir hé yī wèi lǎorén, tāmen zài hébiān huà huàr.",
+"Trong tranh có một cô bé và một ông cụ, họ đang vẽ bên bờ sông."
+],
+[
+"小安想起来了，那位老人是她的爷爷。",
+"Xiǎo Ān xiǎng qǐlái le, nà wèi lǎorén shì tā de yéye.",
+"Tiểu An nhớ ra, ông cụ ấy là ông nội cô."
+],
+[
+"小时候，她每天跟爷爷学画画儿，还说：“我长大了要当画家！”",
+"Xiǎoshíhou, tā měi tiān gēn yéye xué huà huàr, hái shuō: “Wǒ zhǎngdàle yào dāng huàjiā!”",
+"Hồi nhỏ, ngày nào cô cũng học vẽ với ông, còn nói: “Lớn lên cháu sẽ làm họa sĩ!”"
+],
+[
+"后来学习忙了，工作也忙了，她已经十年没画过画儿了。",
+"Hòulái xuéxí máng le, gōngzuò yě máng le, tā yǐjīng shí nián méi huàguo huàr le.",
+"Về sau việc học bận, việc làm cũng bận, đã mười năm cô không vẽ."
+]
+],
+"extra": [
+[
+"盒子",
+"hézi",
+"cái hộp"
+],
+[
+"铅笔",
+"qiānbǐ",
+"bút chì"
+],
+[
+"画家",
+"huàjiā",
+"họa sĩ"
+],
+[
+"长大",
+"zhǎngdà",
+"lớn lên"
+]
+],
+"q": [
+{
+"q": [
+"盒子里有什么？",
+"Hézi lǐ yǒu shénme?",
+"Trong hộp có gì?"
+],
+"o": [
+[
+"画和铅笔",
+"huà hé qiānbǐ",
+"tranh và bút chì"
+],
+[
+"钱和手机",
+"qián hé shǒujī",
+"tiền và điện thoại"
+],
+[
+"一双鞋",
+"yī shuāng xié",
+"một đôi giày"
+]
+],
+"a": 0
+},
+{
+"q": [
+"小安忘了什么？",
+"Xiǎo Ān wàngle shénme?",
+"Tiểu An đã quên điều gì?"
+],
+"o": [
+[
+"家里的钥匙",
+"jiālǐ de yàoshi",
+"chìa khóa nhà"
+],
+[
+"想当画家的事",
+"xiǎng dāng huàjiā de shì",
+"ước mơ làm họa sĩ"
+]
+],
+"a": 1
+}
+],
+"task": "Hồi nhỏ bạn muốn làm nghề gì? Viết 3 câu."
+},
+{
+"id": "ky4-4",
+"kind": "Truyện dài kỳ",
+"lv": 3,
+"l": "HSK 3",
+"title": [
+"第十三层（四）下楼",
+"Dì-shísān céng (sì) Xià lóu",
+"Tầng mười ba, kỳ 4: Đi xuống"
+],
+"s": [
+[
+"小安拿着画，哭了。",
+"Xiǎo Ān názhe huà, kū le.",
+"Tiểu An cầm bức tranh, khóc."
+],
+[
+"老奶奶走过来问：“你想把它带走吗？”",
+"Lǎo nǎinai zǒu guòlái wèn: “Nǐ xiǎng bǎ tā dàizǒu ma?”",
+"Bà cụ đi tới hỏi: “Cháu có muốn mang nó đi không?”"
+],
+[
+"“可以吗？”“当然，这是你的。不过有一个要求。”",
+"“Kěyǐ ma?” “Dāngrán, zhè shì nǐ de. Bùguò yǒu yī gè yāoqiú.”",
+"“Được ạ?” “Tất nhiên, nó là của cháu. Nhưng có một yêu cầu.”"
+],
+[
+"“如果你再忘了它，它就不会回到这里了。”",
+"“Rúguǒ nǐ zài wàngle tā, tā jiù bù huì huídào zhèlǐ le.”",
+"“Nếu cháu quên nó lần nữa, nó sẽ không quay lại đây đâu.”"
+],
+[
+"小安说：“我不会再忘了。”",
+"Xiǎo Ān shuō: “Wǒ bù huì zài wàng le.”",
+"Tiểu An nói: “Cháu sẽ không quên nữa.”"
+],
+[
+"她走进电梯，门关上了，数字开始变小：十二、十一、十……",
+"Tā zǒujìn diàntī, mén guānshàng le, shùzì kāishǐ biàn xiǎo: shí'èr, shíyī, shí……",
+"Cô vào thang máy, cửa đóng lại, con số nhỏ dần: mười hai, mười một, mười…"
+],
+[
+"到了一层，雨已经停了，天上有很多星星。",
+"Dàole yī céng, yǔ yǐjīng tíng le, tiānshàng yǒu hěn duō xīngxing.",
+"Xuống đến tầng một, mưa đã tạnh, trên trời có rất nhiều sao."
+],
+[
+"她回头看电梯，上面的数字只到十二。",
+"Tā huítóu kàn diàntī, shàngmiàn de shùzì zhǐ dào shí'èr.",
+"Cô ngoái nhìn thang máy, con số phía trên chỉ đến mười hai."
+],
+[
+"可是那张画，还在她的手里。",
+"Kěshì nà zhāng huà, hái zài tā de shǒu lǐ.",
+"Nhưng bức tranh ấy vẫn ở trong tay cô."
+]
+],
+"extra": [
+[
+"要求",
+"yāoqiú",
+"yêu cầu"
+],
+[
+"星星",
+"xīngxing",
+"ngôi sao"
+],
+[
+"回头",
+"huítóu",
+"ngoái lại"
+]
+],
+"q": [
+{
+"q": [
+"老奶奶的要求是什么？",
+"Lǎo nǎinai de yāoqiú shì shénme?",
+"Yêu cầu của bà cụ là gì?"
+],
+"o": [
+[
+"不能再忘了它",
+"bù néng zài wàngle tā",
+"không được quên nó nữa"
+],
+[
+"要给她钱",
+"yào gěi tā qián",
+"phải đưa tiền cho bà"
+],
+[
+"明天再来",
+"míngtiān zài lái",
+"mai lại đến"
+]
+],
+"a": 0
+},
+{
+"q": [
+"到了一层，天气怎么样？",
+"Dàole yī céng, tiānqì zěnmeyàng?",
+"Xuống tầng một, trời thế nào?"
+],
+"o": [
+[
+"还在下雨",
+"hái zài xià yǔ",
+"vẫn mưa"
+],
+[
+"雨停了",
+"yǔ tíng le",
+"mưa tạnh"
+]
+],
+"a": 1
+}
+],
+"task": "Nếu được mang về một thứ đã quên, bạn chọn gì? Viết 3 câu."
+},
+{
+"id": "ky4-5",
+"kind": "Truyện dài kỳ",
+"lv": 3,
+"l": "HSK 3",
+"title": [
+"第十三层（五）新的画",
+"Dì-shísān céng (wǔ) Xīn de huà",
+"Tầng mười ba, kỳ 5: Bức tranh mới"
+],
+"s": [
+[
+"第二天早上，小安去商店买了纸和颜色笔。",
+"Dì-èr tiān zǎoshang, Xiǎo Ān qù shāngdiàn mǎile zhǐ hé yánsè bǐ.",
+"Sáng hôm sau, Tiểu An đến cửa hàng mua giấy và bút màu."
+],
+[
+"刚开始她画得很慢，也不好看。",
+"Gāng kāishǐ tā huà de hěn màn, yě bù hǎokàn.",
+"Ban đầu cô vẽ rất chậm, cũng không đẹp."
+],
+[
+"但是她一直坚持，每天晚上画半个小时。",
+"Dànshì tā yīzhí jiānchí, měi tiān wǎnshang huà bàn gè xiǎoshí.",
+"Nhưng cô luôn kiên trì, mỗi tối vẽ nửa tiếng."
+],
+[
+"半年以后，同事们都说她变了，越来越爱笑。",
+"Bàn nián yǐhòu, tóngshìmen dōu shuō tā biàn le, yuè lái yuè ài xiào.",
+"Nửa năm sau, đồng nghiệp đều bảo cô khác đi, ngày càng hay cười."
+],
+[
+"公司的墙上也有了她的画：一个很长的房间，一位喝茶的老奶奶。",
+"Gōngsī de qiáng shang yě yǒule tā de huà: yī gè hěn cháng de fángjiān, yī wèi hē chá de lǎo nǎinai.",
+"Trên tường công ty cũng có tranh của cô: một căn phòng rất dài, một bà cụ đang uống trà."
+],
+[
+"有一天，一个新同事站在画前面，看了很久。",
+"Yǒu yī tiān, yī gè xīn tóngshì zhàn zài huà qiánmiàn, kànle hěn jiǔ.",
+"Một hôm, một đồng nghiệp mới đứng trước bức tranh, nhìn rất lâu."
+],
+[
+"“这个地方，”他小声说，“我昨天晚上好像去过。”",
+"“Zhège dìfang,” tā xiǎoshēng shuō, “wǒ zuótiān wǎnshang hǎoxiàng qùguo.”",
+"“Chỗ này”, anh ta nói nhỏ, “hình như tối qua tôi đã đến.”"
+],
+[
+"小安笑了：“那你找到了什么？”",
+"Xiǎo Ān xiào le: “Nà nǐ zhǎodàole shénme?”",
+"Tiểu An cười: “Thế anh tìm thấy gì?”"
+]
+],
+"extra": [
+[
+"墙",
+"qiáng",
+"tường"
+],
+[
+"坚持",
+"jiānchí",
+"kiên trì"
+],
+[
+"好像",
+"hǎoxiàng",
+"hình như"
+]
+],
+"q": [
+{
+"q": [
+"小安每天晚上做什么？",
+"Xiǎo Ān měi tiān wǎnshang zuò shénme?",
+"Mỗi tối Tiểu An làm gì?"
+],
+"o": [
+[
+"画画儿",
+"huà huàr",
+"vẽ tranh"
+],
+[
+"加班",
+"jiābān",
+"tăng ca"
+],
+[
+"喝茶",
+"hē chá",
+"uống trà"
+]
+],
+"a": 0
+},
+{
+"q": [
+"新同事为什么看了很久？",
+"Xīn tóngshì wèi shénme kànle hěn jiǔ?",
+"Vì sao đồng nghiệp mới nhìn rất lâu?"
+],
+"o": [
+[
+"他想买画",
+"tā xiǎng mǎi huà",
+"anh ta muốn mua tranh"
+],
+[
+"他好像去过那个地方",
+"tā hǎoxiàng qùguo nàge dìfang",
+"hình như anh ta từng đến đó"
+]
+],
+"a": 1
+}
+],
+"task": "Người đồng nghiệp mới tìm thấy gì? Viết tiếp câu chuyện 4 câu."
+},
+{
+"id": "ky5-1",
+"kind": "Truyện dài kỳ",
+"lv": 2,
+"l": "HSK 2",
+"title": [
+"小猫去哪儿了？（一）没有回家",
+"Xiǎo māo qù nǎr le? (yī) Méiyǒu huí jiā",
+"Mèo con đi đâu rồi? Kỳ 1: Không về nhà"
+],
+"s": [
+[
+"我有一只小猫，它叫“米饭”。",
+"Wǒ yǒu yī zhī xiǎo māo, tā jiào “Mǐfàn”.",
+"Tôi có một con mèo nhỏ, tên nó là “Cơm”."
+],
+[
+"米饭是白色的，眼睛很大。",
+"Mǐfàn shì báisè de, yǎnjing hěn dà.",
+"Cơm màu trắng, mắt rất to."
+],
+[
+"它每天早上出去玩儿，晚上六点回来吃饭。",
+"Tā měi tiān zǎoshang chūqù wánr, wǎnshang liù diǎn huílái chīfàn.",
+"Mỗi sáng nó ra ngoài chơi, sáu giờ tối về ăn cơm."
+],
+[
+"今天六点，米饭没有回来。",
+"Jīntiān liù diǎn, Mǐfàn méiyǒu huílái.",
+"Hôm nay sáu giờ, Cơm không về."
+],
+[
+"七点了，它还没回来。",
+"Qī diǎn le, tā hái méi huílái.",
+"Bảy giờ rồi, nó vẫn chưa về."
+],
+[
+"我在门口叫：“米饭！米饭！”",
+"Wǒ zài ménkǒu jiào: “Mǐfàn! Mǐfàn!”",
+"Tôi đứng ở cửa gọi: “Cơm ơi! Cơm ơi!”"
+],
+[
+"旁边的人笑了：“你想吃米饭吗？”",
+"Pángbiān de rén xiào le: “Nǐ xiǎng chī mǐfàn ma?”",
+"Người bên cạnh cười: “Cháu muốn ăn cơm à?”"
+],
+[
+"我说：“不是，米饭是我的猫！”",
+"Wǒ shuō: “Bù shì, Mǐfàn shì wǒ de māo!”",
+"Tôi nói: “Không ạ, Cơm là con mèo của cháu!”"
+]
+],
+"extra": [
+[
+"猫",
+"māo",
+"con mèo"
+],
+[
+"眼睛",
+"yǎnjing",
+"mắt"
+],
+[
+"米饭",
+"mǐfàn",
+"cơm"
+]
+],
+"q": [
+{
+"q": [
+"米饭每天几点回来？",
+"Mǐfàn měi tiān jǐ diǎn huílái?",
+"Mỗi ngày Cơm về lúc mấy giờ?"
+],
+"o": [
+[
+"六点",
+"liù diǎn",
+"sáu giờ"
+],
+[
+"七点",
+"qī diǎn",
+"bảy giờ"
+],
+[
+"八点",
+"bā diǎn",
+"tám giờ"
+]
+],
+"a": 0
+},
+{
+"q": [
+"“米饭”是谁？",
+"“Mǐfàn” shì shéi?",
+"“Cơm” là ai?"
+],
+"o": [
+[
+"一个人",
+"yī gè rén",
+"một người"
+],
+[
+"一只猫",
+"yī zhī māo",
+"một con mèo"
+]
+],
+"a": 1
+}
+],
+"task": "Viết 3 câu tả một con vật: tên là gì, màu gì, thích làm gì."
+},
+{
+"id": "ky5-2",
+"kind": "Truyện dài kỳ",
+"lv": 2,
+"l": "HSK 2",
+"title": [
+"小猫去哪儿了？（二）问一问",
+"Xiǎo māo qù nǎr le? (èr) Wèn yī wèn",
+"Mèo con đi đâu rồi? Kỳ 2: Hỏi thăm"
+],
+"s": [
+[
+"第二天，我拿着米饭的照片去问大家。",
+"Dì-èr tiān, wǒ názhe Mǐfàn de zhàopiàn qù wèn dàjiā.",
+"Hôm sau, tôi cầm ảnh của Cơm đi hỏi mọi người."
+],
+[
+"我先问商店里的阿姨。",
+"Wǒ xiān wèn shāngdiàn lǐ de āyí.",
+"Đầu tiên tôi hỏi cô ở cửa hàng."
+],
+[
+"阿姨说：“昨天下午它在我这儿，吃了一点儿鱼。”",
+"Āyí shuō: “Zuótiān xiàwǔ tā zài wǒ zhèr, chīle yīdiǎnr yú.”",
+"Cô nói: “Chiều qua nó ở chỗ cô, ăn một ít cá.”"
+],
+[
+"我问：“后来呢？”",
+"Wǒ wèn: “Hòulái ne?”",
+"Tôi hỏi: “Sau đó thì sao ạ?”"
+],
+[
+"阿姨说：“后来它去学校那边了。”",
+"Āyí shuō: “Hòulái tā qù xuéxiào nàbian le.”",
+"Cô nói: “Sau đó nó đi về phía trường học.”"
+],
+[
+"我跑到学校，问一个踢足球的男孩儿。",
+"Wǒ pǎodào xuéxiào, wèn yī gè tī zúqiú de nánháir.",
+"Tôi chạy đến trường, hỏi một cậu bé đang đá bóng."
+],
+[
+"他说：“我见过它！它看我们踢球，看了一个小时。”",
+"Tā shuō: “Wǒ jiànguo tā! Tā kàn wǒmen tī qiú, kànle yī gè xiǎoshí.”",
+"Cậu nói: “Em thấy nó rồi! Nó xem bọn em đá bóng, xem cả tiếng.”"
+],
+[
+"“我们回家的时候，它跟着一位老人走了。”",
+"“Wǒmen huí jiā de shíhou, tā gēnzhe yī wèi lǎorén zǒu le.”",
+"“Lúc bọn em về, nó đi theo một cụ già.”"
+]
+],
+"extra": [
+[
+"阿姨",
+"āyí",
+"cô"
+],
+[
+"鱼",
+"yú",
+"cá"
+],
+[
+"跟着",
+"gēnzhe",
+"đi theo"
+]
+],
+"q": [
+{
+"q": [
+"小猫在商店吃了什么？",
+"Xiǎo māo zài shāngdiàn chīle shénme?",
+"Mèo con ăn gì ở cửa hàng?"
+],
+"o": [
+[
+"鱼",
+"yú",
+"cá"
+],
+[
+"米饭",
+"mǐfàn",
+"cơm"
+],
+[
+"面包",
+"miànbāo",
+"bánh mì"
+]
+],
+"a": 0
+},
+{
+"q": [
+"小猫最后跟谁走了？",
+"Xiǎo māo zuìhòu gēn shéi zǒu le?",
+"Cuối cùng mèo con đi theo ai?"
+],
+"o": [
+[
+"踢球的男孩儿",
+"tī qiú de nánháir",
+"cậu bé đá bóng"
+],
+[
+"商店的阿姨",
+"shāngdiàn de āyí",
+"cô ở cửa hàng"
+],
+[
+"一位老人",
+"yī wèi lǎorén",
+"một cụ già"
+]
+],
+"a": 2
+}
+],
+"task": "Viết 3 câu hỏi bạn sẽ hỏi cụ già nếu gặp."
+},
+{
+"id": "ky5-3",
+"kind": "Truyện dài kỳ",
+"lv": 2,
+"l": "HSK 2",
+"title": [
+"小猫去哪儿了？（三）老人的家",
+"Xiǎo māo qù nǎr le? (sān) Lǎorén de jiā",
+"Mèo con đi đâu rồi? Kỳ 3: Nhà cụ già"
+],
+"s": [
+[
+"男孩儿告诉我，老人住在公园后面。",
+"Nánháir gàosu wǒ, lǎorén zhù zài gōngyuán hòumiàn.",
+"Cậu bé bảo tôi cụ già sống sau công viên."
+],
+[
+"我找到了一个小房子，门开着。",
+"Wǒ zhǎodàole yī gè xiǎo fángzi, mén kāizhe.",
+"Tôi tìm thấy một ngôi nhà nhỏ, cửa đang mở."
+],
+[
+"米饭坐在椅子上，旁边坐着一位老爷爷。",
+"Mǐfàn zuò zài yǐzi shang, pángbiān zuòzhe yī wèi lǎo yéye.",
+"Cơm ngồi trên ghế, bên cạnh là một ông cụ."
+],
+[
+"爷爷在看报纸，米饭在睡觉。",
+"Yéye zài kàn bàozhǐ, Mǐfàn zài shuìjiào.",
+"Ông đang đọc báo, Cơm đang ngủ."
+],
+[
+"我说：“爷爷，您好！这是我的猫。”",
+"Wǒ shuō: “Yéye, nín hǎo! Zhè shì wǒ de māo.”",
+"Tôi nói: “Cháu chào ông! Đây là mèo của cháu.”"
+],
+[
+"爷爷说：“对不起，它昨天自己进来的。”",
+"Yéye shuō: “Duìbuqǐ, tā zuótiān zìjǐ jìnlái de.”",
+"Ông nói: “Xin lỗi cháu, hôm qua nó tự vào.”"
+],
+[
+"“我一个人住，很长时间没有人来了。”",
+"“Wǒ yī gè rén zhù, hěn cháng shíjiān méiyǒu rén lái le.”",
+"“Ông sống một mình, lâu lắm rồi không ai đến.”"
+],
+[
+"“昨天晚上，我很高兴。”",
+"“Zuótiān wǎnshang, wǒ hěn gāoxìng.”",
+"“Tối qua ông vui lắm.”"
+]
+],
+"extra": [
+[
+"椅子",
+"yǐzi",
+"ghế"
+],
+[
+"报纸",
+"bàozhǐ",
+"báo"
+],
+[
+"自己",
+"zìjǐ",
+"tự mình"
+]
+],
+"q": [
+{
+"q": [
+"米饭在爷爷家做什么？",
+"Mǐfàn zài yéye jiā zuò shénme?",
+"Cơm làm gì ở nhà ông?"
+],
+"o": [
+[
+"吃鱼",
+"chī yú",
+"ăn cá"
+],
+[
+"睡觉",
+"shuìjiào",
+"ngủ"
+],
+[
+"踢球",
+"tī qiú",
+"đá bóng"
+]
+],
+"a": 1
+},
+{
+"q": [
+"爷爷为什么很高兴？",
+"Yéye wèi shénme hěn gāoxìng?",
+"Vì sao ông vui?"
+],
+"o": [
+[
+"有小猫来他家",
+"yǒu xiǎo māo lái tā jiā",
+"có mèo con đến nhà"
+],
+[
+"他买了新椅子",
+"tā mǎile xīn yǐzi",
+"ông mua ghế mới"
+]
+],
+"a": 0
+}
+],
+"task": "Theo bạn, “tôi” sẽ làm gì tiếp? Viết 3 câu."
+},
+{
+"id": "ky5-4",
+"kind": "Truyện dài kỳ",
+"lv": 2,
+"l": "HSK 2",
+"title": [
+"小猫去哪儿了？（四）两个家",
+"Xiǎo māo qù nǎr le? (sì) Liǎng gè jiā",
+"Mèo con đi đâu rồi? Kỳ 4: Hai ngôi nhà"
+],
+"s": [
+[
+"我想了想，说：“爷爷，我们以后可以常常来吗？”",
+"Wǒ xiǎngle xiǎng, shuō: “Yéye, wǒmen yǐhòu kěyǐ chángcháng lái ma?”",
+"Tôi nghĩ một lát rồi nói: “Ông ơi, sau này chúng cháu đến thường xuyên được không?”"
+],
+[
+"爷爷笑了：“太好了！我给你们做鱼吃。”",
+"Yéye xiào le: “Tài hǎo le! Wǒ gěi nǐmen zuò yú chī.”",
+"Ông cười: “Tốt quá! Ông nấu cá cho các cháu ăn.”"
+],
+[
+"从那天开始，米饭有了两个家。",
+"Cóng nà tiān kāishǐ, Mǐfàn yǒule liǎng gè jiā.",
+"Từ hôm đó, Cơm có hai ngôi nhà."
+],
+[
+"它上午在爷爷家睡觉，晚上回我家吃饭。",
+"Tā shàngwǔ zài yéye jiā shuìjiào, wǎnshang huí wǒ jiā chīfàn.",
+"Buổi sáng nó ngủ ở nhà ông, tối về nhà tôi ăn."
+],
+[
+"星期六，我和妈妈也去看爷爷。",
+"Xīngqīliù, wǒ hé māma yě qù kàn yéye.",
+"Thứ bảy, tôi và mẹ cũng đến thăm ông."
+],
+[
+"爷爷教我写汉字，我帮爷爷买东西。",
+"Yéye jiāo wǒ xiě Hànzì, wǒ bāng yéye mǎi dōngxi.",
+"Ông dạy tôi viết chữ Hán, tôi mua đồ giúp ông."
+],
+[
+"今天我学了一个新字：“家”。",
+"Jīntiān wǒ xuéle yī gè xīn zì: “jiā”.",
+"Hôm nay tôi học một chữ mới: “nhà”."
+],
+[
+"爷爷说：“有人等你的地方，就是家。”",
+"Yéye shuō: “Yǒu rén děng nǐ de dìfang, jiùshì jiā.”",
+"Ông nói: “Nơi có người đợi mình, đó là nhà.”"
+]
+],
+"extra": [
+[
+"常常",
+"chángcháng",
+"thường xuyên"
+],
+[
+"教",
+"jiāo",
+"dạy"
+],
+[
+"地方",
+"dìfang",
+"nơi"
+]
+],
+"q": [
+{
+"q": [
+"米饭晚上在哪儿吃饭？",
+"Mǐfàn wǎnshang zài nǎr chīfàn?",
+"Buổi tối Cơm ăn ở đâu?"
+],
+"o": [
+[
+"爷爷家",
+"yéye jiā",
+"nhà ông"
+],
+[
+"“我”家",
+"“wǒ” jiā",
+"nhà “tôi”"
+],
+[
+"商店",
+"shāngdiàn",
+"cửa hàng"
+]
+],
+"a": 1
+},
+{
+"q": [
+"爷爷教“我”什么？",
+"Yéye jiāo “wǒ” shénme?",
+"Ông dạy “tôi” gì?"
+],
+"o": [
+[
+"写汉字",
+"xiě Hànzì",
+"viết chữ Hán"
+],
+[
+"做鱼",
+"zuò yú",
+"nấu cá"
+]
+],
+"a": 0
+}
+],
+"task": "Với bạn, “nhà” là gì? Viết 3 câu."
+},
+{
+"id": "h2-xe-dap",
+"kind": "Bài văn",
+"lv": 2,
+"l": "HSK 2",
+"title": [
+"新自行车",
+"Xīn zìxíngchē",
+"Chiếc xe đạp mới"
+],
+"s": [
+[
+"我的学校离家不太远。",
+"Wǒ de xuéxiào lí jiā bù tài yuǎn.",
+"Trường tôi cách nhà không xa lắm."
+],
+[
+"以前我每天走路去学校，要走半个小时。",
+"Yǐqián wǒ měi tiān zǒulù qù xuéxiào, yào zǒu bàn gè xiǎoshí.",
+"Trước đây ngày nào tôi cũng đi bộ đến trường, mất nửa tiếng."
+],
+[
+"上个月是我的生日，爸爸送给我一辆自行车。",
+"Shàng gè yuè shì wǒ de shēngrì, bàba sòng gěi wǒ yī liàng zìxíngchē.",
+"Tháng trước sinh nhật tôi, bố tặng tôi một chiếc xe đạp."
+],
+[
+"车是蓝色的，我非常喜欢。",
+"Chē shì lánsè de, wǒ fēicháng xǐhuan.",
+"Xe màu xanh, tôi rất thích."
+],
+[
+"现在我骑车去学校，十分钟就到了。",
+"Xiànzài wǒ qí chē qù xuéxiào, shí fēnzhōng jiù dào le.",
+"Giờ tôi đạp xe đến trường, mười phút là đến."
+],
+[
+"早上我可以多睡二十分钟！",
+"Zǎoshang wǒ kěyǐ duō shuì èrshí fēnzhōng!",
+"Buổi sáng tôi được ngủ thêm hai mươi phút!"
+]
+],
+"extra": [
+[
+"辆",
+"liàng",
+"chiếc (xe)"
+],
+[
+"骑",
+"qí",
+"đạp, cưỡi"
+],
+[
+"送",
+"sòng",
+"tặng"
+]
+],
+"q": [
+{
+"q": [
+"自行车是谁送的？",
+"Zìxíngchē shì shéi sòng de?",
+"Ai tặng chiếc xe đạp?"
+],
+"o": [
+[
+"妈妈",
+"māma",
+"mẹ"
+],
+[
+"爸爸",
+"bàba",
+"bố"
+],
+[
+"朋友",
+"péngyou",
+"bạn"
+]
+],
+"a": 1
+},
+{
+"q": [
+"现在去学校要多长时间？",
+"Xiànzài qù xuéxiào yào duō cháng shíjiān?",
+"Giờ đến trường mất bao lâu?"
+],
+"o": [
+[
+"十分钟",
+"shí fēnzhōng",
+"mười phút"
+],
+[
+"二十分钟",
+"èrshí fēnzhōng",
+"hai mươi phút"
+],
+[
+"半个小时",
+"bàn gè xiǎoshí",
+"nửa tiếng"
+]
+],
+"a": 0
+}
+],
+"task": "Viết 3 câu: bạn đi học hoặc đi làm bằng gì, mất bao lâu?"
+},
+{
+"id": "h2-hoc-boi",
+"kind": "Bài văn",
+"lv": 2,
+"l": "HSK 2",
+"title": [
+"学游泳",
+"Xué yóuyǒng",
+"Học bơi"
+],
+"s": [
+[
+"天气很热，我和弟弟去学游泳。",
+"Tiānqì hěn rè, wǒ hé dìdi qù xué yóuyǒng.",
+"Trời rất nóng, tôi và em trai đi học bơi."
+],
+[
+"第一天，我很怕水，不敢下去。",
+"Dì-yī tiān, wǒ hěn pà shuǐ, bù gǎn xiàqù.",
+"Ngày đầu, tôi rất sợ nước, không dám xuống."
+],
+[
+"弟弟比我小三岁，可是他一点儿也不怕。",
+"Dìdi bǐ wǒ xiǎo sān suì, kěshì tā yīdiǎnr yě bù pà.",
+"Em trai kém tôi ba tuổi nhưng chẳng sợ chút nào."
+],
+[
+"老师说：“别怕，慢慢来，我在你旁边。”",
+"Lǎoshī shuō: “Bié pà, mànmàn lái, wǒ zài nǐ pángbiān.”",
+"Thầy nói: “Đừng sợ, từ từ thôi, thầy ở cạnh em.”"
+],
+[
+"学了两个星期，我已经会游五十米了。",
+"Xuéle liǎng gè xīngqī, wǒ yǐjīng huì yóu wǔshí mǐ le.",
+"Học hai tuần, tôi đã bơi được năm mươi mét."
+],
+[
+"现在我每个周末都想去游泳。",
+"Xiànzài wǒ měi gè zhōumò dōu xiǎng qù yóuyǒng.",
+"Giờ cuối tuần nào tôi cũng muốn đi bơi."
+]
+],
+"extra": [
+[
+"怕",
+"pà",
+"sợ"
+],
+[
+"敢",
+"gǎn",
+"dám"
+],
+[
+"米",
+"mǐ",
+"mét"
+]
+],
+"q": [
+{
+"q": [
+"第一天，“我”为什么不敢下去？",
+"Dì-yī tiān, “wǒ” wèi shénme bù gǎn xiàqù?",
+"Ngày đầu vì sao “tôi” không dám xuống?"
+],
+"o": [
+[
+"天气冷",
+"tiānqì lěng",
+"trời lạnh"
+],
+[
+"怕水",
+"pà shuǐ",
+"sợ nước"
+],
+[
+"生病了",
+"shēngbìng le",
+"bị ốm"
+]
+],
+"a": 1
+},
+{
+"q": [
+"“我”现在能游多少米？",
+"“Wǒ” xiànzài néng yóu duōshao mǐ?",
+"Giờ “tôi” bơi được bao nhiêu mét?"
+],
+"o": [
+[
+"十五米",
+"shíwǔ mǐ",
+"mười lăm mét"
+],
+[
+"三十米",
+"sānshí mǐ",
+"ba mươi mét"
+],
+[
+"五十米",
+"wǔshí mǐ",
+"năm mươi mét"
+]
+],
+"a": 2
+}
+],
+"task": "Viết 3 câu về một việc trước đây bạn sợ, bây giờ không sợ nữa."
+},
+{
+"id": "h2-di-cho",
+"kind": "Bài văn",
+"lv": 2,
+"l": "HSK 2",
+"title": [
+"和奶奶去市场",
+"Hé nǎinai qù shìchǎng",
+"Đi chợ cùng bà"
+],
+"s": [
+[
+"星期天早上，我和奶奶去市场买菜。",
+"Xīngqītiān zǎoshang, wǒ hé nǎinai qù shìchǎng mǎi cài.",
+"Sáng chủ nhật, tôi và bà đi chợ mua đồ ăn."
+],
+[
+"市场里人很多，东西也很多。",
+"Shìchǎng lǐ rén hěn duō, dōngxi yě hěn duō.",
+"Trong chợ rất đông người, đồ cũng rất nhiều."
+],
+[
+"奶奶问：“西瓜怎么卖？”",
+"Nǎinai wèn: “Xīguā zěnme mài?”",
+"Bà hỏi: “Dưa hấu bán thế nào?”"
+],
+[
+"“两块钱一斤，很甜！”卖西瓜的人说。",
+"“Liǎng kuài qián yī jīn, hěn tián!” mài xīguā de rén shuō.",
+"“Hai tệ một cân, ngọt lắm!”, người bán dưa nói."
+],
+[
+"奶奶买了一个大西瓜，还买了鱼和鸡蛋。",
+"Nǎinai mǎile yī gè dà xīguā, hái mǎile yú hé jīdàn.",
+"Bà mua một quả dưa to, còn mua cá và trứng."
+],
+[
+"西瓜太重了，我拿了一路，手都疼了。",
+"Xīguā tài zhòng le, wǒ nále yī lù, shǒu dōu téng le.",
+"Dưa nặng quá, tôi xách suốt đường, đau cả tay."
+],
+[
+"可是晚上吃西瓜的时候，我觉得很高兴。",
+"Kěshì wǎnshang chī xīguā de shíhou, wǒ juéde hěn gāoxìng.",
+"Nhưng tối đến lúc ăn dưa, tôi thấy rất vui."
+]
+],
+"extra": [
+[
+"市场",
+"shìchǎng",
+"chợ"
+],
+[
+"斤",
+"jīn",
+"cân Trung Quốc, bằng nửa ki-lô"
+],
+[
+"甜",
+"tián",
+"ngọt"
+],
+[
+"重",
+"zhòng",
+"nặng"
+]
+],
+"q": [
+{
+"q": [
+"西瓜多少钱一斤？",
+"Xīguā duōshao qián yī jīn?",
+"Dưa hấu bao nhiêu tiền một cân?"
+],
+"o": [
+[
+"一块",
+"yī kuài",
+"một tệ"
+],
+[
+"两块",
+"liǎng kuài",
+"hai tệ"
+],
+[
+"十块",
+"shí kuài",
+"mười tệ"
+]
+],
+"a": 1
+},
+{
+"q": [
+"“我”的手为什么疼？",
+"“Wǒ” de shǒu wèi shénme téng?",
+"Vì sao tay “tôi” đau?"
+],
+"o": [
+[
+"西瓜很重",
+"xīguā hěn zhòng",
+"dưa nặng"
+],
+[
+"写了很多字",
+"xiěle hěn duō zì",
+"viết nhiều chữ"
+],
+[
+"天气太冷",
+"tiānqì tài lěng",
+"trời quá lạnh"
+]
+],
+"a": 0
+}
+],
+"task": "Viết 3 câu: lần gần nhất bạn đi chợ hoặc siêu thị mua gì?"
+},
+{
+"id": "h2-tin-nhan",
+"kind": "Bài viết",
+"lv": 2,
+"l": "HSK 2",
+"title": [
+"手机短信",
+"Shǒujī duǎnxìn",
+"Mấy tin nhắn trong ngày"
+],
+"s": [
+[
+"“小雪，你到了吗？我在电影院门口。”",
+"“Xiǎo Xuě, nǐ dào le ma? Wǒ zài diànyǐngyuàn ménkǒu.”",
+"“Tiểu Tuyết, cậu đến chưa? Mình ở cửa rạp phim.”"
+],
+[
+"“对不起，我还在公共汽车上，可能要晚十分钟。”",
+"“Duìbuqǐ, wǒ hái zài gōnggòng qìchē shang, kěnéng yào wǎn shí fēnzhōng.”",
+"“Xin lỗi, mình vẫn trên xe buýt, chắc muộn mười phút.”"
+],
+[
+"“没关系，别着急。你想喝什么？我去买。”",
+"“Méi guānxi, bié zháojí. Nǐ xiǎng hē shénme? Wǒ qù mǎi.”",
+"“Không sao, đừng vội. Cậu muốn uống gì? Mình đi mua.”"
+],
+[
+"“我想喝热牛奶，谢谢！票你买了吗？”",
+"“Wǒ xiǎng hē rè niúnǎi, xièxie! Piào nǐ mǎi le ma?”",
+"“Mình muốn uống sữa nóng, cảm ơn nhé! Cậu mua vé chưa?”"
+],
+[
+"“买了，第六排，三点开始。”",
+"“Mǎi le, dì-liù pái, sān diǎn kāishǐ.”",
+"“Mua rồi, hàng thứ sáu, ba giờ bắt đầu.”"
+],
+[
+"“太好了！我下车了，马上就到。”",
+"“Tài hǎo le! Wǒ xià chē le, mǎshàng jiù dào.”",
+"“Tuyệt! Mình xuống xe rồi, đến ngay đây.”"
+]
+],
+"extra": [
+[
+"短信",
+"duǎnxìn",
+"tin nhắn"
+],
+[
+"排",
+"pái",
+"hàng"
+],
+[
+"马上",
+"mǎshàng",
+"ngay lập tức"
+]
+],
+"q": [
+{
+"q": [
+"小雪为什么晚到？",
+"Xiǎo Xuě wèi shénme wǎn dào?",
+"Vì sao Tiểu Tuyết đến muộn?"
+],
+"o": [
+[
+"她还在车上",
+"tā hái zài chē shang",
+"cô ấy còn trên xe"
+],
+[
+"她在买票",
+"tā zài mǎi piào",
+"cô ấy đang mua vé"
+],
+[
+"她在喝牛奶",
+"tā zài hē niúnǎi",
+"cô ấy đang uống sữa"
+]
+],
+"a": 0
+},
+{
+"q": [
+"他们要做什么？",
+"Tāmen yào zuò shénme?",
+"Họ định làm gì?"
+],
+"o": [
+[
+"去吃饭",
+"qù chīfàn",
+"đi ăn"
+],
+[
+"看电影",
+"kàn diànyǐng",
+"xem phim"
+],
+[
+"坐火车",
+"zuò huǒchē",
+"đi tàu hỏa"
+]
+],
+"a": 1
+}
+],
+"task": "Viết 3 tin nhắn hẹn một người bạn đi ăn."
+},
+{
+"id": "h2-tuyet",
+"kind": "Bài văn",
+"lv": 2,
+"l": "HSK 2",
+"title": [
+"第一次看见雪",
+"Dì-yī cì kànjiàn xuě",
+"Lần đầu thấy tuyết"
+],
+"s": [
+[
+"我是越南人，以前没看见过雪。",
+"Wǒ shì Yuènán rén, yǐqián méi kànjiànguo xuě.",
+"Tôi là người Việt Nam, trước đây chưa từng thấy tuyết."
+],
+[
+"去年冬天，我去哈尔滨旅游。",
+"Qùnián dōngtiān, wǒ qù Hā'ěrbīn lǚyóu.",
+"Mùa đông năm ngoái, tôi đi du lịch Cáp Nhĩ Tân."
+],
+[
+"早上起床，我往窗外看，外面都是白色的。",
+"Zǎoshang qǐchuáng, wǒ wǎng chuāng wài kàn, wàimiàn dōu shì báisè de.",
+"Sáng dậy, tôi nhìn ra cửa sổ, bên ngoài toàn màu trắng."
+],
+[
+"“下雪了！”我高兴得跳了起来。",
+"“Xià xuě le!” wǒ gāoxìng de tiàole qǐlái.",
+"“Tuyết rơi rồi!”, tôi vui đến nhảy cẫng lên."
+],
+[
+"我穿了三件衣服，还是觉得冷。",
+"Wǒ chuānle sān jiàn yīfu, háishi juéde lěng.",
+"Tôi mặc ba lớp áo mà vẫn thấy lạnh."
+],
+[
+"可是我在外面玩儿了一个上午，不想回去。",
+"Kěshì wǒ zài wàimiàn wánrle yī gè shàngwǔ, bù xiǎng huíqù.",
+"Nhưng tôi chơi bên ngoài cả buổi sáng, không muốn về."
+]
+],
+"extra": [
+[
+"雪",
+"xuě",
+"tuyết"
+],
+[
+"旅游",
+"lǚyóu",
+"du lịch"
+],
+[
+"跳",
+"tiào",
+"nhảy"
+]
+],
+"q": [
+{
+"q": [
+"“我”什么时候去的哈尔滨？",
+"“Wǒ” shénme shíhou qù de Hā'ěrbīn?",
+"“Tôi” đi Cáp Nhĩ Tân khi nào?"
+],
+"o": [
+[
+"去年夏天",
+"qùnián xiàtiān",
+"mùa hè năm ngoái"
+],
+[
+"去年冬天",
+"qùnián dōngtiān",
+"mùa đông năm ngoái"
+],
+[
+"今年春天",
+"jīnnián chūntiān",
+"mùa xuân năm nay"
+]
+],
+"a": 1
+},
+{
+"q": [
+"“我”为什么很高兴？",
+"“Wǒ” wèi shénme hěn gāoxìng?",
+"Vì sao “tôi” rất vui?"
+],
+"o": [
+[
+"看见雪了",
+"kànjiàn xuě le",
+"thấy tuyết rồi"
+],
+[
+"买了新衣服",
+"mǎile xīn yīfu",
+"mua áo mới"
+],
+[
+"要回家了",
+"yào huí jiā le",
+"sắp về nhà"
+]
+],
+"a": 0
+}
+],
+"task": "Viết 3 câu về một lần đầu tiên của bạn."
+},
+{
+"id": "h3-dien-thoai",
+"kind": "Bài viết",
+"lv": 3,
+"l": "HSK 3",
+"title": [
+"一天不用手机",
+"Yī tiān bù yòng shǒujī",
+"Một ngày không dùng điện thoại"
+],
+"s": [
+[
+"上个周末，我决定一天不用手机。",
+"Shàng gè zhōumò, wǒ juédìng yī tiān bù yòng shǒujī.",
+"Cuối tuần trước, tôi quyết định một ngày không dùng điện thoại."
+],
+[
+"早上起来，我的手一直在找手机，觉得很不习惯。",
+"Zǎoshang qǐlái, wǒ de shǒu yīzhí zài zhǎo shǒujī, juéde hěn bù xíguàn.",
+"Sáng dậy, tay tôi cứ tìm điện thoại, thấy rất không quen."
+],
+[
+"没有地图，我去朋友家的时候走错了路。",
+"Méiyǒu dìtú, wǒ qù péngyou jiā de shíhou zǒucuòle lù.",
+"Không có bản đồ, tôi đi nhầm đường khi đến nhà bạn."
+],
+[
+"但是我问了三个人，他们都很热情地帮助我。",
+"Dànshì wǒ wènle sān gè rén, tāmen dōu hěn rèqíng de bāngzhù wǒ.",
+"Nhưng tôi hỏi ba người, ai cũng nhiệt tình giúp."
+],
+[
+"吃饭的时候，我和朋友聊了很多，没有人低头看手机。",
+"Chīfàn de shíhou, wǒ hé péngyou liáole hěn duō, méiyǒu rén dītóu kàn shǒujī.",
+"Lúc ăn cơm, tôi và bạn nói chuyện rất nhiều, không ai cúi xem điện thoại."
+],
+[
+"晚上我看完了半本书，十点就睡着了。",
+"Wǎnshang wǒ kànwánle bàn běn shū, shí diǎn jiù shuìzháo le.",
+"Buổi tối tôi đọc xong nửa quyển sách, mười giờ đã ngủ."
+],
+[
+"我打算以后每个月都这样过一天。",
+"Wǒ dǎsuàn yǐhòu měi gè yuè dōu zhèyàng guò yī tiān.",
+"Tôi định sau này mỗi tháng đều sống một ngày như vậy."
+]
+],
+"extra": [
+[
+"习惯",
+"xíguàn",
+"quen, thói quen"
+],
+[
+"热情",
+"rèqíng",
+"nhiệt tình"
+],
+[
+"低头",
+"dītóu",
+"cúi đầu"
+],
+[
+"打算",
+"dǎsuàn",
+"dự định"
+]
+],
+"q": [
+{
+"q": [
+"“我”为什么走错了路？",
+"“Wǒ” wèi shénme zǒucuòle lù?",
+"Vì sao “tôi” đi nhầm đường?"
+],
+"o": [
+[
+"没有地图",
+"méiyǒu dìtú",
+"không có bản đồ"
+],
+[
+"下大雨",
+"xià dàyǔ",
+"mưa to"
+],
+[
+"朋友搬家了",
+"péngyou bānjiā le",
+"bạn chuyển nhà"
+]
+],
+"a": 0
+},
+{
+"q": [
+"“我”觉得这一天怎么样？",
+"“Wǒ” juéde zhè yī tiān zěnmeyàng?",
+"“Tôi” thấy ngày này thế nào?"
+],
+"o": [
+[
+"很没意思",
+"hěn méi yìsi",
+"rất chán"
+],
+[
+"不错，还想再做",
+"bùcuò, hái xiǎng zài zuò",
+"khá tốt, còn muốn làm nữa"
+],
+[
+"太累了",
+"tài lèi le",
+"quá mệt"
+]
+],
+"a": 1
+}
+],
+"task": "Viết 4 câu: nếu một ngày không có điện thoại, bạn sẽ làm gì?"
+},
+{
+"id": "h3-dan-piano",
+"kind": "Bài văn",
+"lv": 3,
+"l": "HSK 3",
+"title": [
+"楼上的钢琴声",
+"Lóu shàng de gāngqín shēng",
+"Tiếng đàn piano tầng trên"
+],
+"s": [
+[
+"我家楼上新搬来一家人。",
+"Wǒ jiā lóu shàng xīn bānlái yī jiā rén.",
+"Tầng trên nhà tôi mới có một gia đình chuyển đến."
+],
+[
+"每天晚上八点，都能听见有人在弹钢琴。",
+"Měi tiān wǎnshang bā diǎn, dōu néng tīngjiàn yǒu rén zài tán gāngqín.",
+"Tám giờ tối nào cũng nghe thấy có người đánh đàn piano."
+],
+[
+"刚开始弹得很不好，总是弹错，我有点儿生气。",
+"Gāng kāishǐ tán de hěn bù hǎo, zǒngshì táncuò, wǒ yǒudiǎnr shēngqì.",
+"Lúc đầu đàn rất dở, toàn sai, tôi hơi bực."
+],
+[
+"有一天，我在电梯里遇到一个七岁的小女孩儿。",
+"Yǒu yī tiān, wǒ zài diàntī lǐ yùdào yī gè qī suì de xiǎo nǚháir.",
+"Một hôm, tôi gặp một cô bé bảy tuổi trong thang máy."
+],
+[
+"她说：“叔叔，对不起，我弹得不好，我会努力的。”",
+"Tā shuō: “Shūshu, duìbuqǐ, wǒ tán de bù hǎo, wǒ huì nǔlì de.”",
+"Cô bé nói: “Chú ơi, cháu xin lỗi, cháu đàn chưa hay, cháu sẽ cố gắng.”"
+],
+[
+"听了她的话，我不好意思再生气了。",
+"Tīngle tā de huà, wǒ bù hǎoyìsi zài shēngqì le.",
+"Nghe cô bé nói, tôi ngại không dám bực nữa."
+],
+[
+"一年以后，她弹得越来越好听。",
+"Yī nián yǐhòu, tā tán de yuè lái yuè hǎotīng.",
+"Một năm sau, cô bé đàn ngày càng hay."
+],
+[
+"现在，八点的钢琴声是我一天中最喜欢的声音。",
+"Xiànzài, bā diǎn de gāngqín shēng shì wǒ yī tiān zhōng zuì xǐhuan de shēngyīn.",
+"Giờ tiếng đàn lúc tám giờ là âm thanh tôi thích nhất trong ngày."
+]
+],
+"extra": [
+[
+"弹钢琴",
+"tán gāngqín",
+"chơi piano"
+],
+[
+"电梯",
+"diàntī",
+"thang máy"
+],
+[
+"遇到",
+"yùdào",
+"gặp"
+],
+[
+"声音",
+"shēngyīn",
+"âm thanh"
+]
+],
+"q": [
+{
+"q": [
+"刚开始“我”为什么生气？",
+"Gāng kāishǐ “wǒ” wèi shénme shēngqì?",
+"Lúc đầu vì sao “tôi” bực?"
+],
+"o": [
+[
+"电梯坏了",
+"diàntī huài le",
+"thang máy hỏng"
+],
+[
+"钢琴弹得不好听",
+"gāngqín tán de bù hǎotīng",
+"đàn không hay"
+],
+[
+"小女孩儿不说话",
+"xiǎo nǚháir bù shuōhuà",
+"cô bé không nói gì"
+]
+],
+"a": 1
+},
+{
+"q": [
+"现在“我”觉得钢琴声怎么样？",
+"Xiànzài “wǒ” juéde gāngqín shēng zěnmeyàng?",
+"Giờ “tôi” thấy tiếng đàn thế nào?"
+],
+"o": [
+[
+"太大了",
+"tài dà le",
+"quá to"
+],
+[
+"很奇怪",
+"hěn qíguài",
+"rất lạ"
+],
+[
+"很喜欢",
+"hěn xǐhuan",
+"rất thích"
+]
+],
+"a": 2
+}
+],
+"task": "Viết 4 câu về một người hàng xóm của bạn."
+},
+{
+"id": "h3-lam-banh",
+"kind": "Bài văn",
+"lv": 3,
+"l": "HSK 3",
+"title": [
+"给妈妈做蛋糕",
+"Gěi māma zuò dàngāo",
+"Làm bánh tặng mẹ"
+],
+"s": [
+[
+"明天是妈妈的生日，我想自己做一个蛋糕。",
+"Míngtiān shì māma de shēngrì, wǒ xiǎng zìjǐ zuò yī gè dàngāo.",
+"Ngày mai là sinh nhật mẹ, tôi muốn tự làm một chiếc bánh."
+],
+[
+"我先在网上学了怎么做，然后去超市买鸡蛋、牛奶和糖。",
+"Wǒ xiān zài wǎng shang xuéle zěnme zuò, ránhòu qù chāoshì mǎi jīdàn, niúnǎi hé táng.",
+"Tôi học cách làm trên mạng trước, rồi đi siêu thị mua trứng, sữa và đường."
+],
+[
+"第一个蛋糕黑了，因为时间太长。",
+"Dì-yī gè dàngāo hēi le, yīnwèi shíjiān tài cháng.",
+"Chiếc đầu tiên bị cháy đen vì nướng quá lâu."
+],
+[
+"第二个蛋糕像饼干一样，又小又硬。",
+"Dì-èr gè dàngāo xiàng bǐnggān yīyàng, yòu xiǎo yòu yìng.",
+"Chiếc thứ hai như bánh quy, vừa nhỏ vừa cứng."
+],
+[
+"晚上十一点，第三个蛋糕终于做好了。",
+"Wǎnshang shíyī diǎn, dì-sān gè dàngāo zhōngyú zuòhǎo le.",
+"Mười một giờ đêm, chiếc thứ ba cuối cùng cũng xong."
+],
+[
+"虽然不太漂亮，但是很香。",
+"Suīrán bù tài piàoliang, dànshì hěn xiāng.",
+"Tuy không đẹp lắm nhưng rất thơm."
+],
+[
+"第二天，妈妈吃了一口，眼睛红了。",
+"Dì-èr tiān, māma chīle yī kǒu, yǎnjing hóng le.",
+"Hôm sau, mẹ ăn một miếng, mắt đỏ hoe."
+],
+[
+"她说：“这是我吃过的最好吃的蛋糕。”",
+"Tā shuō: “Zhè shì wǒ chīguo de zuì hǎochī de dàngāo.”",
+"Mẹ nói: “Đây là chiếc bánh ngon nhất mẹ từng ăn.”"
+]
+],
+"extra": [
+[
+"蛋糕",
+"dàngāo",
+"bánh ngọt"
+],
+[
+"像……一样",
+"xiàng … yīyàng",
+"giống như"
+],
+[
+"硬",
+"yìng",
+"cứng"
+],
+[
+"香",
+"xiāng",
+"thơm"
+]
+],
+"q": [
+{
+"q": [
+"第一个蛋糕为什么黑了？",
+"Dì-yī gè dàngāo wèi shénme hēi le?",
+"Vì sao chiếc đầu tiên bị đen?"
+],
+"o": [
+[
+"糖太多",
+"táng tài duō",
+"nhiều đường quá"
+],
+[
+"时间太长",
+"shíjiān tài cháng",
+"nướng quá lâu"
+],
+[
+"没放鸡蛋",
+"méi fàng jīdàn",
+"không cho trứng"
+]
+],
+"a": 1
+},
+{
+"q": [
+"“我”一共做了几个蛋糕？",
+"“Wǒ” yīgòng zuòle jǐ gè dàngāo?",
+"“Tôi” làm tất cả mấy chiếc bánh?"
+],
+"o": [
+[
+"一个",
+"yī gè",
+"một chiếc"
+],
+[
+"两个",
+"liǎng gè",
+"hai chiếc"
+],
+[
+"三个",
+"sān gè",
+"ba chiếc"
+]
+],
+"a": 2
+}
+],
+"task": "Viết 4 câu: bạn đã làm gì cho một người thân vào ngày sinh nhật?"
+},
+{
+"id": "h3-cho-lac",
+"kind": "Bài viết",
+"lv": 3,
+"l": "HSK 3",
+"title": [
+"找小狗",
+"Zhǎo xiǎo gǒu",
+"Tờ giấy tìm chó"
+],
+"s": [
+[
+"我家的小狗不见了，请大家帮忙！",
+"Wǒ jiā de xiǎo gǒu bù jiàn le, qǐng dàjiā bāngmáng!",
+"Chó nhà tôi bị lạc, xin mọi người giúp đỡ!"
+],
+[
+"它叫豆豆，两岁，白色的，耳朵是黑色的。",
+"Tā jiào Dòudou, liǎng suì, báisè de, ěrduo shì hēisè de.",
+"Nó tên Đậu Đậu, hai tuổi, màu trắng, tai màu đen."
+],
+[
+"星期三下午五点左右，它在公园东门附近跑丢了。",
+"Xīngqīsān xiàwǔ wǔ diǎn zuǒyòu, tā zài gōngyuán dōngmén fùjìn pǎodiū le.",
+"Khoảng năm giờ chiều thứ tư, nó chạy lạc gần cổng đông công viên."
+],
+[
+"它有点儿怕人，请不要在后面追它。",
+"Tā yǒudiǎnr pà rén, qǐng bùyào zài hòumiàn zhuī tā.",
+"Nó hơi sợ người, xin đừng đuổi theo nó."
+],
+[
+"如果看见它，请马上给我打电话，或者把它送到公园门口的商店。",
+"Rúguǒ kànjiàn tā, qǐng mǎshàng gěi wǒ dǎ diànhuà, huòzhě bǎ tā sòngdào gōngyuán ménkǒu de shāngdiàn.",
+"Nếu thấy nó, xin gọi ngay cho tôi, hoặc đưa nó đến cửa hàng ở cổng công viên."
+],
+[
+"我的女儿每天都在等它回家。",
+"Wǒ de nǚ'ér měi tiān dōu zài děng tā huí jiā.",
+"Con gái tôi ngày nào cũng đợi nó về."
+],
+[
+"非常感谢！",
+"Fēicháng gǎnxiè!",
+"Xin chân thành cảm ơn!"
+]
+],
+"extra": [
+[
+"耳朵",
+"ěrduo",
+"tai"
+],
+[
+"附近",
+"fùjìn",
+"gần đó"
+],
+[
+"追",
+"zhuī",
+"đuổi theo"
+],
+[
+"或者",
+"huòzhě",
+"hoặc"
+]
+],
+"q": [
+{
+"q": [
+"豆豆是什么样子的？",
+"Dòudou shì shénme yàngzi de?",
+"Đậu Đậu trông thế nào?"
+],
+"o": [
+[
+"黑色的，耳朵是白色的",
+"hēisè de, ěrduo shì báisè de",
+"màu đen, tai trắng"
+],
+[
+"白色的，耳朵是黑色的",
+"báisè de, ěrduo shì hēisè de",
+"màu trắng, tai đen"
+],
+[
+"黄色的",
+"huángsè de",
+"màu vàng"
+]
+],
+"a": 1
+},
+{
+"q": [
+"看见豆豆不应该做什么？",
+"Kànjiàn Dòudou bù yīnggāi zuò shénme?",
+"Thấy Đậu Đậu thì không nên làm gì?"
+],
+"o": [
+[
+"追它",
+"zhuī tā",
+"đuổi theo nó"
+],
+[
+"打电话",
+"dǎ diànhuà",
+"gọi điện"
+],
+[
+"送到商店",
+"sòngdào shāngdiàn",
+"đưa đến cửa hàng"
+]
+],
+"a": 0
+}
+],
+"task": "Viết một tờ giấy ngắn 4 câu tìm đồ bạn làm mất."
+},
+{
+"id": "h3-sach-cu",
+"kind": "Bài văn",
+"lv": 3,
+"l": "HSK 3",
+"title": [
+"借书的人",
+"Jiè shū de rén",
+"Người mượn sách"
+],
+"s": [
+[
+"我在图书馆借了一本旧小说。",
+"Wǒ zài túshūguǎn jièle yī běn jiù xiǎoshuō.",
+"Tôi mượn một quyển tiểu thuyết cũ ở thư viện."
+],
+[
+"打开书，里面有一张小纸条：“第三十页很好笑。”",
+"Dǎkāi shū, lǐmiàn yǒu yī zhāng xiǎo zhǐtiáo: “Dì-sānshí yè hěn hǎoxiào.”",
+"Mở sách ra, bên trong có một mẩu giấy nhỏ: “Trang ba mươi rất buồn cười.”"
+],
+[
+"我马上看了第三十页，真的笑了很久。",
+"Wǒ mǎshàng kànle dì-sānshí yè, zhēn de xiàole hěn jiǔ.",
+"Tôi đọc ngay trang ba mươi, đúng là cười rất lâu."
+],
+[
+"那一页又有一张纸条：“现在去看第八十页。”",
+"Nà yī yè yòu yǒu yī zhāng zhǐtiáo: “Xiànzài qù kàn dì-bāshí yè.”",
+"Trang đó lại có một mẩu giấy: “Giờ hãy xem trang tám mươi.”"
+],
+[
+"第八十页上写着：“谢谢你跟我一起看书，祝你今天快乐！”",
+"Dì-bāshí yè shang xiězhe: “Xièxie nǐ gēn wǒ yīqǐ kàn shū, zhù nǐ jīntiān kuàilè!”",
+"Trang tám mươi viết: “Cảm ơn bạn đã đọc sách cùng tôi, chúc bạn hôm nay vui vẻ!”"
+],
+[
+"我不知道写纸条的人是谁，可是觉得很温暖。",
+"Wǒ bù zhīdào xiě zhǐtiáo de rén shì shéi, kěshì juéde hěn wēnnuǎn.",
+"Tôi không biết ai viết mẩu giấy, nhưng thấy rất ấm lòng."
+],
+[
+"还书以前，我也写了一张纸条放在里面。",
+"Huán shū yǐqián, wǒ yě xiěle yī zhāng zhǐtiáo fàng zài lǐmiàn.",
+"Trước khi trả sách, tôi cũng viết một mẩu giấy để vào trong."
+]
+],
+"extra": [
+[
+"借",
+"jiè",
+"mượn"
+],
+[
+"纸条",
+"zhǐtiáo",
+"mẩu giấy"
+],
+[
+"页",
+"yè",
+"trang"
+],
+[
+"温暖",
+"wēnnuǎn",
+"ấm áp"
+]
+],
+"q": [
+{
+"q": [
+"第三十页怎么样？",
+"Dì-sānshí yè zěnmeyàng?",
+"Trang ba mươi thế nào?"
+],
+"o": [
+[
+"很难懂",
+"hěn nán dǒng",
+"rất khó hiểu"
+],
+[
+"很好笑",
+"hěn hǎoxiào",
+"rất buồn cười"
+],
+[
+"没有了",
+"méiyǒu le",
+"mất rồi"
+]
+],
+"a": 1
+},
+{
+"q": [
+"还书以前，“我”做了什么？",
+"Huán shū yǐqián, “wǒ” zuòle shénme?",
+"Trước khi trả sách “tôi” làm gì?"
+],
+"o": [
+[
+"写了一张纸条",
+"xiěle yī zhāng zhǐtiáo",
+"viết một mẩu giấy"
+],
+[
+"买了一本新书",
+"mǎile yī běn xīn shū",
+"mua sách mới"
+],
+[
+"去找写纸条的人",
+"qù zhǎo xiě zhǐtiáo de rén",
+"đi tìm người viết"
+]
+],
+"a": 0
+}
+],
+"task": "Viết một mẩu giấy 3 câu gửi người đọc sách sau bạn."
+},
+{
+"id": "h4-hoc-tu",
+"kind": "Bài viết",
+"lv": 4,
+"l": "HSK 4",
+"title": [
+"为什么学过的词总是忘？",
+"Wèi shénme xuéguo de cí zǒngshì wàng?",
+"Vì sao học từ rồi lại quên?"
+],
+"s": [
+[
+"很多学中文的人都有同样的烦恼：今天记住的词，过几天就忘了。",
+"Hěn duō xué Zhōngwén de rén dōu yǒu tóngyàng de fánnǎo: jīntiān jìzhù de cí, guò jǐ tiān jiù wàng le.",
+"Nhiều người học tiếng Trung có chung nỗi phiền: từ hôm nay nhớ, vài ngày sau đã quên."
+],
+[
+"其实，忘记是很正常的，并不说明你不聪明。",
+"Qíshí, wàngjì shì hěn zhèngcháng de, bìng bù shuōmíng nǐ bù cōngming.",
+"Thật ra quên là bình thường, không có nghĩa là bạn kém thông minh."
+],
+[
+"如果一个词只见过一次，大脑会觉得它不重要。",
+"Rúguǒ yī gè cí zhǐ jiànguo yī cì, dànǎo huì juéde tā bù zhòngyào.",
+"Nếu một từ chỉ gặp một lần, não sẽ cho là nó không quan trọng."
+],
+[
+"所以，与其一天学一百个词，不如每天学二十个，再复习以前的。",
+"Suǒyǐ, yǔqí yī tiān xué yībǎi gè cí, bùrú měi tiān xué èrshí gè, zài fùxí yǐqián de.",
+"Vì vậy, thay vì một ngày học một trăm từ, thà mỗi ngày học hai mươi từ rồi ôn từ cũ."
+],
+[
+"复习的时候，先别看答案，自己想一想。",
+"Fùxí de shíhou, xiān bié kàn dá'àn, zìjǐ xiǎng yī xiǎng.",
+"Khi ôn, khoan xem đáp án, hãy tự nghĩ."
+],
+[
+"想的过程虽然有点儿辛苦，却能让你记得更久。",
+"Xiǎng de guòchéng suīrán yǒudiǎnr xīnkǔ, què néng ràng nǐ jìde gèng jiǔ.",
+"Quá trình nghĩ tuy hơi vất vả nhưng giúp bạn nhớ lâu hơn."
+],
+[
+"最后，把新词放进自己的句子里，它才会真正变成你的。",
+"Zuìhòu, bǎ xīn cí fàngjìn zìjǐ de jùzi lǐ, tā cái huì zhēnzhèng biànchéng nǐ de.",
+"Cuối cùng, hãy đặt từ mới vào câu của mình, nó mới thật sự là của bạn."
+]
+],
+"extra": [
+[
+"烦恼",
+"fánnǎo",
+"nỗi phiền"
+],
+[
+"正常",
+"zhèngcháng",
+"bình thường"
+],
+[
+"与其……不如……",
+"yǔqí … bùrú …",
+"thay vì … thà …"
+],
+[
+"过程",
+"guòchéng",
+"quá trình"
+]
+],
+"q": [
+{
+"q": [
+"作者建议每天怎么学？",
+"Zuòzhě jiànyì měi tiān zěnme xué?",
+"Tác giả khuyên học thế nào mỗi ngày?"
+],
+"o": [
+[
+"学一百个新词",
+"xué yībǎi gè xīn cí",
+"học một trăm từ mới"
+],
+[
+"学二十个并复习旧的",
+"xué èrshí gè bìng fùxí jiù de",
+"học hai mươi từ và ôn từ cũ"
+],
+[
+"只复习，不学新的",
+"zhǐ fùxí, bù xué xīn de",
+"chỉ ôn, không học mới"
+]
+],
+"a": 1
+},
+{
+"q": [
+"复习的时候应该先做什么？",
+"Fùxí de shíhou yīnggāi xiān zuò shénme?",
+"Khi ôn nên làm gì trước?"
+],
+"o": [
+[
+"看答案",
+"kàn dá'àn",
+"xem đáp án"
+],
+[
+"自己想",
+"zìjǐ xiǎng",
+"tự nghĩ"
+],
+[
+"写十遍",
+"xiě shí biàn",
+"viết mười lần"
+]
+],
+"a": 1
+}
+],
+"task": "Viết 4 câu: bạn đang học từ mới bằng cách nào, có hiệu quả không?"
+},
+{
+"id": "h4-cua-hang",
+"kind": "Bài văn",
+"lv": 4,
+"l": "HSK 4",
+"title": [
+"不卖东西的商店",
+"Bù mài dōngxi de shāngdiàn",
+"Cửa hàng không bán đồ"
+],
+"s": [
+[
+"老城区有一家特别的商店，门口写着：“这里不卖东西。”",
+"Lǎo chéngqū yǒu yī jiā tèbié de shāngdiàn, ménkǒu xiězhe: “Zhèlǐ bù mài dōngxi.”",
+"Khu phố cổ có một cửa hàng đặc biệt, trước cửa viết: “Ở đây không bán đồ.”"
+],
+[
+"客人可以把自己不用的东西带来，换一件别人留下的东西。",
+"Kèrén kěyǐ bǎ zìjǐ bù yòng de dōngxi dàilái, huàn yī jiàn biérén liúxià de dōngxi.",
+"Khách có thể mang đồ mình không dùng đến, đổi lấy một món người khác để lại."
+],
+[
+"不过有一个条件：你得写下这件东西的故事。",
+"Bùguò yǒu yī gè tiáojiàn: nǐ děi xiěxià zhè jiàn dōngxi de gùshi.",
+"Nhưng có một điều kiện: bạn phải viết lại câu chuyện của món đồ."
+],
+[
+"有个女孩儿带来一双旧舞鞋，她写道：“我不再跳舞了，但是它陪我走过了最快乐的十年。”",
+"Yǒu gè nǚháir dàilái yī shuāng jiù wǔxié, tā xiědào: “Wǒ bù zài tiàowǔ le, dànshì tā péi wǒ zǒuguòle zuì kuàilè de shí nián.”",
+"Một cô gái mang đến đôi giày múa cũ, cô viết: “Tôi không múa nữa, nhưng nó đã cùng tôi đi qua mười năm vui nhất.”"
+],
+[
+"一个月以后，一位父亲为女儿换走了这双鞋。",
+"Yī gè yuè yǐhòu, yī wèi fùqīn wèi nǚ'ér huànzǒule zhè shuāng xié.",
+"Một tháng sau, một người bố đổi lấy đôi giày này cho con gái."
+],
+[
+"他留下的是一块旧手表，还有一句话：“希望时间对你好一点儿。”",
+"Tā liúxià de shì yī kuài jiù shǒubiǎo, hái yǒu yī jù huà: “Xīwàng shíjiān duì nǐ hǎo yīdiǎnr.”",
+"Thứ ông để lại là một chiếc đồng hồ cũ và một câu: “Mong thời gian đối tốt với bạn hơn.”"
+],
+[
+"店主说，东西会旧，可是故事不会。",
+"Diànzhǔ shuō, dōngxi huì jiù, kěshì gùshi bù huì.",
+"Chủ cửa hàng nói, đồ vật sẽ cũ nhưng câu chuyện thì không."
+]
+],
+"extra": [
+[
+"条件",
+"tiáojiàn",
+"điều kiện"
+],
+[
+"陪",
+"péi",
+"ở bên, đi cùng"
+],
+[
+"留下",
+"liúxià",
+"để lại"
+],
+[
+"店主",
+"diànzhǔ",
+"chủ cửa hàng"
+]
+],
+"q": [
+{
+"q": [
+"在这家商店换东西，必须做什么？",
+"Zài zhè jiā shāngdiàn huàn dōngxi, bìxū zuò shénme?",
+"Muốn đổi đồ ở cửa hàng này phải làm gì?"
+],
+"o": [
+[
+"付一点儿钱",
+"fù yīdiǎnr qián",
+"trả ít tiền"
+],
+[
+"写下东西的故事",
+"xiěxià dōngxi de gùshi",
+"viết câu chuyện của món đồ"
+],
+[
+"买一双鞋",
+"mǎi yī shuāng xié",
+"mua một đôi giày"
+]
+],
+"a": 1
+},
+{
+"q": [
+"那位父亲留下了什么？",
+"Nà wèi fùqīn liúxiàle shénme?",
+"Người bố để lại gì?"
+],
+"o": [
+[
+"一双舞鞋",
+"yī shuāng wǔxié",
+"đôi giày múa"
+],
+[
+"一本书",
+"yī běn shū",
+"một quyển sách"
+],
+[
+"一块手表",
+"yī kuài shǒubiǎo",
+"một chiếc đồng hồ"
+]
+],
+"a": 2
+}
+],
+"task": "Viết 4 câu kể câu chuyện của một món đồ bạn đang giữ."
+},
+{
+"id": "h4-di-lam",
+"kind": "Bài viết",
+"lv": 4,
+"l": "HSK 4",
+"title": [
+"第一天上班",
+"Dì-yī tiān shàngbān",
+"Ngày đầu đi làm"
+],
+"s": [
+[
+"第一天上班，我提前半个小时到了公司。",
+"Dì-yī tiān shàngbān, wǒ tíqián bàn gè xiǎoshí dàole gōngsī.",
+"Ngày đầu đi làm, tôi đến công ty sớm nửa tiếng."
+],
+[
+"我以为自己准备得很好，结果还是很紧张。",
+"Wǒ yǐwéi zìjǐ zhǔnbèi de hěn hǎo, jiéguǒ háishi hěn jǐnzhāng.",
+"Tôi tưởng mình chuẩn bị rất tốt, kết quả vẫn rất căng thẳng."
+],
+[
+"经理让我复印一份材料，可是我不会用那台机器。",
+"Jīnglǐ ràng wǒ fùyìn yī fèn cáiliào, kěshì wǒ bù huì yòng nà tái jīqì.",
+"Quản lý bảo tôi photo một bộ tài liệu, nhưng tôi không biết dùng máy đó."
+],
+[
+"我不好意思问别人，一个人试了十分钟，纸都卡在里面了。",
+"Wǒ bù hǎoyìsi wèn biérén, yī gè rén shìle shí fēnzhōng, zhǐ dōu qiǎ zài lǐmiàn le.",
+"Tôi ngại hỏi, tự thử mười phút, giấy kẹt hết bên trong."
+],
+[
+"这时，一位老同事走过来，笑着教我怎么用。",
+"Zhè shí, yī wèi lǎo tóngshì zǒu guòlái, xiàozhe jiāo wǒ zěnme yòng.",
+"Lúc đó một đồng nghiệp lâu năm đi tới, cười và chỉ tôi cách dùng."
+],
+[
+"他说：“不懂就问，没有人会笑你。我第一天把咖啡倒在经理身上了。”",
+"Tā shuō: “Bù dǒng jiù wèn, méiyǒu rén huì xiào nǐ. Wǒ dì-yī tiān bǎ kāfēi dào zài jīnglǐ shēnshang le.”",
+"Anh ấy nói: “Không hiểu thì hỏi, không ai cười đâu. Ngày đầu tôi còn đổ cà phê lên người quản lý.”"
+],
+[
+"听了这句话，我一下子就轻松了。",
+"Tīngle zhè jù huà, wǒ yīxiàzi jiù qīngsōng le.",
+"Nghe câu đó, tôi nhẹ cả người."
+]
+],
+"extra": [
+[
+"提前",
+"tíqián",
+"trước, sớm hơn"
+],
+[
+"复印",
+"fùyìn",
+"photo"
+],
+[
+"卡",
+"qiǎ",
+"kẹt"
+],
+[
+"轻松",
+"qīngsōng",
+"nhẹ nhõm"
+]
+],
+"q": [
+{
+"q": [
+"“我”为什么没有马上问别人？",
+"“Wǒ” wèi shénme méiyǒu mǎshàng wèn biérén?",
+"Vì sao “tôi” không hỏi ngay?"
+],
+"o": [
+[
+"没有人在",
+"méiyǒu rén zài",
+"không có ai"
+],
+[
+"不好意思",
+"bù hǎoyìsi",
+"ngại"
+],
+[
+"已经会用了",
+"yǐjīng huì yòng le",
+"đã biết dùng"
+]
+],
+"a": 1
+},
+{
+"q": [
+"老同事第一天上班时做了什么？",
+"Lǎo tóngshì dì-yī tiān shàngbān shí zuòle shénme?",
+"Ngày đầu đi làm, người đồng nghiệp đã làm gì?"
+],
+"o": [
+[
+"迟到了",
+"chídào le",
+"đến muộn"
+],
+[
+"弄坏了机器",
+"nònghuàile jīqì",
+"làm hỏng máy"
+],
+[
+"把咖啡倒在经理身上",
+"bǎ kāfēi dào zài jīnglǐ shēnshang",
+"đổ cà phê lên người quản lý"
+]
+],
+"a": 2
+}
+],
+"task": "Viết 4 câu về ngày đầu tiên của bạn ở trường hoặc chỗ làm."
+},
+{
+"id": "h4-tra-da",
+"kind": "Bài văn",
+"lv": 4,
+"l": "HSK 4",
+"title": [
+"一杯免费的茶",
+"Yī bēi miǎnfèi de chá",
+"Cốc trà miễn phí"
+],
+"s": [
+[
+"在河内，夏天最热的时候能到四十度左右。",
+"Zài Hénèi, xiàtiān zuì rè de shíhou néng dào sìshí dù zuǒyòu.",
+"Ở Hà Nội, lúc nóng nhất mùa hè có thể lên khoảng bốn mươi độ."
+],
+[
+"我家附近的路边有一个大水桶，上面写着“免费凉茶”。",
+"Wǒ jiā fùjìn de lùbiān yǒu yī gè dà shuǐtǒng, shàngmiàn xiězhe “miǎnfèi liángchá”.",
+"Ven đường gần nhà tôi có một bình nước to, trên viết “Trà mát miễn phí”."
+],
+[
+"送货的司机、卖水果的阿姨，累了都会停下来喝一杯。",
+"Sòng huò de sījī, mài shuǐguǒ de āyí, lèi le dōu huì tíng xiàlái hē yī bēi.",
+"Anh giao hàng, cô bán hoa quả, mệt là dừng lại uống một cốc."
+],
+[
+"我一直很好奇这是谁放的。",
+"Wǒ yīzhí hěn hàoqí zhè shì shéi fàng de.",
+"Tôi luôn tò mò ai đặt ở đó."
+],
+[
+"有一天早上，我看见一位老爷爷正在往桶里加茶。",
+"Yǒu yī tiān zǎoshang, wǒ kànjiàn yī wèi lǎo yéye zhèngzài wǎng tǒng lǐ jiā chá.",
+"Một sáng, tôi thấy một ông cụ đang đổ thêm trà vào bình."
+],
+[
+"他告诉我，年轻时他也送过货，有一次差点儿因为太热晕倒，是一个陌生人给了他一杯水。",
+"Tā gàosu wǒ, niánqīng shí tā yě sòngguo huò, yǒu yī cì chàdiǎnr yīnwèi tài rè yūndǎo, shì yī gè mòshēngrén gěile tā yī bēi shuǐ.",
+"Ông kể hồi trẻ ông cũng đi giao hàng, có lần suýt ngất vì nóng, một người lạ đã cho ông cốc nước."
+],
+[
+"“那个人我再也没见过，”他说，“所以我把这杯水还给所有人。”",
+"“Nàge rén wǒ zài yě méi jiànguo,” tā shuō, “suǒyǐ wǒ bǎ zhè bēi shuǐ huán gěi suǒyǒu rén.”",
+"“Ông không bao giờ gặp lại người đó”, ông nói, “nên ông trả cốc nước ấy cho tất cả mọi người.”"
+]
+],
+"extra": [
+[
+"免费",
+"miǎnfèi",
+"miễn phí"
+],
+[
+"差点儿",
+"chàdiǎnr",
+"suýt nữa"
+],
+[
+"晕倒",
+"yūndǎo",
+"ngất"
+],
+[
+"陌生人",
+"mòshēngrén",
+"người lạ"
+]
+],
+"q": [
+{
+"q": [
+"茶是谁放的？",
+"Chá shì shéi fàng de?",
+"Ai đặt trà ở đó?"
+],
+"o": [
+[
+"卖水果的阿姨",
+"mài shuǐguǒ de āyí",
+"cô bán hoa quả"
+],
+[
+"一位老爷爷",
+"yī wèi lǎo yéye",
+"một ông cụ"
+],
+[
+"送货的司机",
+"sòng huò de sījī",
+"anh giao hàng"
+]
+],
+"a": 1
+},
+{
+"q": [
+"他为什么这样做？",
+"Tā wèi shénme zhèyàng zuò?",
+"Vì sao ông làm vậy?"
+],
+"o": [
+[
+"以前有人帮助过他",
+"yǐqián yǒu rén bāngzhùguo tā",
+"trước đây có người từng giúp ông"
+],
+[
+"想多赚钱",
+"xiǎng duō zhuànqián",
+"muốn kiếm thêm tiền"
+],
+[
+"家里茶太多",
+"jiā lǐ chá tài duō",
+"nhà nhiều trà quá"
+]
+],
+"a": 0
+}
+],
+"task": "Viết 4 câu về một việc tốt nhỏ bạn từng thấy trên đường."
+},
+{
+"id": "h4-cho-doi",
+"kind": "Bài viết",
+"lv": 4,
+"l": "HSK 4",
+"title": [
+"学会说“不”",
+"Xuéhuì shuō “bù”",
+"Học cách nói “không”"
+],
+"s": [
+[
+"小陈是办公室里最受欢迎的人，因为他从来不拒绝别人。",
+"Xiǎo Chén shì bàngōngshì lǐ zuì shòu huānyíng de rén, yīnwèi tā cónglái bù jùjué biérén.",
+"Tiểu Trần được quý nhất văn phòng vì chưa bao giờ từ chối ai."
+],
+[
+"同事请他帮忙买咖啡、写报告，他都说：“没问题。”",
+"Tóngshì qǐng tā bāngmáng mǎi kāfēi, xiě bàogào, tā dōu shuō: “Méi wèntí.”",
+"Đồng nghiệp nhờ mua cà phê, viết báo cáo, anh đều nói: “Không vấn đề gì.”"
+],
+[
+"结果，他自己的工作总是做不完，每天加班到很晚。",
+"Jiéguǒ, tā zìjǐ de gōngzuò zǒngshì zuò bù wán, měi tiān jiābān dào hěn wǎn.",
+"Kết quả là việc của anh luôn làm không xong, ngày nào cũng làm thêm đến khuya."
+],
+[
+"妻子对他说：“你对所有人都说‘好’，就等于对自己说‘不’。”",
+"Qīzi duì tā shuō: “Nǐ duì suǒyǒu rén dōu shuō ‘hǎo’, jiù děngyú duì zìjǐ shuō ‘bù’.”",
+"Vợ nói với anh: “Anh nói ‘được’ với mọi người tức là nói ‘không’ với chính mình.”"
+],
+[
+"第二天，有人又来找他帮忙，他想了想，说：“对不起，我现在没有时间，明天可以吗？”",
+"Dì-èr tiān, yǒu rén yòu lái zhǎo tā bāngmáng, tā xiǎngle xiǎng, shuō: “Duìbuqǐ, wǒ xiànzài méiyǒu shíjiān, míngtiān kěyǐ ma?”",
+"Hôm sau lại có người đến nhờ, anh nghĩ một chút rồi nói: “Xin lỗi, giờ tôi không có thời gian, ngày mai được không?”"
+],
+[
+"没想到，同事笑着说：“当然可以，不着急。”",
+"Méi xiǎngdào, tóngshì xiàozhe shuō: “Dāngrán kěyǐ, bù zháojí.”",
+"Không ngờ đồng nghiệp cười nói: “Tất nhiên được, không vội.”"
+],
+[
+"原来，说“不”并没有他想的那么难。",
+"Yuánlái, shuō “bù” bìng méiyǒu tā xiǎng de nàme nán.",
+"Hóa ra nói “không” chẳng khó như anh nghĩ."
+]
+],
+"extra": [
+[
+"受欢迎",
+"shòu huānyíng",
+"được yêu mến"
+],
+[
+"拒绝",
+"jùjué",
+"từ chối"
+],
+[
+"等于",
+"děngyú",
+"bằng, tức là"
+],
+[
+"原来",
+"yuánlái",
+"hóa ra"
+]
+],
+"q": [
+{
+"q": [
+"小陈为什么每天加班？",
+"Xiǎo Chén wèi shénme měi tiān jiābān?",
+"Vì sao ngày nào Tiểu Trần cũng làm thêm?"
+],
+"o": [
+[
+"总是帮别人做事",
+"zǒngshì bāng biérén zuò shì",
+"luôn làm giúp người khác"
+],
+[
+"经理要求的",
+"jīnglǐ yāoqiú de",
+"quản lý yêu cầu"
+],
+[
+"想多赚钱",
+"xiǎng duō zhuànqián",
+"muốn kiếm thêm tiền"
+]
+],
+"a": 0
+},
+{
+"q": [
+"小陈拒绝以后，同事怎么样？",
+"Xiǎo Chén jùjué yǐhòu, tóngshì zěnmeyàng?",
+"Sau khi Tiểu Trần từ chối, đồng nghiệp thế nào?"
+],
+"o": [
+[
+"很生气",
+"hěn shēngqì",
+"rất giận"
+],
+[
+"不再理他",
+"bù zài lǐ tā",
+"không để ý đến anh nữa"
+],
+[
+"觉得没关系",
+"juéde méi guānxi",
+"thấy không sao"
+]
+],
+"a": 2
+}
+],
+"task": "Viết 4 câu: bạn có hay từ chối người khác không, từ chối thế nào cho lịch sự?"
+},
+{
+"id": "h5-im-lang",
+"kind": "Bài viết",
+"lv": 5,
+"l": "HSK 5",
+"title": [
+"沉默的力量",
+"Chénmò de lìliàng",
+"Sức mạnh của sự im lặng"
+],
+"s": [
+[
+"在谈话中，很多人害怕沉默，总想尽快找些话来填满它。",
+"Zài tánhuà zhōng, hěn duō rén hàipà chénmò, zǒng xiǎng jǐnkuài zhǎo xiē huà lái tiánmǎn tā.",
+"Khi trò chuyện, nhiều người sợ im lặng, luôn muốn nhanh chóng tìm lời lấp đầy nó."
+],
+[
+"然而，沉默并不一定意味着尴尬。",
+"Rán'ér, chénmò bìng bù yīdìng yìwèizhe gāngà.",
+"Thế nhưng im lặng không hẳn là gượng gạo."
+],
+[
+"当对方讲完一段话，稍微停两秒钟再回答，往往显得更加尊重。",
+"Dāng duìfāng jiǎngwán yī duàn huà, shāowēi tíng liǎng miǎozhōng zài huídá, wǎngwǎng xiǎnde gèngjiā zūnzhòng.",
+"Khi đối phương nói xong, dừng vài giây rồi mới trả lời thường tỏ ra tôn trọng hơn."
+],
+[
+"这短短的两秒，既让你有时间思考，也让对方有机会补充。",
+"Zhè duǎnduǎn de liǎng miǎo, jì ràng nǐ yǒu shíjiān sīkǎo, yě ràng duìfāng yǒu jīhuì bǔchōng.",
+"Hai giây ngắn ngủi ấy vừa cho bạn thời gian suy nghĩ, vừa cho đối phương cơ hội bổ sung."
+],
+[
+"有经验的老师提问以后，也不会急着叫学生回答。",
+"Yǒu jīngyàn de lǎoshī tíwèn yǐhòu, yě bù huì jízhe jiào xuésheng huídá.",
+"Giáo viên có kinh nghiệm sau khi đặt câu hỏi cũng không vội gọi học sinh trả lời."
+],
+[
+"他们明白，思考需要时间，而安静正是思考的条件。",
+"Tāmen míngbai, sīkǎo xūyào shíjiān, ér ānjìng zhèng shì sīkǎo de tiáojiàn.",
+"Họ hiểu suy nghĩ cần thời gian, mà yên tĩnh chính là điều kiện để suy nghĩ."
+],
+[
+"因此，学会沉默，也是学会沟通的一部分。",
+"Yīncǐ, xuéhuì chénmò, yě shì xuéhuì gōutōng de yī bùfen.",
+"Vì vậy, học cách im lặng cũng là một phần của học giao tiếp."
+]
+],
+"extra": [
+[
+"沉默",
+"chénmò",
+"im lặng"
+],
+[
+"尴尬",
+"gāngà",
+"ngượng ngùng"
+],
+[
+"补充",
+"bǔchōng",
+"bổ sung"
+],
+[
+"沟通",
+"gōutōng",
+"giao tiếp"
+]
+],
+"q": [
+{
+"q": [
+"作者认为回答前停两秒有什么好处？",
+"Zuòzhě rènwéi huídá qián tíng liǎng miǎo yǒu shénme hǎochù?",
+"Theo tác giả, dừng hai giây trước khi trả lời có lợi gì?"
+],
+"o": [
+[
+"可以结束谈话",
+"kěyǐ jiéshù tánhuà",
+"có thể kết thúc cuộc nói chuyện"
+],
+[
+"可以思考，也显得尊重",
+"kěyǐ sīkǎo, yě xiǎnde zūnzhòng",
+"có thể suy nghĩ, cũng tỏ ra tôn trọng"
+],
+[
+"可以让对方紧张",
+"kěyǐ ràng duìfāng jǐnzhāng",
+"làm đối phương căng thẳng"
+]
+],
+"a": 1
+},
+{
+"q": [
+"这篇文章的主要观点是什么？",
+"Zhè piān wénzhāng de zhǔyào guāndiǎn shì shénme?",
+"Quan điểm chính của bài là gì?"
+],
+"o": [
+[
+"沉默也是沟通的一部分",
+"chénmò yě shì gōutōng de yī bùfen",
+"im lặng cũng là một phần của giao tiếp"
+],
+[
+"老师应该少提问",
+"lǎoshī yīnggāi shǎo tíwèn",
+"giáo viên nên ít đặt câu hỏi"
+],
+[
+"说话越快越好",
+"shuōhuà yuè kuài yuè hǎo",
+"nói càng nhanh càng tốt"
+]
+],
+"a": 0
+}
+],
+"task": "Viết 5 câu: khi nói tiếng Trung mà chưa nghĩ ra từ, bạn làm gì?"
+},
+{
+"id": "h5-cay-tre",
+"kind": "Bài văn",
+"lv": 5,
+"l": "HSK 5",
+"title": [
+"竹子的秘密",
+"Zhúzi de mìmì",
+"Bí mật của cây tre"
+],
+"s": [
+[
+"爷爷在院子后面种了一片竹子。",
+"Yéye zài yuànzi hòumiàn zhòngle yī piàn zhúzi.",
+"Ông trồng một khóm tre sau sân."
+],
+[
+"小时候我问他：“为什么风那么大，竹子却不会断？”",
+"Xiǎoshíhou wǒ wèn tā: “Wèi shénme fēng nàme dà, zhúzi què bù huì duàn?”",
+"Hồi nhỏ tôi hỏi ông: “Sao gió to thế mà tre không gãy ạ?”"
+],
+[
+"爷爷让我用手推一推：竹子弯下去，又慢慢地直起来。",
+"Yéye ràng wǒ yòng shǒu tuī yī tuī: zhúzi wān xiàqù, yòu mànmàn de zhí qǐlái.",
+"Ông bảo tôi lấy tay đẩy thử: cây tre cong xuống rồi từ từ thẳng lại."
+],
+[
+"“它懂得弯腰，”爷爷说，“但它的根在地下紧紧地连在一起。”",
+"“Tā dǒngde wānyāo,” yéye shuō, “dàn tā de gēn zài dìxià jǐnjǐn de lián zài yīqǐ.”",
+"“Nó biết cúi mình”, ông nói, “nhưng rễ của nó ở dưới đất gắn chặt với nhau.”"
+],
+[
+"后来我离开家乡，在大城市里遇到了不少挫折。",
+"Hòulái wǒ líkāi jiāxiāng, zài dà chéngshì lǐ yùdàole bùshǎo cuòzhé.",
+"Sau này tôi rời quê, gặp không ít vấp ngã ở thành phố lớn."
+],
+[
+"每当我觉得坚持不下去的时候，就会想起那片竹子。",
+"Měi dāng wǒ juéde jiānchí bù xiàqù de shíhou, jiù huì xiǎngqǐ nà piàn zhúzi.",
+"Mỗi khi thấy không trụ nổi nữa, tôi lại nhớ đến khóm tre ấy."
+],
+[
+"弯一弯腰并不丢人，只要根还在，就一定能重新站起来。",
+"Wān yī wān yāo bìng bù diūrén, zhǐyào gēn hái zài, jiù yīdìng néng chóngxīn zhàn qǐlái.",
+"Cúi xuống một chút chẳng có gì xấu hổ, chỉ cần rễ còn, nhất định có thể đứng dậy lần nữa."
+]
+],
+"extra": [
+[
+"竹子",
+"zhúzi",
+"cây tre"
+],
+[
+"弯",
+"wān",
+"cong"
+],
+[
+"根",
+"gēn",
+"rễ"
+],
+[
+"挫折",
+"cuòzhé",
+"vấp ngã, trắc trở"
+]
+],
+"q": [
+{
+"q": [
+"竹子为什么不容易断？",
+"Zhúzi wèi shénme bù róngyì duàn?",
+"Vì sao tre khó gãy?"
+],
+"o": [
+[
+"因为它很粗",
+"yīnwèi tā hěn cū",
+"vì nó rất to"
+],
+[
+"因为它能弯，根又连在一起",
+"yīnwèi tā néng wān, gēn yòu lián zài yīqǐ",
+"vì nó cong được, rễ lại gắn với nhau"
+],
+[
+"因为院子里没有风",
+"yīnwèi yuànzi lǐ méiyǒu fēng",
+"vì trong sân không có gió"
+]
+],
+"a": 1
+},
+{
+"q": [
+"“弯腰”在最后一句里是什么意思？",
+"“Wānyāo” zài zuìhòu yī jù lǐ shì shénme yìsi?",
+"Ở câu cuối, “cúi mình” nghĩa là gì?"
+],
+"o": [
+[
+"暂时接受困难",
+"zànshí jiēshòu kùnnan",
+"tạm chấp nhận khó khăn"
+],
+[
+"放弃自己的理想",
+"fàngqì zìjǐ de lǐxiǎng",
+"từ bỏ lý tưởng"
+],
+[
+"向别人道歉",
+"xiàng biérén dàoqiàn",
+"xin lỗi người khác"
+]
+],
+"a": 0
+}
+],
+"task": "Viết 5 câu: điều gì giúp bạn đứng dậy sau một lần thất bại?"
+},
+{
+"id": "h1-sinh-nhat",
+"kind": "Bài văn",
+"lv": 1,
+"l": "HSK 1",
+"title": [
+"妈妈的生日",
+"Māma de shēngrì",
+"Sinh nhật mẹ"
+],
+"s": [
+[
+"今天是六月八号，是妈妈的生日。",
+"Jīntiān shì liùyuè bā hào, shì māma de shēngrì.",
+"Hôm nay mùng tám tháng sáu, là sinh nhật mẹ."
+],
+[
+"妈妈在医院工作，她每天都很忙。",
+"Māma zài yīyuàn gōngzuò, tā měi tiān dōu hěn máng.",
+"Mẹ làm việc ở bệnh viện, ngày nào cũng rất bận."
+],
+[
+"下午，我和爸爸去超市买东西。",
+"Xiàwǔ, wǒ hé bàba qù chāoshì mǎi dōngxi.",
+"Buổi chiều, tôi và bố đi siêu thị mua đồ."
+],
+[
+"爸爸做饭，我写了一张卡片：“妈妈，我爱你！”",
+"Bàba zuò fàn, wǒ xiěle yī zhāng kǎpiàn: “Māma, wǒ ài nǐ!”",
+"Bố nấu cơm, tôi viết một tấm thiệp: “Mẹ ơi, con yêu mẹ!”"
+],
+[
+"晚上七点，妈妈回来了。",
+"Wǎnshang qī diǎn, māma huílái le.",
+"Bảy giờ tối, mẹ về."
+],
+[
+"她看了我的字，高兴地说：“谢谢你们！”",
+"Tā kànle wǒ de zì, gāoxìng de shuō: “Xièxie nǐmen!”",
+"Mẹ đọc chữ của tôi, vui vẻ nói: “Cảm ơn hai bố con!”"
+]
+],
+"extra": [
+[
+"生日",
+"shēngrì",
+"sinh nhật"
+],
+[
+"卡片",
+"kǎpiàn",
+"tấm thiệp"
+]
+],
+"q": [
+{
+"q": [
+"妈妈在哪儿工作？",
+"Māma zài nǎr gōngzuò?",
+"Mẹ làm việc ở đâu?"
+],
+"o": [
+[
+"学校",
+"xuéxiào",
+"trường học"
+],
+[
+"医院",
+"yīyuàn",
+"bệnh viện"
+],
+[
+"超市",
+"chāoshì",
+"siêu thị"
+]
+],
+"a": 1
+},
+{
+"q": [
+"谁做饭？",
+"Shéi zuò fàn?",
+"Ai nấu cơm?"
+],
+"o": [
+[
+"爸爸",
+"bàba",
+"bố"
+],
+[
+"妈妈",
+"māma",
+"mẹ"
+],
+[
+"“我”",
+"“wǒ”",
+"“tôi”"
+]
+],
+"a": 0
+}
+],
+"task": "Viết 2 đến 3 câu về sinh nhật của một người trong nhà bạn."
+},
+{
+"id": "h1-hoc-chu",
+"kind": "Bài văn",
+"lv": 1,
+"l": "HSK 1",
+"title": [
+"我学写汉字",
+"Wǒ xué xiě Hànzì",
+"Tôi học viết chữ Hán"
+],
+"s": [
+[
+"我是越南人，我在学习汉语。",
+"Wǒ shì Yuènán rén, wǒ zài xuéxí Hànyǔ.",
+"Tôi là người Việt Nam, tôi đang học tiếng Trung."
+],
+[
+"我会说一些汉语，可是不会写汉字。",
+"Wǒ huì shuō yīxiē Hànyǔ, kěshì bù huì xiě Hànzì.",
+"Tôi biết nói một ít tiếng Trung nhưng không biết viết chữ Hán."
+],
+[
+"老师说：“一天学五个字，不要太多。”",
+"Lǎoshī shuō: “Yī tiān xué wǔ gè zì, bùyào tài duō.”",
+"Cô giáo nói: “Một ngày học năm chữ thôi, đừng nhiều quá.”"
+],
+[
+"今天我学了“水、火、山、大、小”。",
+"Jīntiān wǒ xuéle “shuǐ, huǒ, shān, dà, xiǎo”.",
+"Hôm nay tôi học “nước, lửa, núi, to, nhỏ”."
+],
+[
+"我写了很多，字不太好看，但是我都认识了。",
+"Wǒ xiěle hěn duō, zì bù tài hǎokàn, dànshì wǒ dōu rènshi le.",
+"Tôi viết rất nhiều, chữ không đẹp lắm nhưng tôi nhận ra hết rồi."
+],
+[
+"明天我再学五个！",
+"Míngtiān wǒ zài xué wǔ gè!",
+"Ngày mai tôi học thêm năm chữ nữa!"
+]
+],
+"extra": [
+[
+"火",
+"huǒ",
+"lửa"
+],
+[
+"山",
+"shān",
+"núi"
+],
+[
+"但是",
+"dànshì",
+"nhưng"
+]
+],
+"q": [
+{
+"q": [
+"老师说一天学几个字？",
+"Lǎoshī shuō yī tiān xué jǐ gè zì?",
+"Cô giáo nói một ngày học mấy chữ?"
+],
+"o": [
+[
+"五个",
+"wǔ gè",
+"năm chữ"
+],
+[
+"十个",
+"shí gè",
+"mười chữ"
+],
+[
+"一个",
+"yī gè",
+"một chữ"
+]
+],
+"a": 0
+},
+{
+"q": [
+"今天的字他都认识吗？",
+"Jīntiān de zì tā dōu rènshi ma?",
+"Những chữ hôm nay bạn ấy nhận ra hết không?"
+],
+"o": [
+[
+"都不认识",
+"dōu bù rènshi",
+"không nhận ra chữ nào"
+],
+[
+"都认识",
+"dōu rènshi",
+"nhận ra hết"
+]
+],
+"a": 1
+}
+],
+"task": "Viết 2 đến 3 câu: hôm nay bạn học những chữ nào?"
+},
+{
+"id": "h1-thoi-tiet",
+"kind": "Bài viết",
+"lv": 1,
+"l": "HSK 1",
+"title": [
+"今天下雨了",
+"Jīntiān xià yǔ le",
+"Hôm nay trời mưa"
+],
+"s": [
+[
+"早上我看外面，下雨了。",
+"Zǎoshang wǒ kàn wàimiàn, xià yǔ le.",
+"Buổi sáng tôi nhìn ra ngoài, trời mưa rồi."
+],
+[
+"今天有点儿冷，我不想去外面。",
+"Jīntiān yǒudiǎnr lěng, wǒ bù xiǎng qù wàimiàn.",
+"Hôm nay hơi lạnh, tôi không muốn ra ngoài."
+],
+[
+"上午我在家看书，喝了一杯热茶。",
+"Shàngwǔ wǒ zài jiā kàn shū, hēle yī bēi rè chá.",
+"Buổi sáng tôi ở nhà đọc sách, uống một cốc trà nóng."
+],
+[
+"中午，我的朋友打电话说：“你来我家吃饺子吧！”",
+"Zhōngwǔ, wǒ de péngyou dǎ diànhuà shuō: “Nǐ lái wǒ jiā chī jiǎozi ba!”",
+"Buổi trưa, bạn tôi gọi điện nói: “Đến nhà mình ăn sủi cảo đi!”"
+],
+[
+"我说：“好，我二十分钟后到！”",
+"Wǒ shuō: “Hǎo, wǒ èrshí fēnzhōng hòu dào!”",
+"Tôi nói: “Được, hai mươi phút nữa mình đến!”"
+],
+[
+"下雨没关系，有饺子就好。",
+"Xià yǔ méi guānxi, yǒu jiǎozi jiù hǎo.",
+"Mưa không sao, có sủi cảo là được."
+]
+],
+"extra": [
+[
+"饺子",
+"jiǎozi",
+"sủi cảo"
+],
+[
+"没关系",
+"méi guānxi",
+"không sao"
+]
+],
+"q": [
+{
+"q": [
+"今天天气怎么样？",
+"Jīntiān tiānqì zěnmeyàng?",
+"Hôm nay thời tiết thế nào?"
+],
+"o": [
+[
+"很热",
+"hěn rè",
+"rất nóng"
+],
+[
+"下雪",
+"xià xuě",
+"có tuyết"
+],
+[
+"下雨，有点儿冷",
+"xià yǔ, yǒudiǎnr lěng",
+"mưa, hơi lạnh"
+]
+],
+"a": 2
+},
+{
+"q": [
+"朋友请“我”吃什么？",
+"Péngyou qǐng “wǒ” chī shénme?",
+"Bạn mời “tôi” ăn gì?"
+],
+"o": [
+[
+"饺子",
+"jiǎozi",
+"sủi cảo"
+],
+[
+"面条儿",
+"miàntiáor",
+"mì"
+]
+],
+"a": 0
+}
+],
+"task": "Viết 2 đến 3 câu về thời tiết hôm nay và việc bạn làm."
+},
+{
+"id": "h2-chuyen-nha",
+"kind": "Bài văn",
+"lv": 2,
+"l": "HSK 2",
+"title": [
+"我搬家了",
+"Wǒ bānjiā le",
+"Tôi chuyển nhà"
+],
+"s": [
+[
+"上个星期我搬家了。",
+"Shàng gè xīngqī wǒ bānjiā le.",
+"Tuần trước tôi chuyển nhà."
+],
+[
+"以前的房间又小又贵，离公司也很远。",
+"Yǐqián de fángjiān yòu xiǎo yòu guì, lí gōngsī yě hěn yuǎn.",
+"Phòng trước vừa nhỏ vừa đắt, lại xa công ty."
+],
+[
+"新房间比以前的大，走路十分钟就到公司。",
+"Xīn fángjiān bǐ yǐqián de dà, zǒulù shí fēnzhōng jiù dào gōngsī.",
+"Phòng mới to hơn phòng cũ, đi bộ mười phút là đến công ty."
+],
+[
+"搬家那天，三个朋友来帮忙。",
+"Bānjiā nà tiān, sān gè péngyou lái bāngmáng.",
+"Hôm chuyển nhà, ba người bạn đến giúp."
+],
+[
+"我们从早上忙到下午，都累了。",
+"Wǒmen cóng zǎoshang mángdào xiàwǔ, dōu lèi le.",
+"Chúng tôi bận từ sáng đến chiều, ai cũng mệt."
+],
+[
+"晚上我请他们吃火锅，大家玩儿得很开心。",
+"Wǎnshang wǒ qǐng tāmen chī huǒguō, dàjiā wánr de hěn kāixīn.",
+"Buổi tối tôi mời họ ăn lẩu, mọi người chơi rất vui."
+]
+],
+"extra": [
+[
+"搬家",
+"bānjiā",
+"chuyển nhà"
+],
+[
+"帮忙",
+"bāngmáng",
+"giúp"
+],
+[
+"火锅",
+"huǒguō",
+"lẩu"
+]
+],
+"q": [
+{
+"q": [
+"新房间怎么样？",
+"Xīn fángjiān zěnmeyàng?",
+"Phòng mới thế nào?"
+],
+"o": [
+[
+"比以前的小",
+"bǐ yǐqián de xiǎo",
+"nhỏ hơn phòng cũ"
+],
+[
+"离公司很近",
+"lí gōngsī hěn jìn",
+"rất gần công ty"
+],
+[
+"离公司很远",
+"lí gōngsī hěn yuǎn",
+"rất xa công ty"
+]
+],
+"a": 1
+},
+{
+"q": [
+"谁来帮忙了？",
+"Shéi lái bāngmáng le?",
+"Ai đến giúp?"
+],
+"o": [
+[
+"三个朋友",
+"sān gè péngyou",
+"ba người bạn"
+],
+[
+"爸爸妈妈",
+"bàba māma",
+"bố mẹ"
+]
+],
+"a": 0
+}
+],
+"task": "Viết 3 đến 4 câu về căn phòng hoặc ngôi nhà của bạn, dùng 比."
+},
+{
+"id": "h2-benh",
+"kind": "Bài văn",
+"lv": 2,
+"l": "HSK 2",
+"title": [
+"去医院",
+"Qù yīyuàn",
+"Đi bệnh viện"
+],
+"s": [
+[
+"昨天晚上我头很疼，没睡好。",
+"Zuótiān wǎnshang wǒ tóu hěn téng, méi shuìhǎo.",
+"Tối qua tôi rất đau đầu, ngủ không ngon."
+],
+[
+"早上起床以后，我觉得更不舒服了。",
+"Zǎoshang qǐchuáng yǐhòu, wǒ juéde gèng bù shūfu le.",
+"Sáng dậy, tôi thấy càng khó chịu hơn."
+],
+[
+"姐姐带我去了医院。",
+"Jiějie dài wǒ qùle yīyuàn.",
+"Chị đưa tôi đi bệnh viện."
+],
+[
+"医生问我：“你最近几点睡觉？”",
+"Yīshēng wèn wǒ: “Nǐ zuìjìn jǐ diǎn shuìjiào?”",
+"Bác sĩ hỏi: “Dạo này em mấy giờ đi ngủ?”"
+],
+[
+"我说：“因为工作忙，每天一点才睡。”",
+"Wǒ shuō: “Yīnwèi gōngzuò máng, měi tiān yī diǎn cái shuì.”",
+"Tôi nói: “Vì việc bận, ngày nào em cũng một giờ mới ngủ.”"
+],
+[
+"医生说：“不用吃药，今天早点儿睡觉，多喝水。”",
+"Yīshēng shuō: “Bùyòng chī yào, jīntiān zǎo diǎnr shuìjiào, duō hē shuǐ.”",
+"Bác sĩ nói: “Không cần uống thuốc, hôm nay ngủ sớm một chút, uống nhiều nước.”"
+],
+[
+"我睡了十个小时，今天已经好了。",
+"Wǒ shuìle shí gè xiǎoshí, jīntiān yǐjīng hǎo le.",
+"Tôi ngủ mười tiếng, hôm nay đã khỏi."
+]
+],
+"extra": [
+[
+"疼",
+"téng",
+"đau"
+],
+[
+"舒服",
+"shūfu",
+"dễ chịu"
+],
+[
+"更",
+"gèng",
+"càng"
+]
+],
+"q": [
+{
+"q": [
+"“我”为什么不舒服？",
+"“Wǒ” wèi shénme bù shūfu?",
+"Vì sao “tôi” khó chịu?"
+],
+"o": [
+[
+"睡得太晚",
+"shuì de tài wǎn",
+"ngủ quá muộn"
+],
+[
+"吃得太多",
+"chī de tài duō",
+"ăn quá nhiều"
+],
+[
+"天气太冷",
+"tiānqì tài lěng",
+"trời lạnh quá"
+]
+],
+"a": 0
+},
+{
+"q": [
+"医生让“我”做什么？",
+"Yīshēng ràng “wǒ” zuò shénme?",
+"Bác sĩ bảo “tôi” làm gì?"
+],
+"o": [
+[
+"吃药",
+"chī yào",
+"uống thuốc"
+],
+[
+"早点儿睡觉",
+"zǎo diǎnr shuìjiào",
+"ngủ sớm"
+]
+],
+"a": 1
+}
+],
+"task": "Viết 3 đến 4 câu kể một lần bạn bị ốm."
+},
+{
+"id": "h2-quen-do",
+"kind": "Bài văn",
+"lv": 2,
+"l": "HSK 2",
+"title": [
+"谁的手机？",
+"Shéi de shǒujī?",
+"Điện thoại của ai?"
+],
+"s": [
+[
+"下课以后，我在教室里看见一个手机。",
+"Xiàkè yǐhòu, wǒ zài jiàoshì lǐ kànjiàn yī gè shǒujī.",
+"Tan học, tôi thấy một chiếc điện thoại trong lớp."
+],
+[
+"手机是白色的，在椅子下面。",
+"Shǒujī shì báisè de, zài yǐzi xiàmiàn.",
+"Điện thoại màu trắng, ở dưới ghế."
+],
+[
+"我问同学们：“这是谁的？”大家都说不知道。",
+"Wǒ wèn tóngxuémen: “Zhè shì shéi de?” Dàjiā dōu shuō bù zhīdào.",
+"Tôi hỏi các bạn: “Cái này của ai?” Ai cũng nói không biết."
+],
+[
+"这时候，手机响了，是“妈妈”打来的。",
+"Zhè shíhou, shǒujī xiǎng le, shì “māma” dǎlái de.",
+"Lúc đó điện thoại kêu, là “mẹ” gọi đến."
+],
+[
+"我说：“您好，我在教室里，您的孩子忘了拿手机。”",
+"Wǒ shuō: “Nín hǎo, wǒ zài jiàoshì lǐ, nín de háizi wàngle ná shǒujī.”",
+"Tôi nói: “Chào cô, cháu đang ở trong lớp, con cô quên cầm điện thoại.”"
+],
+[
+"那边的人笑了：“我是你们的老师，这是我的手机！”",
+"Nàbiān de rén xiào le: “Wǒ shì nǐmen de lǎoshī, zhè shì wǒ de shǒujī!”",
+"Đầu dây bên kia cười: “Cô là cô giáo các em đây, điện thoại của cô đấy!”"
+]
+],
+"extra": [
+[
+"教室",
+"jiàoshì",
+"lớp học"
+],
+[
+"响",
+"xiǎng",
+"kêu, reo"
+],
+[
+"忘",
+"wàng",
+"quên"
+]
+],
+"q": [
+{
+"q": [
+"手机在哪儿？",
+"Shǒujī zài nǎr?",
+"Điện thoại ở đâu?"
+],
+"o": [
+[
+"桌子上",
+"zhuōzi shàng",
+"trên bàn"
+],
+[
+"椅子下面",
+"yǐzi xiàmiàn",
+"dưới ghế"
+],
+[
+"门外",
+"mén wài",
+"ngoài cửa"
+]
+],
+"a": 1
+},
+{
+"q": [
+"手机是谁的？",
+"Shǒujī shì shéi de?",
+"Điện thoại của ai?"
+],
+"o": [
+[
+"同学的",
+"tóngxué de",
+"của bạn học"
+],
+[
+"妈妈的",
+"māma de",
+"của mẹ"
+],
+[
+"老师的",
+"lǎoshī de",
+"của cô giáo"
+]
+],
+"a": 2
+}
+],
+"task": "Viết 3 đến 4 câu kể một chuyện vui ở lớp hoặc ở chỗ làm."
+},
+{
+"id": "it-1",
+"kind": "Truyện ít chữ",
+"lv": 1,
+"l": "HSK 1",
+"title": [
+"大狗和小狗",
+"Dà gǒu hé xiǎo gǒu",
+"Chó to và chó nhỏ (chỉ 24 chữ)"
+],
+"s": [
+[
+"我家有大狗，他家有小狗。",
+"Wǒ jiā yǒu dà gǒu, tā jiā yǒu xiǎo gǒu.",
+"Nhà tôi có chó to, nhà anh ấy có chó nhỏ."
+],
+[
+"大狗爱吃，小狗也爱吃。",
+"Dà gǒu ài chī, xiǎo gǒu yě ài chī.",
+"Chó to thích ăn, chó nhỏ cũng thích ăn."
+],
+[
+"大狗不爱水，小狗爱水。",
+"Dà gǒu bù ài shuǐ, xiǎo gǒu ài shuǐ.",
+"Chó to không thích nước, chó nhỏ thích nước."
+],
+[
+"今天小狗来我家。",
+"Jīntiān xiǎo gǒu lái wǒ jiā.",
+"Hôm nay chó nhỏ đến nhà tôi."
+],
+[
+"大狗看小狗，小狗看大狗。",
+"Dà gǒu kàn xiǎo gǒu, xiǎo gǒu kàn dà gǒu.",
+"Chó to nhìn chó nhỏ, chó nhỏ nhìn chó to."
+],
+[
+"大狗有吃的，小狗没有。",
+"Dà gǒu yǒu chī de, xiǎo gǒu méiyǒu.",
+"Chó to có đồ ăn, chó nhỏ không có."
+],
+[
+"小狗看大狗吃，不说话。",
+"Xiǎo gǒu kàn dà gǒu chī, bù shuōhuà.",
+"Chó nhỏ nhìn chó to ăn, không nói gì."
+],
+[
+"大狗不吃了，大狗看我。",
+"Dà gǒu bù chī le, dà gǒu kàn wǒ.",
+"Chó to không ăn nữa, nó nhìn tôi."
+],
+[
+"我说：“小狗，你来吃！”",
+"Wǒ shuō: “Xiǎo gǒu, nǐ lái chī!”",
+"Tôi nói: “Chó nhỏ, lại đây ăn!”"
+],
+[
+"小狗吃了，大狗也吃了。",
+"Xiǎo gǒu chī le, dà gǒu yě chī le.",
+"Chó nhỏ ăn rồi, chó to cũng ăn rồi."
+],
+[
+"今天大狗有朋友了。",
+"Jīntiān dà gǒu yǒu péngyou le.",
+"Hôm nay chó to có bạn rồi."
+]
+],
+"extra": [
+[
+"狗",
+"gǒu",
+"chó"
+],
+[
+"爱",
+"ài",
+"yêu, thích"
+]
+],
+"q": [
+{
+"q": [
+"谁爱水？",
+"Shéi ài shuǐ?",
+"Ai thích nước?"
+],
+"o": [
+[
+"大狗",
+"dà gǒu",
+"chó to"
+],
+[
+"小狗",
+"xiǎo gǒu",
+"chó nhỏ"
+]
+],
+"a": 1
+},
+{
+"q": [
+"今天小狗来谁家？",
+"Jīntiān xiǎo gǒu lái shéi jiā?",
+"Hôm nay chó nhỏ đến nhà ai?"
+],
+"o": [
+[
+"“我”家",
+"“wǒ” jiā",
+"nhà “tôi”"
+],
+[
+"他家",
+"tā jiā",
+"nhà anh ấy"
+]
+],
+"a": 0
+}
+],
+"task": "Che pinyin và nghĩa, đọc to cả truyện hai lần. Chữ nào vấp thì chép lại 3 lần."
+},
+{
+"id": "it-2",
+"kind": "Truyện ít chữ",
+"lv": 1,
+"l": "HSK 1",
+"title": [
+"他在哪儿？",
+"Tā zài nǎr?",
+"Anh ấy ở đâu? (chỉ 27 chữ)"
+],
+"s": [
+[
+"妈妈在家，爸爸不在家。",
+"Māma zài jiā, bàba bù zài jiā.",
+"Mẹ ở nhà, bố không ở nhà."
+],
+[
+"我问妈妈：“爸爸在哪儿？”",
+"Wǒ wèn māma: “Bàba zài nǎr?”",
+"Tôi hỏi mẹ: “Bố ở đâu ạ?”"
+],
+[
+"妈妈说：“他去学校了。”",
+"Māma shuō: “Tā qù xuéxiào le.”",
+"Mẹ nói: “Bố đến trường rồi.”"
+],
+[
+"我去学校，爸爸不在学校。",
+"Wǒ qù xuéxiào, bàba bù zài xuéxiào.",
+"Tôi đến trường, bố không ở trường."
+],
+[
+"我问老师：“爸爸在哪儿？”",
+"Wǒ wèn lǎoshī: “Bàba zài nǎr?”",
+"Tôi hỏi thầy: “Bố em ở đâu ạ?”"
+],
+[
+"老师说：“他去商店了。”",
+"Lǎoshī shuō: “Tā qù shāngdiàn le.”",
+"Thầy nói: “Bố em đi cửa hàng rồi.”"
+],
+[
+"我去商店，爸爸不在商店。",
+"Wǒ qù shāngdiàn, bàba bù zài shāngdiàn.",
+"Tôi đến cửa hàng, bố không ở cửa hàng."
+],
+[
+"商店的人说：“他买了书，回家了。”",
+"Shāngdiàn de rén shuō: “Tā mǎile shū, huí jiā le.”",
+"Người ở cửa hàng nói: “Bố cháu mua sách rồi về nhà rồi.”"
+],
+[
+"我回家，爸爸在家！",
+"Wǒ huí jiā, bàba zài jiā!",
+"Tôi về nhà, bố ở nhà!"
+],
+[
+"爸爸问我：“你去哪儿了？”",
+"Bàba wèn wǒ: “Nǐ qù nǎr le?”",
+"Bố hỏi tôi: “Con đi đâu thế?”"
+],
+[
+"书是爸爸买的，是买给我的。",
+"Shū shì bàba mǎi de, shì mǎi gěi wǒ de.",
+"Sách là bố mua, mua cho tôi."
+]
+],
+"extra": [
+[
+"商店",
+"shāngdiàn",
+"cửa hàng"
+],
+[
+"回",
+"huí",
+"về"
+]
+],
+"q": [
+{
+"q": [
+"爸爸买了什么？",
+"Bàba mǎile shénme?",
+"Bố mua gì?"
+],
+"o": [
+[
+"书",
+"shū",
+"sách"
+],
+[
+"水",
+"shuǐ",
+"nước"
+]
+],
+"a": 0
+},
+{
+"q": [
+"爸爸最后在哪儿？",
+"Bàba zuìhòu zài nǎr?",
+"Cuối cùng bố ở đâu?"
+],
+"o": [
+[
+"学校",
+"xuéxiào",
+"trường học"
+],
+[
+"商店",
+"shāngdiàn",
+"cửa hàng"
+],
+[
+"家",
+"jiā",
+"nhà"
+]
+],
+"a": 2
+}
+],
+"task": "Che pinyin và nghĩa, đọc to cả truyện. Sau đó viết lại 3 câu có 在 hoặc 去."
+},
+{
+"id": "it-3",
+"kind": "Truyện ít chữ",
+"lv": 2,
+"l": "HSK 2",
+"title": [
+"早起的人",
+"Zǎo qǐ de rén",
+"Người dậy sớm (chỉ 50 chữ)"
+],
+"s": [
+[
+"我的朋友小王爱说：“早起的人有钱！”",
+"Wǒ de péngyou Xiǎo Wáng ài shuō: “Zǎo qǐ de rén yǒu qián!”",
+"Bạn tôi Tiểu Vương hay nói: “Người dậy sớm thì có tiền!”"
+],
+[
+"我不爱早起，我爱睡觉。",
+"Wǒ bù ài zǎo qǐ, wǒ ài shuìjiào.",
+"Tôi không thích dậy sớm, tôi thích ngủ."
+],
+[
+"今天我也早起了，五点就起了。",
+"Jīntiān wǒ yě zǎo qǐ le, wǔ diǎn jiù qǐ le.",
+"Hôm nay tôi cũng dậy sớm, năm giờ đã dậy."
+],
+[
+"我出门走走，路上没有人。",
+"Wǒ chūmén zǒuzou, lùshang méiyǒu rén.",
+"Tôi ra ngoài đi dạo, trên đường không có ai."
+],
+[
+"走着走着，我看见地上有钱！",
+"Zǒuzhe zǒuzhe, wǒ kànjiàn dìshang yǒu qián!",
+"Đang đi, tôi thấy dưới đất có tiền!"
+],
+[
+"有一百块钱！小王说的是真的！",
+"Yǒu yībǎi kuài qián! Xiǎo Wáng shuō de shì zhēn de!",
+"Một trăm tệ! Tiểu Vương nói đúng thật!"
+],
+[
+"这时候，小王也走来了，他在看地上。",
+"Zhè shíhou, Xiǎo Wáng yě zǒulái le, tā zài kàn dìshang.",
+"Lúc đó Tiểu Vương cũng đi tới, cậu ấy nhìn xuống đất."
+],
+[
+"我问他：“你在找什么？”",
+"Wǒ wèn tā: “Nǐ zài zhǎo shénme?”",
+"Tôi hỏi: “Cậu tìm gì thế?”"
+],
+[
+"他说：“我的一百块钱！我四点就出门了……”",
+"Tā shuō: “Wǒ de yībǎi kuài qián! Wǒ sì diǎn jiù chūmén le……”",
+"Cậu ấy nói: “Một trăm tệ của tớ! Bốn giờ tớ đã ra ngoài…”"
+],
+[
+"我说：“早起的人没有钱了，我有你的钱！”",
+"Wǒ shuō: “Zǎo qǐ de rén méiyǒu qián le, wǒ yǒu nǐ de qián!”",
+"Tôi nói: “Người dậy sớm mất tiền rồi, tớ giữ tiền của cậu đây!”"
+]
+],
+"extra": [
+[
+"地上",
+"dìshang",
+"dưới đất"
+],
+[
+"块",
+"kuài",
+"tệ"
+],
+[
+"找",
+"zhǎo",
+"tìm"
+]
+],
+"q": [
+{
+"q": [
+"钱是谁的？",
+"Qián shì shéi de?",
+"Tiền của ai?"
+],
+"o": [
+[
+"小王的",
+"Xiǎo Wáng de",
+"của Tiểu Vương"
+],
+[
+"“我”的",
+"“wǒ” de",
+"của “tôi”"
+]
+],
+"a": 0
+},
+{
+"q": [
+"小王几点出门了？",
+"Xiǎo Wáng jǐ diǎn chūmén le?",
+"Tiểu Vương ra ngoài lúc mấy giờ?"
+],
+"o": [
+[
+"五点",
+"wǔ diǎn",
+"năm giờ"
+],
+[
+"四点",
+"sì diǎn",
+"bốn giờ"
+]
+],
+"a": 1
+}
+],
+"task": "Che pinyin và nghĩa, đọc to cả truyện. Kể lại bằng 3 câu của bạn."
+},
+{
+"id": "it-4",
+"kind": "Truyện ít chữ",
+"lv": 2,
+"l": "HSK 2",
+"title": [
+"谁吃了我的饭？",
+"Shéi chīle wǒ de fàn?",
+"Ai ăn cơm của tôi? (chỉ 40 chữ)"
+],
+"s": [
+[
+"我做了饭，还做了一个菜。",
+"Wǒ zuòle fàn, hái zuòle yī gè cài.",
+"Tôi nấu cơm, còn nấu một món ăn."
+],
+[
+"我去洗手，回来的时候，菜没有了！",
+"Wǒ qù xǐ shǒu, huílái de shíhou, cài méiyǒu le!",
+"Tôi đi rửa tay, lúc quay lại thì món ăn biến mất!"
+],
+[
+"谁吃了我的菜？",
+"Shéi chīle wǒ de cài?",
+"Ai ăn món của tôi?"
+],
+[
+"我问弟弟：“是你吃的吗？”",
+"Wǒ wèn dìdi: “Shì nǐ chī de ma?”",
+"Tôi hỏi em trai: “Em ăn à?”"
+],
+[
+"弟弟说：“不是我，我在做作业。”",
+"Dìdi shuō: “Bù shì wǒ, wǒ zài zuò zuòyè.”",
+"Em nói: “Không phải em, em đang làm bài tập.”"
+],
+[
+"我问爸爸：“是你吃的吗？”",
+"Wǒ wèn bàba: “Shì nǐ chī de ma?”",
+"Tôi hỏi bố: “Bố ăn ạ?”"
+],
+[
+"爸爸说：“不是我，我在看书。”",
+"Bàba shuō: “Bù shì wǒ, wǒ zài kàn shū.”",
+"Bố nói: “Không phải bố, bố đang đọc sách.”"
+],
+[
+"我看了看小猫，小猫也看了看我。",
+"Wǒ kànle kàn xiǎo māo, xiǎo māo yě kànle kàn wǒ.",
+"Tôi nhìn con mèo, con mèo cũng nhìn tôi."
+],
+[
+"小猫的手上有菜，小猫的嘴上也有菜！",
+"Xiǎo māo de shǒu shang yǒu cài, xiǎo māo de zuǐ shang yě yǒu cài!",
+"Trên chân mèo có thức ăn, trên miệng mèo cũng có!"
+],
+[
+"我问小猫：“好吃吗？”",
+"Wǒ wèn xiǎo māo: “Hǎochī ma?”",
+"Tôi hỏi mèo: “Ngon không?”"
+],
+[
+"小猫说：“喵。”",
+"Xiǎo māo shuō: “Miāo.”",
+"Mèo nói: “Meo.”"
+]
+],
+"extra": [
+[
+"嘴",
+"zuǐ",
+"miệng"
+],
+[
+"作业",
+"zuòyè",
+"bài tập"
+],
+[
+"喵",
+"miāo",
+"meo"
+]
+],
+"q": [
+{
+"q": [
+"谁吃了菜？",
+"Shéi chīle cài?",
+"Ai ăn món đó?"
+],
+"o": [
+[
+"弟弟",
+"dìdi",
+"em trai"
+],
+[
+"爸爸",
+"bàba",
+"bố"
+],
+[
+"小猫",
+"xiǎo māo",
+"con mèo"
+]
+],
+"a": 2
+},
+{
+"q": [
+"弟弟在做什么？",
+"Dìdi zài zuò shénme?",
+"Em trai đang làm gì?"
+],
+"o": [
+[
+"看书",
+"kàn shū",
+"đọc sách"
+],
+[
+"做作业",
+"zuò zuòyè",
+"làm bài tập"
+]
+],
+"a": 1
+}
+],
+"task": "Che pinyin và nghĩa, đọc to cả truyện. Viết lại câu hỏi bạn sẽ hỏi con mèo."
+},
+{
+"id": "it-5",
+"kind": "Truyện ít chữ",
+"lv": 2,
+"l": "HSK 2",
+"title": [
+"下雨天",
+"Xià yǔ tiān",
+"Ngày mưa (chỉ 51 chữ)"
+],
+"s": [
+[
+"下雨了，我没有伞。",
+"Xià yǔ le, wǒ méiyǒu sǎn.",
+"Mưa rồi, tôi không có ô."
+],
+[
+"门口有一个人，他有伞。",
+"Ménkǒu yǒu yī gè rén, tā yǒu sǎn.",
+"Ở cửa có một người, anh ấy có ô."
+],
+[
+"他问我：“你去哪儿？”",
+"Tā wèn wǒ: “Nǐ qù nǎr?”",
+"Anh ấy hỏi tôi: “Bạn đi đâu?”"
+],
+[
+"我说：“我去车站。”",
+"Wǒ shuō: “Wǒ qù chēzhàn.”",
+"Tôi nói: “Tôi ra bến xe.”"
+],
+[
+"他说：“我也去车站，我们一起走吧。”",
+"Tā shuō: “Wǒ yě qù chēzhàn, wǒmen yīqǐ zǒu ba.”",
+"Anh ấy nói: “Tôi cũng ra bến xe, mình đi cùng nhé.”"
+],
+[
+"伞很小，我们两个人走得很慢。",
+"Sǎn hěn xiǎo, wǒmen liǎng gè rén zǒu de hěn màn.",
+"Ô rất nhỏ, hai chúng tôi đi rất chậm."
+],
+[
+"到了车站，车来了，我上车了。",
+"Dàole chēzhàn, chē lái le, wǒ shàng chē le.",
+"Đến bến, xe tới, tôi lên xe."
+],
+[
+"我问他：“你不上车吗？”",
+"Wǒ wèn tā: “Nǐ bù shàng chē ma?”",
+"Tôi hỏi: “Anh không lên xe à?”"
+],
+[
+"他说：“我不坐车，我家在学校门口。”",
+"Tā shuō: “Wǒ bù zuò chē, wǒ jiā zài xuéxiào ménkǒu.”",
+"Anh ấy nói: “Tôi không đi xe, nhà tôi ở cổng trường.”"
+],
+[
+"车走了，他还站在雨里。",
+"Chē zǒu le, tā hái zhàn zài yǔ lǐ.",
+"Xe đi rồi, anh ấy vẫn đứng trong mưa."
+],
+[
+"现在，下雨的时候我也有伞了。",
+"Xiànzài, xià yǔ de shíhou wǒ yě yǒu sǎn le.",
+"Bây giờ, khi trời mưa tôi cũng có ô rồi."
+],
+[
+"那个人是我先生，伞是我们家的。",
+"Nàge rén shì wǒ xiānsheng, sǎn shì wǒmen jiā de.",
+"Người ấy là chồng tôi, cái ô là của nhà chúng tôi."
+]
+],
+"extra": [
+[
+"伞",
+"sǎn",
+"ô"
+],
+[
+"车站",
+"chēzhàn",
+"bến xe"
+],
+[
+"先生",
+"xiānsheng",
+"chồng, ông"
+]
+],
+"q": [
+{
+"q": [
+"那个人坐车吗？",
+"Nàge rén zuò chē ma?",
+"Người ấy có đi xe không?"
+],
+"o": [
+[
+"坐",
+"zuò",
+"có"
+],
+[
+"不坐",
+"bù zuò",
+"không"
+]
+],
+"a": 1
+},
+{
+"q": [
+"现在那个人是谁？",
+"Xiànzài nàge rén shì shéi?",
+"Giờ người ấy là ai?"
+],
+"o": [
+[
+"“我”的先生",
+"“wǒ” de xiānsheng",
+"chồng của “tôi”"
+],
+[
+"“我”的老师",
+"“wǒ” de lǎoshī",
+"thầy của “tôi”"
+]
+],
+"a": 0
+}
+],
+"task": "Che pinyin và nghĩa, đọc to cả truyện. Viết 3 câu về một ngày mưa."
+},
+{
+"id": "it-6",
+"kind": "Truyện ít chữ",
+"lv": 3,
+"l": "HSK 3",
+"title": [
+"最后一个座位",
+"Zuìhòu yī gè zuòwèi",
+"Chỗ ngồi cuối cùng (chỉ 50 chữ)"
+],
+"s": [
+[
+"车上人很多，只有一个座位。",
+"Chē shang rén hěn duō, zhǐyǒu yī gè zuòwèi.",
+"Trên xe rất đông, chỉ có một chỗ ngồi."
+],
+[
+"一个老人上来了，一个孩子也上来了。",
+"Yī gè lǎorén shànglái le, yī gè háizi yě shànglái le.",
+"Một cụ già lên, một đứa bé cũng lên."
+],
+[
+"孩子看着座位，又看着老人。",
+"Háizi kànzhe zuòwèi, yòu kànzhe lǎorén.",
+"Đứa bé nhìn chỗ ngồi, lại nhìn cụ già."
+],
+[
+"孩子说：“您坐吧，我不累。”",
+"Háizi shuō: “Nín zuò ba, wǒ bù lèi.”",
+"Đứa bé nói: “Ông ngồi đi ạ, cháu không mệt.”"
+],
+[
+"老人说：“你坐吧，我也不累。”",
+"Lǎorén shuō: “Nǐ zuò ba, wǒ yě bù lèi.”",
+"Cụ nói: “Cháu ngồi đi, ông cũng không mệt.”"
+],
+[
+"孩子说：“您是老人，老人先坐。”",
+"Háizi shuō: “Nín shì lǎorén, lǎorén xiān zuò.”",
+"Đứa bé nói: “Ông là người già, người già ngồi trước.”"
+],
+[
+"老人说：“你是孩子，孩子先坐。”",
+"Lǎorén shuō: “Nǐ shì háizi, háizi xiān zuò.”",
+"Cụ nói: “Cháu là trẻ con, trẻ con ngồi trước.”"
+],
+[
+"两个人说了很长时间，车上的人都看着他们笑。",
+"Liǎng gè rén shuōle hěn cháng shíjiān, chē shang de rén dōu kànzhe tāmen xiào.",
+"Hai người nói một hồi lâu, mọi người trên xe đều nhìn họ cười."
+],
+[
+"这时候，一只小狗跑过来，坐在了座位上。",
+"Zhè shíhou, yī zhī xiǎo gǒu pǎo guòlái, zuò zàile zuòwèi shang.",
+"Lúc đó, một con chó nhỏ chạy tới, ngồi lên chỗ ngồi."
+],
+[
+"老人和孩子看着小狗，也笑了。",
+"Lǎorén hé háizi kànzhe xiǎo gǒu, yě xiào le.",
+"Cụ già và đứa bé nhìn con chó, cũng cười."
+],
+[
+"小狗不老，也不是孩子，可是它最累。",
+"Xiǎo gǒu bù lǎo, yě bù shì háizi, kěshì tā zuì lèi.",
+"Con chó không già, cũng không phải trẻ con, nhưng nó mệt nhất."
+]
+],
+"extra": [
+[
+"座位",
+"zuòwèi",
+"chỗ ngồi"
+],
+[
+"只",
+"zhī",
+"con (lượng từ)"
+],
+[
+"笑",
+"xiào",
+"cười"
+]
+],
+"q": [
+{
+"q": [
+"最后谁坐了座位？",
+"Zuìhòu shéi zuòle zuòwèi?",
+"Cuối cùng ai ngồi chỗ đó?"
+],
+"o": [
+[
+"老人",
+"lǎorén",
+"cụ già"
+],
+[
+"孩子",
+"háizi",
+"đứa bé"
+],
+[
+"小狗",
+"xiǎo gǒu",
+"con chó nhỏ"
+]
+],
+"a": 2
+},
+{
+"q": [
+"孩子为什么不坐？",
+"Háizi wèi shénme bù zuò?",
+"Vì sao đứa bé không ngồi?"
+],
+"o": [
+[
+"想让老人坐",
+"xiǎng ràng lǎorén zuò",
+"muốn nhường cụ già"
+],
+[
+"不喜欢座位",
+"bù xǐhuan zuòwèi",
+"không thích chỗ đó"
+]
+],
+"a": 0
+}
+],
+"task": "Che pinyin và nghĩa, đọc to cả truyện. Viết 3 câu: trên xe bạn hay nhường chỗ cho ai?"
+},
+{
+"id": "it-7",
+"kind": "Truyện ít chữ",
+"lv": 3,
+"l": "HSK 3",
+"title": [
+"会说话的画",
+"Huì shuōhuà de huà",
+"Bức tranh biết nói (chỉ 57 chữ)"
+],
+"s": [
+[
+"老王家里有一张画，画上有一个人。",
+"Lǎo Wáng jiālǐ yǒu yī zhāng huà, huà shang yǒu yī gè rén.",
+"Nhà lão Vương có một bức tranh, trong tranh có một người."
+],
+[
+"晚上，老王听见有人说话：“我很冷！”",
+"Wǎnshang, Lǎo Wáng tīngjiàn yǒu rén shuōhuà: “Wǒ hěn lěng!”",
+"Buổi tối, lão Vương nghe có người nói: “Tôi lạnh quá!”"
+],
+[
+"家里没有人，是画上的人在说话。",
+"Jiālǐ méiyǒu rén, shì huà shang de rén zài shuōhuà.",
+"Trong nhà không có ai, là người trong tranh đang nói."
+],
+[
+"老王拿来笔，给他画了一件大衣。",
+"Lǎo Wáng nálái bǐ, gěi tā huàle yī jiàn dàyī.",
+"Lão Vương lấy bút, vẽ cho người ấy một chiếc áo khoác."
+],
+[
+"第二天晚上，画上的人说：“我没有家！”",
+"Dì-èr tiān wǎnshang, huà shang de rén shuō: “Wǒ méiyǒu jiā!”",
+"Tối hôm sau, người trong tranh nói: “Tôi không có nhà!”"
+],
+[
+"老王给他画了一个家，家里有床，也有书。",
+"Lǎo Wáng gěi tā huàle yī gè jiā, jiālǐ yǒu chuáng, yě yǒu shū.",
+"Lão Vương vẽ cho người ấy một ngôi nhà, trong nhà có giường, có sách."
+],
+[
+"第三天晚上，画上的人说：“我没有朋友！”",
+"Dì-sān tiān wǎnshang, huà shang de rén shuō: “Wǒ méiyǒu péngyou!”",
+"Tối thứ ba, người trong tranh nói: “Tôi không có bạn!”"
+],
+[
+"老王想了很长时间，把自己画了上去。",
+"Lǎo Wáng xiǎngle hěn cháng shíjiān, bǎ zìjǐ huàle shàngqù.",
+"Lão Vương nghĩ rất lâu, rồi vẽ chính mình lên đó."
+],
+[
+"从那天起，老王家里没有人了。",
+"Cóng nà tiān qǐ, Lǎo Wáng jiālǐ méiyǒu rén le.",
+"Từ hôm ấy, nhà lão Vương không còn ai."
+],
+[
+"可是画上有两个人，他们在一起喝茶、说话。",
+"Kěshì huà shang yǒu liǎng gè rén, tāmen zài yīqǐ hē chá, shuōhuà.",
+"Nhưng trong tranh có hai người, họ cùng uống trà, trò chuyện."
+]
+],
+"extra": [
+[
+"画",
+"huà",
+"tranh, vẽ"
+],
+[
+"笔",
+"bǐ",
+"bút"
+],
+[
+"大衣",
+"dàyī",
+"áo khoác"
+]
+],
+"q": [
+{
+"q": [
+"第一天，画上的人想要什么？",
+"Dì-yī tiān, huà shang de rén xiǎng yào shénme?",
+"Ngày đầu, người trong tranh muốn gì?"
+],
+"o": [
+[
+"衣服",
+"yīfu",
+"quần áo"
+],
+[
+"朋友",
+"péngyou",
+"bạn"
+],
+[
+"家",
+"jiā",
+"nhà"
+]
+],
+"a": 0
+},
+{
+"q": [
+"最后老王在哪儿？",
+"Zuìhòu Lǎo Wáng zài nǎr?",
+"Cuối cùng lão Vương ở đâu?"
+],
+"o": [
+[
+"在朋友家",
+"zài péngyou jiā",
+"ở nhà bạn"
+],
+[
+"在画上",
+"zài huà shang",
+"ở trong tranh"
+]
+],
+"a": 1
+}
+],
+"task": "Che pinyin và nghĩa, đọc to cả truyện. Nếu bạn vẽ một bức tranh, trong tranh có gì? Viết 3 câu."
+},
+{
+"id": "it-8",
+"kind": "Truyện ít chữ",
+"lv": 3,
+"l": "HSK 3",
+"title": [
+"慢一点儿",
+"Màn yīdiǎnr",
+"Chậm một chút (chỉ 59 chữ)"
+],
+"s": [
+[
+"小明走路很快，吃饭很快，说话也很快。",
+"Xiǎo Míng zǒulù hěn kuài, chīfàn hěn kuài, shuōhuà yě hěn kuài.",
+"Tiểu Minh đi nhanh, ăn nhanh, nói cũng nhanh."
+],
+[
+"爷爷走路很慢，吃饭很慢，说话也很慢。",
+"Yéye zǒulù hěn màn, chīfàn hěn màn, shuōhuà yě hěn màn.",
+"Ông đi chậm, ăn chậm, nói cũng chậm."
+],
+[
+"小明常常说：“爷爷，快一点儿！”",
+"Xiǎo Míng chángcháng shuō: “Yéye, kuài yīdiǎnr!”",
+"Tiểu Minh hay nói: “Ông ơi, nhanh lên!”"
+],
+[
+"爷爷常常说：“小明，慢一点儿！”",
+"Yéye chángcháng shuō: “Xiǎo Míng, màn yīdiǎnr!”",
+"Ông hay nói: “Tiểu Minh, chậm thôi!”"
+],
+[
+"今天他们一起去买东西。",
+"Jīntiān tāmen yīqǐ qù mǎi dōngxi.",
+"Hôm nay hai ông cháu cùng đi mua đồ."
+],
+[
+"小明走得很快，买得也很快，十分钟就回家了。",
+"Xiǎo Míng zǒu de hěn kuài, mǎi de yě hěn kuài, shí fēnzhōng jiù huí jiā le.",
+"Tiểu Minh đi nhanh, mua cũng nhanh, mười phút đã về nhà."
+],
+[
+"爷爷走得很慢，一个小时以后才回家。",
+"Yéye zǒu de hěn màn, yī gè xiǎoshí yǐhòu cái huí jiā.",
+"Ông đi chậm, một tiếng sau mới về."
+],
+[
+"小明买了三个水果，两个是坏的。",
+"Xiǎo Míng mǎile sān gè shuǐguǒ, liǎng gè shì huài de.",
+"Tiểu Minh mua ba quả, hai quả bị hỏng."
+],
+[
+"爷爷买的水果都很好，他还在路上看见了老朋友。",
+"Yéye mǎi de shuǐguǒ dōu hěn hǎo, tā hái zài lùshang kànjiànle lǎo péngyou.",
+"Hoa quả ông mua quả nào cũng ngon, ông còn gặp bạn cũ trên đường."
+],
+[
+"“爷爷，”小明慢慢地说，“明天我们一起慢慢走吧。”",
+"“Yéye,” Xiǎo Míng mànmàn de shuō, “míngtiān wǒmen yīqǐ mànmàn zǒu ba.”",
+"“Ông ơi”, Tiểu Minh nói chậm rãi, “mai ông cháu mình cùng đi chậm nhé.”"
+]
+],
+"extra": [
+[
+"坏",
+"huài",
+"hỏng"
+],
+[
+"才",
+"cái",
+"mới"
+]
+],
+"q": [
+{
+"q": [
+"小明买的水果怎么样？",
+"Xiǎo Míng mǎi de shuǐguǒ zěnmeyàng?",
+"Hoa quả Tiểu Minh mua thế nào?"
+],
+"o": [
+[
+"都很好",
+"dōu hěn hǎo",
+"đều ngon"
+],
+[
+"有两个坏的",
+"yǒu liǎng gè huài de",
+"có hai quả hỏng"
+]
+],
+"a": 1
+},
+{
+"q": [
+"爷爷什么时候回家？",
+"Yéye shénme shíhou huí jiā?",
+"Khi nào ông về nhà?"
+],
+"o": [
+[
+"十分钟以后",
+"shí fēnzhōng yǐhòu",
+"sau mười phút"
+],
+[
+"一个小时以后",
+"yī gè xiǎoshí yǐhòu",
+"sau một tiếng"
+]
+],
+"a": 1
+}
+],
+"task": "Che pinyin và nghĩa, đọc to cả truyện. Viết 3 câu: việc gì bạn nên làm chậm hơn?"
+},
+{
+"id": "it-9",
+"kind": "Truyện ít chữ",
+"lv": 3,
+"l": "HSK 3",
+"title": [
+"两个商店",
+"Liǎng gè shāngdiàn",
+"Hai cửa hàng (chỉ 71 chữ)"
+],
+"s": [
+[
+"学校门口有两个商店，都卖水果。",
+"Xuéxiào ménkǒu yǒu liǎng gè shāngdiàn, dōu mài shuǐguǒ.",
+"Cổng trường có hai cửa hàng, đều bán hoa quả."
+],
+[
+"左边的商店很大，右边的商店很小。",
+"Zuǒbian de shāngdiàn hěn dà, yòubian de shāngdiàn hěn xiǎo.",
+"Cửa hàng bên trái rất to, cửa hàng bên phải rất nhỏ."
+],
+[
+"左边的水果便宜，右边的水果有点儿贵。",
+"Zuǒbian de shuǐguǒ piányi, yòubian de shuǐguǒ yǒudiǎnr guì.",
+"Hoa quả bên trái rẻ, hoa quả bên phải hơi đắt."
+],
+[
+"可是，去右边买水果的人很多。",
+"Kěshì, qù yòubian mǎi shuǐguǒ de rén hěn duō.",
+"Nhưng người sang bên phải mua lại rất đông."
+],
+[
+"我问一个老人：“右边的贵，您为什么去右边买？”",
+"Wǒ wèn yī gè lǎorén: “Yòubian de guì, nín wèi shénme qù yòubian mǎi?”",
+"Tôi hỏi một cụ già: “Bên phải đắt, sao cụ lại mua bên phải?”"
+],
+[
+"老人说：“你去买一次就知道了。”",
+"Lǎorén shuō: “Nǐ qù mǎi yī cì jiù zhīdào le.”",
+"Cụ nói: “Cháu mua một lần là biết.”"
+],
+[
+"我去左边，左边的人看着手机说：“自己拿。”",
+"Wǒ qù zuǒbian, zuǒbian de rén kànzhe shǒujī shuō: “Zìjǐ ná.”",
+"Tôi sang bên trái, người bên trái nhìn điện thoại nói: “Tự lấy đi.”"
+],
+[
+"我去右边，右边的人笑着说：“你来了！这个今天好吃，那个明天吃更好。”",
+"Wǒ qù yòubian, yòubian de rén xiàozhe shuō: “Nǐ lái le! Zhège jīntiān hǎochī, nàge míngtiān chī gèng hǎo.”",
+"Tôi sang bên phải, người bên phải cười nói: “Cháu đến rồi! Quả này hôm nay ăn ngon, quả kia mai ăn càng ngon.”"
+],
+[
+"我买了水果，回家的路上也在笑。",
+"Wǒ mǎile shuǐguǒ, huí jiā de lùshang yě zài xiào.",
+"Tôi mua hoa quả, trên đường về cũng mỉm cười."
+],
+[
+"右边的水果贵一点儿，可是里面有一个笑。",
+"Yòubian de shuǐguǒ guì yīdiǎnr, kěshì lǐmiàn yǒu yī gè xiào.",
+"Hoa quả bên phải đắt hơn một chút, nhưng bên trong có một nụ cười."
+]
+],
+"extra": [
+[
+"左边",
+"zuǒbian",
+"bên trái"
+],
+[
+"右边",
+"yòubian",
+"bên phải"
+],
+[
+"贵",
+"guì",
+"đắt"
+],
+[
+"便宜",
+"piányi",
+"rẻ"
+]
+],
+"q": [
+{
+"q": [
+"哪边的水果便宜？",
+"Nǎ biān de shuǐguǒ piányi?",
+"Hoa quả bên nào rẻ?"
+],
+"o": [
+[
+"左边的",
+"zuǒbian de",
+"bên trái"
+],
+[
+"右边的",
+"yòubian de",
+"bên phải"
+]
+],
+"a": 0
+},
+{
+"q": [
+"人们为什么去右边买？",
+"Rénmen wèi shénme qù yòubian mǎi?",
+"Vì sao mọi người mua bên phải?"
+],
+"o": [
+[
+"商店很大",
+"shāngdiàn hěn dà",
+"cửa hàng to"
+],
+[
+"水果便宜",
+"shuǐguǒ piányi",
+"hoa quả rẻ"
+],
+[
+"那里的人很好",
+"nàlǐ de rén hěn hǎo",
+"người ở đó rất tốt"
+]
+],
+"a": 2
+}
+],
+"task": "Che pinyin và nghĩa, đọc to cả truyện. Viết 3 câu về cửa hàng bạn hay đến."
+},
+{
+"id": "it-10",
+"kind": "Truyện ít chữ",
+"lv": 3,
+"l": "HSK 3",
+"title": [
+"老师不在的时候",
+"Lǎoshī bù zài de shíhou",
+"Khi cô giáo vắng mặt (chỉ 66 chữ)"
+],
+"s": [
+[
+"老师说：“我出去十分钟，你们自己看书。”",
+"Lǎoshī shuō: “Wǒ chūqù shí fēnzhōng, nǐmen zìjǐ kàn shū.”",
+"Cô giáo nói: “Cô ra ngoài mười phút, các em tự đọc sách.”"
+],
+[
+"老师走了，同学们都不看书了。",
+"Lǎoshī zǒu le, tóngxuémen dōu bù kàn shū le.",
+"Cô đi rồi, các bạn đều không đọc sách nữa."
+],
+[
+"有的说话，有的吃东西，有的睡觉。",
+"Yǒude shuōhuà, yǒude chī dōngxi, yǒude shuìjiào.",
+"Người nói chuyện, người ăn, người ngủ."
+],
+[
+"小明走到前面，学老师说话：“同学们好！你们的作业呢？”",
+"Xiǎo Míng zǒudào qiánmiàn, xué lǎoshī shuōhuà: “Tóngxuémen hǎo! Nǐmen de zuòyè ne?”",
+"Tiểu Minh đi lên phía trước, nhại cô giáo: “Chào các em! Bài tập của các em đâu?”"
+],
+[
+"同学们都笑了，小明说得真像！",
+"Tóngxuémen dōu xiào le, Xiǎo Míng shuō de zhēn xiàng!",
+"Cả lớp cười, Tiểu Minh nói giống thật!"
+],
+[
+"小明很高兴，又说：“谁没做作业，站起来！”",
+"Xiǎo Míng hěn gāoxìng, yòu shuō: “Shéi méi zuò zuòyè, zhàn qǐlái!”",
+"Tiểu Minh rất vui, lại nói: “Ai chưa làm bài tập, đứng lên!”"
+],
+[
+"这时候，没有人笑了，大家都看着小明的后面。",
+"Zhè shíhou, méiyǒu rén xiào le, dàjiā dōu kànzhe Xiǎo Míng de hòumiàn.",
+"Lúc đó không ai cười nữa, mọi người đều nhìn ra sau lưng Tiểu Minh."
+],
+[
+"老师站在门口，笑着说：“你说得很好。你的作业呢？”",
+"Lǎoshī zhàn zài ménkǒu, xiàozhe shuō: “Nǐ shuō de hěn hǎo. Nǐ de zuòyè ne?”",
+"Cô giáo đứng ở cửa, cười nói: “Em nói hay lắm. Bài tập của em đâu?”"
+],
+[
+"小明看了看老师，慢慢地站好了。",
+"Xiǎo Míng kànle kàn lǎoshī, mànmàn de zhànhǎo le.",
+"Tiểu Minh nhìn cô, từ từ đứng ngay ngắn."
+],
+[
+"他没做作业。",
+"Tā méi zuò zuòyè.",
+"Cậu chưa làm bài tập."
+]
+],
+"extra": [
+[
+"作业",
+"zuòyè",
+"bài tập"
+],
+[
+"像",
+"xiàng",
+"giống"
+],
+[
+"站",
+"zhàn",
+"đứng"
+]
+],
+"q": [
+{
+"q": [
+"小明学谁说话？",
+"Xiǎo Míng xué shéi shuōhuà?",
+"Tiểu Minh nhại ai?"
+],
+"o": [
+[
+"同学",
+"tóngxué",
+"bạn học"
+],
+[
+"老师",
+"lǎoshī",
+"cô giáo"
+],
+[
+"爸爸",
+"bàba",
+"bố"
+]
+],
+"a": 1
+},
+{
+"q": [
+"谁没做作业？",
+"Shéi méi zuò zuòyè?",
+"Ai chưa làm bài tập?"
+],
+"o": [
+[
+"小明",
+"Xiǎo Míng",
+"Tiểu Minh"
+],
+[
+"老师",
+"lǎoshī",
+"cô giáo"
+]
+],
+"a": 0
+}
+],
+"task": "Che pinyin và nghĩa, đọc to cả truyện. Kể lại truyện bằng 4 câu của bạn."
+},
+{
+"id": "it-11",
+"kind": "Truyện ít chữ",
+"lv": 3,
+"l": "HSK 3",
+"title": [
+"爷爷的手机",
+"Yéye de shǒujī",
+"Điện thoại của ông (chỉ 61 chữ)"
+],
+"s": [
+[
+"爸爸给爷爷买了一个新手机。",
+"Bàba gěi yéye mǎile yī gè xīn shǒujī.",
+"Bố mua cho ông một chiếc điện thoại mới."
+],
+[
+"爷爷说：“我不会用，你们自己用吧。”",
+"Yéye shuō: “Wǒ bù huì yòng, nǐmen zìjǐ yòng ba.”",
+"Ông nói: “Ông không biết dùng, các con dùng đi.”"
+],
+[
+"我说：“爷爷，我教您，很好学。”",
+"Wǒ shuō: “Yéye, wǒ jiāo nín, hěn hǎo xué.”",
+"Tôi nói: “Ông ơi, cháu dạy ông, dễ học lắm.”"
+],
+[
+"第一天，我教爷爷打电话。",
+"Dì-yī tiān, wǒ jiāo yéye dǎ diànhuà.",
+"Ngày đầu, tôi dạy ông gọi điện."
+],
+[
+"第二天，我教爷爷看天气。",
+"Dì-èr tiān, wǒ jiāo yéye kàn tiānqì.",
+"Ngày thứ hai, tôi dạy ông xem thời tiết."
+],
+[
+"第三天，我教爷爷写字给朋友。",
+"Dì-sān tiān, wǒ jiāo yéye xiě zì gěi péngyou.",
+"Ngày thứ ba, tôi dạy ông nhắn chữ cho bạn."
+],
+[
+"现在，爷爷天天看手机，吃饭的时候也看。",
+"Xiànzài, yéye tiāntiān kàn shǒujī, chīfàn de shíhou yě kàn.",
+"Giờ ngày nào ông cũng xem điện thoại, lúc ăn cũng xem."
+],
+[
+"奶奶不高兴了，她给爷爷打电话：“你在哪儿？”",
+"Nǎinai bù gāoxìng le, tā gěi yéye dǎ diànhuà: “Nǐ zài nǎr?”",
+"Bà không vui, bà gọi điện cho ông: “Ông ở đâu đấy?”"
+],
+[
+"爷爷说：“我在家，在你前面！”",
+"Yéye shuō: “Wǒ zài jiā, zài nǐ qiánmiàn!”",
+"Ông nói: “Tôi ở nhà, ngay trước mặt bà đây!”"
+],
+[
+"奶奶说：“在我前面，为什么不看我？”",
+"Nǎinai shuō: “Zài wǒ qiánmiàn, wèi shénme bù kàn wǒ?”",
+"Bà nói: “Ở trước mặt tôi, sao không nhìn tôi?”"
+],
+[
+"爷爷笑了，他不看手机了，看着奶奶吃饭。",
+"Yéye xiào le, tā bù kàn shǒujī le, kànzhe nǎinai chīfàn.",
+"Ông cười, ông không xem điện thoại nữa, vừa ăn vừa nhìn bà."
+]
+],
+"extra": [
+[
+"教",
+"jiāo",
+"dạy"
+],
+[
+"用",
+"yòng",
+"dùng"
+],
+[
+"天气",
+"tiānqì",
+"thời tiết"
+]
+],
+"q": [
+{
+"q": [
+"谁教爷爷用手机？",
+"Shéi jiāo yéye yòng shǒujī?",
+"Ai dạy ông dùng điện thoại?"
+],
+"o": [
+[
+"“我”",
+"“wǒ”",
+"“tôi”"
+],
+[
+"爸爸",
+"bàba",
+"bố"
+],
+[
+"奶奶",
+"nǎinai",
+"bà"
+]
+],
+"a": 0
+},
+{
+"q": [
+"奶奶为什么不高兴？",
+"Nǎinai wèi shénme bù gāoxìng?",
+"Vì sao bà không vui?"
+],
+"o": [
+[
+"她没有手机",
+"tā méiyǒu shǒujī",
+"bà không có điện thoại"
+],
+[
+"爷爷天天看手机",
+"yéye tiāntiān kàn shǒujī",
+"ngày nào ông cũng xem điện thoại"
+]
+],
+"a": 1
+}
+],
+"task": "Che pinyin và nghĩa, đọc to cả truyện. Viết 3 câu: ai trong nhà bạn hay xem điện thoại nhất?"
+},
+{
+"id": "it-12",
+"kind": "Truyện ít chữ",
+"lv": 3,
+"l": "HSK 3",
+"title": [
+"月亮和灯",
+"Yuèliang hé dēng",
+"Mặt trăng và ngọn đèn (chỉ 56 chữ)"
+],
+"s": [
+[
+"房间里有一个灯，天上有一个月亮。",
+"Fángjiān lǐ yǒu yī gè dēng, tiānshàng yǒu yī gè yuèliang.",
+"Trong phòng có một ngọn đèn, trên trời có một mặt trăng."
+],
+[
+"灯对月亮说：“你太远了，人们看书的时候用我，不用你。”",
+"Dēng duì yuèliang shuō: “Nǐ tài yuǎn le, rénmen kàn shū de shíhou yòng wǒ, bù yòng nǐ.”",
+"Đèn nói với trăng: “Cậu ở xa quá, khi đọc sách người ta dùng tớ, không dùng cậu.”"
+],
+[
+"月亮没有说话。",
+"Yuèliang méiyǒu shuōhuà.",
+"Trăng không nói gì."
+],
+[
+"灯又说：“我天天都很亮，你有时候大，有时候小。”",
+"Dēng yòu shuō: “Wǒ tiāntiān dōu hěn liàng, nǐ yǒu shíhou dà, yǒu shíhou xiǎo.”",
+"Đèn lại nói: “Ngày nào tớ cũng sáng, cậu thì lúc to lúc nhỏ.”"
+],
+[
+"月亮还是没有说话。",
+"Yuèliang háishi méiyǒu shuōhuà.",
+"Trăng vẫn không nói gì."
+],
+[
+"这时候，没有电了，灯不亮了。",
+"Zhè shíhou, méiyǒu diàn le, dēng bù liàng le.",
+"Lúc đó mất điện, đèn tắt."
+],
+[
+"房间里的孩子怕黑，哭了。",
+"Fángjiān lǐ de háizi pà hēi, kū le.",
+"Đứa bé trong phòng sợ tối, khóc."
+],
+[
+"妈妈打开窗户说：“别怕，你看，月亮很亮。”",
+"Māma dǎkāi chuānghu shuō: “Bié pà, nǐ kàn, yuèliang hěn liàng.”",
+"Mẹ mở cửa sổ nói: “Đừng sợ, con nhìn xem, trăng sáng lắm.”"
+],
+[
+"孩子看着月亮，不哭了，慢慢地睡着了。",
+"Háizi kànzhe yuèliang, bù kū le, mànmàn de shuìzháo le.",
+"Đứa bé nhìn trăng, nín khóc, từ từ ngủ."
+],
+[
+"电来了，灯又亮了，可是它不说话了。",
+"Diàn lái le, dēng yòu liàng le, kěshì tā bù shuōhuà le.",
+"Có điện lại, đèn lại sáng, nhưng nó không nói nữa."
+]
+],
+"extra": [
+[
+"月亮",
+"yuèliang",
+"mặt trăng"
+],
+[
+"灯",
+"dēng",
+"đèn"
+],
+[
+"亮",
+"liàng",
+"sáng"
+],
+[
+"怕",
+"pà",
+"sợ"
+]
+],
+"q": [
+{
+"q": [
+"没有电的时候，谁还亮着？",
+"Méiyǒu diàn de shíhou, shéi hái liàngzhe?",
+"Khi mất điện, ai vẫn sáng?"
+],
+"o": [
+[
+"灯",
+"dēng",
+"đèn"
+],
+[
+"月亮",
+"yuèliang",
+"mặt trăng"
+]
+],
+"a": 1
+},
+{
+"q": [
+"孩子为什么哭？",
+"Háizi wèi shénme kū?",
+"Vì sao đứa bé khóc?"
+],
+"o": [
+[
+"怕黑",
+"pà hēi",
+"sợ tối"
+],
+[
+"想吃东西",
+"xiǎng chī dōngxi",
+"muốn ăn"
+],
+[
+"想看书",
+"xiǎng kàn shū",
+"muốn đọc sách"
+]
+],
+"a": 0
+}
+],
+"task": "Che pinyin và nghĩa, đọc to cả truyện. Viết 3 câu: theo bạn, vì sao đèn không nói nữa?"
+},
+{
+"id": "it-13",
+"kind": "Truyện ít chữ",
+"lv": 3,
+"l": "HSK 3",
+"title": [
+"三个红苹果",
+"Sān gè hóng píngguǒ",
+"Ba quả táo đỏ (chỉ 46 chữ)"
+],
+"s": [
+[
+"桌子上有三个红苹果。",
+"Zhuōzi shang yǒu sān gè hóng píngguǒ.",
+"Trên bàn có ba quả táo đỏ."
+],
+[
+"妈妈说：“爸爸一个，你一个，弟弟一个。”",
+"Māma shuō: “Bàba yī gè, nǐ yī gè, dìdi yī gè.”",
+"Mẹ nói: “Bố một quả, con một quả, em một quả.”"
+],
+[
+"我问：“妈妈，你没有苹果吗？”",
+"Wǒ wèn: “Māma, nǐ méiyǒu píngguǒ ma?”",
+"Tôi hỏi: “Mẹ không có táo ạ?”"
+],
+[
+"妈妈说：“我不爱吃苹果。”",
+"Māma shuō: “Wǒ bù ài chī píngguǒ.”",
+"Mẹ nói: “Mẹ không thích ăn táo.”"
+],
+[
+"晚上，爸爸回来了。",
+"Wǎnshang, bàba huílái le.",
+"Buổi tối bố về."
+],
+[
+"爸爸看着红苹果，说：“我也不爱吃苹果，给妈妈吧。”",
+"Bàba kànzhe hóng píngguǒ, shuō: “Wǒ yě bù ài chī píngguǒ, gěi māma ba.”",
+"Bố nhìn quả táo đỏ, nói: “Bố cũng không thích ăn táo, cho mẹ đi.”"
+],
+[
+"妈妈说：“我不吃，给弟弟吧。”",
+"Māma shuō: “Wǒ bù chī, gěi dìdi ba.”",
+"Mẹ nói: “Em không ăn đâu, cho thằng bé đi.”"
+],
+[
+"爸爸不吃，妈妈也不吃，苹果还在桌子上。",
+"Bàba bù chī, māma yě bù chī, píngguǒ hái zài zhuōzi shang.",
+"Bố không ăn, mẹ cũng không ăn, quả táo vẫn ở trên bàn."
+],
+[
+"弟弟拿着苹果，走到妈妈那儿。",
+"Dìdi názhe píngguǒ, zǒudào māma nàr.",
+"Em trai cầm quả táo đi đến chỗ mẹ."
+],
+[
+"弟弟说：“妈妈先吃，爸爸再吃，我最后吃。”",
+"Dìdi shuō: “Māma xiān chī, bàba zài chī, wǒ zuìhòu chī.”",
+"Em nói: “Mẹ ăn trước, rồi đến bố, con ăn cuối cùng.”"
+],
+[
+"妈妈吃了一口，笑了。爸爸也吃了一口，也笑了。",
+"Māma chīle yī kǒu, xiào le. Bàba yě chīle yī kǒu, yě xiào le.",
+"Mẹ ăn một miếng rồi cười. Bố cũng ăn một miếng rồi cũng cười."
+],
+[
+"弟弟问：“你们不是不爱吃苹果吗？”",
+"Dìdi wèn: “Nǐmen bù shì bù ài chī píngguǒ ma?”",
+"Em hỏi: “Bố mẹ không thích ăn táo cơ mà?”"
+]
+],
+"extra": [
+[
+"苹果",
+"píngguǒ",
+"quả táo"
+],
+[
+"桌子",
+"zhuōzi",
+"cái bàn"
+],
+[
+"红",
+"hóng",
+"đỏ"
+],
+[
+"最后",
+"zuìhòu",
+"cuối cùng"
+]
+],
+"q": [
+{
+"q": [
+"妈妈真的不爱吃苹果吗？",
+"Māma zhēn de bù ài chī píngguǒ ma?",
+"Mẹ có thật sự không thích ăn táo không?"
+],
+"o": [
+[
+"是的，她不爱吃",
+"shì de, tā bù ài chī",
+"đúng, mẹ không thích"
+],
+[
+"不是，她想给家人吃",
+"bù shì, tā xiǎng gěi jiārén chī",
+"không, mẹ muốn để cho người nhà"
+]
+],
+"a": 1
+},
+{
+"q": [
+"谁最后吃苹果？",
+"Shéi zuìhòu chī píngguǒ?",
+"Ai ăn táo cuối cùng?"
+],
+"o": [
+[
+"弟弟",
+"dìdi",
+"em trai"
+],
+[
+"爸爸",
+"bàba",
+"bố"
+],
+[
+"妈妈",
+"māma",
+"mẹ"
+]
+],
+"a": 0
+}
+],
+"task": "Che pinyin, đọc to cả truyện. Viết 3 câu về người trong nhà bạn hay nói “tôi không thích ăn” để nhường người khác."
+},
+{
+"id": "it-14",
+"kind": "Truyện ít chữ",
+"lv": 3,
+"l": "HSK 3",
+"title": [
+"门外是谁？",
+"Mén wài shì shéi?",
+"Ai ở ngoài cửa? (chỉ 58 chữ)"
+],
+"s": [
+[
+"晚上，我一个人在家。",
+"Wǎnshang, wǒ yī gè rén zài jiā.",
+"Buổi tối, tôi ở nhà một mình."
+],
+[
+"外面在下雨，天很黑。",
+"Wàimiàn zài xià yǔ, tiān hěn hēi.",
+"Bên ngoài đang mưa, trời rất tối."
+],
+[
+"我听见门外有人走路。",
+"Wǒ tīngjiàn mén wài yǒu rén zǒulù.",
+"Tôi nghe thấy ngoài cửa có người đi."
+],
+[
+"我问：“谁？”没有人说话。",
+"Wǒ wèn: “Shéi?” Méiyǒu rén shuōhuà.",
+"Tôi hỏi: “Ai đấy?” Không ai trả lời."
+],
+[
+"过了一会儿，门外又有人走路。",
+"Guòle yīhuìr, mén wài yòu yǒu rén zǒulù.",
+"Một lát sau, ngoài cửa lại có người đi."
+],
+[
+"我很怕，给爸爸打电话。",
+"Wǒ hěn pà, gěi bàba dǎ diànhuà.",
+"Tôi sợ lắm, gọi điện cho bố."
+],
+[
+"爸爸说：“别怕，别开门，我十分钟就到家。”",
+"Bàba shuō: “Bié pà, bié kāi mén, wǒ shí fēnzhōng jiù dào jiā.”",
+"Bố nói: “Đừng sợ, đừng mở cửa, mười phút nữa bố về đến nhà.”"
+],
+[
+"十分钟后，我听见爸爸在门外笑。",
+"Shí fēnzhōng hòu, wǒ tīngjiàn bàba zài mén wài xiào.",
+"Mười phút sau, tôi nghe thấy bố cười ngoài cửa."
+],
+[
+"我打开门，爸爸说：“你看，是谁来了？”",
+"Wǒ dǎkāi mén, bàba shuō: “Nǐ kàn, shì shéi lái le?”",
+"Tôi mở cửa, bố nói: “Con xem ai đến này?”"
+],
+[
+"门外坐着一只小猫，它也怕黑，也怕下雨。",
+"Mén wài zuòzhe yī zhī xiǎo māo, tā yě pà hēi, yě pà xià yǔ.",
+"Ngoài cửa có một chú mèo nhỏ đang ngồi, nó cũng sợ tối, cũng sợ mưa."
+],
+[
+"小猫看着我，说了一个字：“喵！”",
+"Xiǎo māo kànzhe wǒ, shuōle yī gè zì: “Miāo!”",
+"Mèo con nhìn tôi, nói một chữ: “Meo!”"
+]
+],
+"extra": [
+[
+"听见",
+"tīngjiàn",
+"nghe thấy"
+],
+[
+"怕",
+"pà",
+"sợ"
+],
+[
+"黑",
+"hēi",
+"tối, đen"
+],
+[
+"一会儿",
+"yīhuìr",
+"một lát"
+]
+],
+"q": [
+{
+"q": [
+"门外是谁？",
+"Mén wài shì shéi?",
+"Ai ở ngoài cửa?"
+],
+"o": [
+[
+"一个老人",
+"yī gè lǎorén",
+"một ông lão"
+],
+[
+"一只小猫",
+"yī zhī xiǎo māo",
+"một chú mèo nhỏ"
+],
+[
+"一个学生",
+"yī gè xuésheng",
+"một học sinh"
+]
+],
+"a": 1
+},
+{
+"q": [
+"爸爸多长时间到家？",
+"Bàba duō cháng shíjiān dào jiā?",
+"Bao lâu thì bố về đến nhà?"
+],
+"o": [
+[
+"十分钟",
+"shí fēnzhōng",
+"mười phút"
+],
+[
+"一个小时",
+"yī gè xiǎoshí",
+"một tiếng"
+]
+],
+"a": 0
+}
+],
+"task": "Che pinyin, đọc to cả truyện. Viết 3 câu: sau đó chú mèo thế nào?"
+},
+{
+"id": "it-15",
+"kind": "Truyện ít chữ",
+"lv": 3,
+"l": "HSK 3",
+"title": [
+"我的字很难看",
+"Wǒ de zì hěn nánkàn",
+"Chữ tôi xấu lắm (chỉ 57 chữ)"
+],
+"s": [
+[
+"我的字很难看。",
+"Wǒ de zì hěn nánkàn.",
+"Chữ tôi rất xấu."
+],
+[
+"老师看了我的字，问：“这个字是‘大’，还是‘太’？”",
+"Lǎoshī kànle wǒ de zì, wèn: “Zhège zì shì ‘dà’, háishi ‘tài’?”",
+"Cô giáo xem chữ tôi, hỏi: “Chữ này là 大 hay là 太?”"
+],
+[
+"我说：“是‘天’。”同学们都笑了。",
+"Wǒ shuō: “Shì ‘tiān’.” Tóngxuémen dōu xiào le.",
+"Tôi nói: “Là 天 ạ.” Các bạn đều cười."
+],
+[
+"老师没有笑，老师说：“每天写三个字，慢慢写。”",
+"Lǎoshī méiyǒu xiào, lǎoshī shuō: “Měi tiān xiě sān gè zì, mànmàn xiě.”",
+"Cô không cười, cô nói: “Mỗi ngày viết ba chữ, viết từ từ thôi.”"
+],
+[
+"第一天，我写了“大、太、天”。",
+"Dì-yī tiān, wǒ xiěle “dà, tài, tiān”.",
+"Ngày đầu tôi viết 大, 太, 天."
+],
+[
+"第二天，我写了“人、个、从”。",
+"Dì-èr tiān, wǒ xiěle “rén, gè, cóng”.",
+"Ngày thứ hai tôi viết 人, 个, 从."
+],
+[
+"第三天，我写了“日、明、早”。",
+"Dì-sān tiān, wǒ xiěle “rì, míng, zǎo”.",
+"Ngày thứ ba tôi viết 日, 明, 早."
+],
+[
+"一天三个字，真的不多。",
+"Yī tiān sān gè zì, zhēn de bù duō.",
+"Một ngày ba chữ, thật sự không nhiều."
+],
+[
+"一个月后，我会写九十个字了。",
+"Yī gè yuè hòu, wǒ huì xiě jiǔshí gè zì le.",
+"Một tháng sau, tôi biết viết chín mươi chữ."
+],
+[
+"我给老师写了一句话：“谢谢老师，我每天都在写字。”",
+"Wǒ gěi lǎoshī xiěle yī jù huà: “Xièxie lǎoshī, wǒ měi tiān dōu zài xiě zì.”",
+"Tôi viết cho cô một câu: “Em cảm ơn cô, ngày nào em cũng viết chữ.”"
+],
+[
+"老师看了很长时间，说：“你的字还是不好看，可是我都看懂了！”",
+"Lǎoshī kànle hěn cháng shíjiān, shuō: “Nǐ de zì háishi bù hǎokàn, kěshì wǒ dōu kàndǒng le!”",
+"Cô xem rất lâu rồi nói: “Chữ em vẫn chưa đẹp, nhưng cô đọc hiểu hết rồi!”"
+]
+],
+"extra": [
+[
+"难看",
+"nánkàn",
+"xấu, khó coi"
+],
+[
+"每天",
+"měi tiān",
+"mỗi ngày"
+],
+[
+"慢慢",
+"mànmàn",
+"từ từ"
+],
+[
+"看懂",
+"kàndǒng",
+"đọc hiểu"
+]
+],
+"q": [
+{
+"q": [
+"老师让我每天写几个字？",
+"Lǎoshī ràng wǒ měi tiān xiě jǐ gè zì?",
+"Cô bảo mỗi ngày viết mấy chữ?"
+],
+"o": [
+[
+"三个",
+"sān gè",
+"ba chữ"
+],
+[
+"九个",
+"jiǔ gè",
+"chín chữ"
+],
+[
+"三十个",
+"sānshí gè",
+"ba mươi chữ"
+]
+],
+"a": 0
+},
+{
+"q": [
+"一个月后，老师说什么？",
+"Yī gè yuè hòu, lǎoshī shuō shénme?",
+"Một tháng sau cô nói gì?"
+],
+"o": [
+[
+"字很好看",
+"zì hěn hǎokàn",
+"chữ rất đẹp"
+],
+[
+"她都看懂了",
+"tā dōu kàndǒng le",
+"cô đọc hiểu hết rồi"
+],
+[
+"别写了",
+"bié xiě le",
+"đừng viết nữa"
+]
+],
+"a": 1
+}
+],
+"task": "Làm như trong truyện: chọn ba chữ hôm nay, viết mỗi chữ vài lần, rồi viết một câu có cả ba chữ."
+},
+{
+"id": "it-16",
+"kind": "Truyện ít chữ",
+"lv": 3,
+"l": "HSK 3",
+"title": [
+"坐错车了",
+"Zuòcuò chē le",
+"Đi nhầm xe (chỉ 70 chữ)"
+],
+"s": [
+[
+"今天我去朋友家，坐七路车。",
+"Jīntiān wǒ qù péngyou jiā, zuò qī lù chē.",
+"Hôm nay tôi đến nhà bạn, đi xe số 7."
+],
+[
+"我上了车，找到座位，开始看书。",
+"Wǒ shàngle chē, zhǎodào zuòwèi, kāishǐ kàn shū.",
+"Tôi lên xe, tìm được chỗ, bắt đầu đọc sách."
+],
+[
+"书很好看，我看了很长时间。",
+"Shū hěn hǎokàn, wǒ kànle hěn cháng shíjiān.",
+"Sách rất hay, tôi đọc rất lâu."
+],
+[
+"我再看窗外，都是山，没有房子！",
+"Wǒ zài kàn chuāngwài, dōu shì shān, méiyǒu fángzi!",
+"Khi nhìn lại ra cửa sổ, toàn là núi, không có nhà cửa!"
+],
+[
+"我问开车的人：“这是几路车？”",
+"Wǒ wèn kāi chē de rén: “Zhè shì jǐ lù chē?”",
+"Tôi hỏi bác lái xe: “Đây là xe số mấy ạ?”"
+],
+[
+"他说：“十路车。你坐错车了。”",
+"Tā shuō: “Shí lù chē. Nǐ zuòcuò chē le.”",
+"Bác nói: “Xe số 10. Cháu đi nhầm xe rồi.”"
+],
+[
+"“十”和“七”，我看错了！",
+"“Shí” hé “qī”, wǒ kàncuò le!",
+"Chữ “mười” với chữ “bảy”, tôi nhìn nhầm!"
+],
+[
+"我给朋友打电话：“我坐错车了，这儿都是山。”",
+"Wǒ gěi péngyou dǎ diànhuà: “Wǒ zuòcuò chē le, zhèr dōu shì shān.”",
+"Tôi gọi cho bạn: “Mình đi nhầm xe rồi, ở đây toàn là núi.”"
+],
+[
+"朋友说：“山上有一个小饭店，菜很好吃。你别走，我去找你！”",
+"Péngyou shuō: “Shān shang yǒu yī gè xiǎo fàndiàn, cài hěn hǎochī. Nǐ bié zǒu, wǒ qù zhǎo nǐ!”",
+"Bạn nói: “Trên núi có một quán nhỏ, đồ ăn ngon lắm. Cậu đừng đi đâu, mình đến tìm cậu!”"
+],
+[
+"晚上，我们在山上吃饭，看月亮。",
+"Wǎnshang, wǒmen zài shān shang chīfàn, kàn yuèliang.",
+"Buổi tối, chúng tôi ăn cơm trên núi, ngắm trăng."
+],
+[
+"朋友说：“下次你还坐错车吧！”",
+"Péngyou shuō: “Xià cì nǐ hái zuòcuò chē ba!”",
+"Bạn nói: “Lần sau cậu lại đi nhầm xe nhé!”"
+]
+],
+"extra": [
+[
+"坐错",
+"zuòcuò",
+"đi nhầm (xe)"
+],
+[
+"山",
+"shān",
+"núi"
+],
+[
+"饭店",
+"fàndiàn",
+"quán ăn"
+],
+[
+"下次",
+"xià cì",
+"lần sau"
+]
+],
+"q": [
+{
+"q": [
+"他应该坐几路车？",
+"Tā yīnggāi zuò jǐ lù chē?",
+"Người kể đáng ra phải đi xe số mấy?"
+],
+"o": [
+[
+"十路",
+"shí lù",
+"số 10"
+],
+[
+"七路",
+"qī lù",
+"số 7"
+]
+],
+"a": 1
+},
+{
+"q": [
+"窗外有什么？",
+"Chuāngwài yǒu shénme?",
+"Ngoài cửa sổ có gì?"
+],
+"o": [
+[
+"山",
+"shān",
+"núi"
+],
+[
+"学校",
+"xuéxiào",
+"trường học"
+],
+[
+"商店",
+"shāngdiàn",
+"cửa hàng"
+]
+],
+"a": 0
+}
+],
+"task": "Che pinyin, đọc to cả truyện. Viết 3 câu về một lần bạn đi nhầm đường."
+},
+{
+"id": "h3-chu-giong",
+"kind": "Bài viết",
+"lv": 3,
+"l": "HSK 3",
+"title": [
+"两个很像的字",
+"Liǎng gè hěn xiàng de zì",
+"Hai chữ rất giống nhau"
+],
+"s": [
+[
+"学汉语的时候，我常常把“买”和“卖”看错。",
+"Xué Hànyǔ de shíhou, wǒ chángcháng bǎ “mǎi” hé “mài” kàncuò.",
+"Khi học tiếng Trung, tôi hay nhìn nhầm chữ “mua” và chữ “bán”."
+],
+[
+"有一次，朋友给我发短信：“我要卖自行车。”",
+"Yǒu yī cì, péngyou gěi wǒ fā duǎnxìn: “Wǒ yào mài zìxíngchē.”",
+"Có lần bạn nhắn tin cho tôi: “Mình muốn bán xe đạp.”"
+],
+[
+"我以为他要买，就把我的旧车送到了他家。",
+"Wǒ yǐwéi tā yào mǎi, jiù bǎ wǒ de jiù chē sòngdàole tā jiā.",
+"Tôi tưởng cậu ấy muốn mua, bèn mang chiếc xe cũ của tôi đến nhà cậu ấy."
+],
+[
+"他打开门，看见我和自行车，笑得说不出话来。",
+"Tā dǎkāi mén, kànjiàn wǒ hé zìxíngchē, xiào de shuō bù chū huà lái.",
+"Cậu ấy mở cửa, thấy tôi và chiếc xe, cười không nói nên lời."
+],
+[
+"现在他家门口有两辆要卖的自行车。",
+"Xiànzài tā jiā ménkǒu yǒu liǎng liàng yào mài de zìxíngchē.",
+"Giờ trước cửa nhà cậu ấy có hai chiếc xe đạp cần bán."
+],
+[
+"老师告诉我一个好办法：“卖”比“买”多了上面的“十”，东西多了才要卖。",
+"Lǎoshī gàosu wǒ yī gè hǎo bànfǎ: “mài” bǐ “mǎi” duōle shàngmiàn de “shí”, dōngxi duōle cái yào mài.",
+"Cô giáo bảo tôi một mẹo hay: chữ “bán” hơn chữ “mua” chữ “thập” ở trên, đồ nhiều thì mới phải bán."
+],
+[
+"从那天以后，我再也没看错过。",
+"Cóng nà tiān yǐhòu, wǒ zài yě méi kàncuòguo.",
+"Từ hôm đó tôi không nhìn nhầm lần nào nữa."
+]
+],
+"extra": [
+[
+"短信",
+"duǎnxìn",
+"tin nhắn"
+],
+[
+"以为",
+"yǐwéi",
+"tưởng là"
+],
+[
+"辆",
+"liàng",
+"chiếc (xe)"
+]
+],
+"q": [
+{
+"q": [
+"朋友想做什么？",
+"Péngyou xiǎng zuò shénme?",
+"Bạn ấy muốn làm gì?"
+],
+"o": [
+[
+"买自行车",
+"mǎi zìxíngchē",
+"mua xe đạp"
+],
+[
+"卖自行车",
+"mài zìxíngchē",
+"bán xe đạp"
+],
+[
+"借自行车",
+"jiè zìxíngchē",
+"mượn xe đạp"
+]
+],
+"a": 1
+},
+{
+"q": [
+"“卖”字上面多了什么？",
+"“Mài” zì shàngmiàn duōle shénme?",
+"Chữ “bán” có thêm gì ở trên?"
+],
+"o": [
+[
+"十",
+"shí",
+"chữ thập"
+],
+[
+"人",
+"rén",
+"chữ nhân"
+]
+],
+"a": 0
+}
+],
+"task": "Viết ra hai chữ bạn hay nhìn nhầm và nghĩ một mẹo để phân biệt."
+},
+{
+"id": "h4-ghi-chu",
+"kind": "Bài văn",
+"lv": 4,
+"l": "HSK 4",
+"title": [
+"冰箱上的纸条",
+"Bīngxiāng shang de zhǐtiáo",
+"Những mẩu giấy trên tủ lạnh"
+],
+"s": [
+[
+"我和丈夫工作时间不一样，经常见不到面。",
+"Wǒ hé zhàngfu gōngzuò shíjiān bù yīyàng, jīngcháng jiàn bù dào miàn.",
+"Tôi và chồng giờ làm khác nhau, thường không gặp được nhau."
+],
+[
+"于是，我们开始在冰箱上贴纸条。",
+"Yúshì, wǒmen kāishǐ zài bīngxiāng shang tiē zhǐtiáo.",
+"Thế là chúng tôi bắt đầu dán giấy lên tủ lạnh."
+],
+[
+"刚开始写的都是小事：“牛奶喝完了。”“记得交电费。”",
+"Gāng kāishǐ xiě de dōu shì xiǎoshì: “Niúnǎi hēwán le.” “Jìde jiāo diànfèi.”",
+"Lúc đầu toàn viết chuyện nhỏ: “Hết sữa rồi.” “Nhớ đóng tiền điện.”"
+],
+[
+"后来，内容慢慢变了：“今天会下雨，带伞。”“面条在锅里，别忘了吃。”",
+"Hòulái, nèiróng mànmàn biàn le: “Jīntiān huì xià yǔ, dài sǎn.” “Miàntiáo zài guō lǐ, bié wàngle chī.”",
+"Về sau nội dung dần thay đổi: “Hôm nay có mưa, mang ô nhé.” “Mì trong nồi, đừng quên ăn.”"
+],
+[
+"有一天我心情很差，回到家只看见三个字：“辛苦了。”",
+"Yǒu yī tiān wǒ xīnqíng hěn chà, huídào jiā zhǐ kànjiàn sān gè zì: “Xīnkǔ le.”",
+"Có hôm tâm trạng tôi rất tệ, về đến nhà chỉ thấy ba chữ: “Vất vả rồi.”"
+],
+[
+"我站在冰箱前面，突然觉得一天的烦恼都没有了。",
+"Wǒ zhàn zài bīngxiāng qiánmiàn, tūrán juéde yī tiān de fánnǎo dōu méiyǒu le.",
+"Tôi đứng trước tủ lạnh, bỗng thấy mọi phiền muộn cả ngày tan biến."
+],
+[
+"这些纸条我一张也没扔，都放在一个盒子里。",
+"Zhèxiē zhǐtiáo wǒ yī zhāng yě méi rēng, dōu fàng zài yī gè hézi lǐ.",
+"Những mẩu giấy ấy tôi không vứt tờ nào, đều cất trong một chiếc hộp."
+]
+],
+"extra": [
+[
+"贴",
+"tiē",
+"dán"
+],
+[
+"纸条",
+"zhǐtiáo",
+"mẩu giấy"
+],
+[
+"锅",
+"guō",
+"nồi"
+]
+],
+"q": [
+{
+"q": [
+"他们为什么写纸条？",
+"Tāmen wèi shénme xiě zhǐtiáo?",
+"Vì sao họ viết giấy?"
+],
+"o": [
+[
+"经常见不到面",
+"jīngcháng jiàn bù dào miàn",
+"thường không gặp nhau"
+],
+[
+"没有手机",
+"méiyǒu shǒujī",
+"không có điện thoại"
+],
+[
+"喜欢写字",
+"xǐhuan xiě zì",
+"thích viết chữ"
+]
+],
+"a": 0
+},
+{
+"q": [
+"“我”怎么处理那些纸条？",
+"“Wǒ” zěnme chǔlǐ nàxiē zhǐtiáo?",
+"“Tôi” làm gì với những mẩu giấy?"
+],
+"o": [
+[
+"扔掉了",
+"rēngdiào le",
+"vứt đi"
+],
+[
+"放在盒子里",
+"fàng zài hézi lǐ",
+"cất trong hộp"
+]
+],
+"a": 1
+}
+],
+"task": "Viết hai mẩu giấy nhắn bằng tiếng Trung cho người nhà của bạn."
+},
+{
+"id": "h5-ban-do",
+"kind": "Bài văn",
+"lv": 5,
+"l": "HSK 5",
+"title": [
+"没有地图的旅行",
+"Méiyǒu dìtú de lǚxíng",
+"Chuyến đi không bản đồ"
+],
+"s": [
+[
+"去年秋天，我的手机在火车上没电了。",
+"Qùnián qiūtiān, wǒ de shǒujī zài huǒchē shang méi diàn le.",
+"Mùa thu năm ngoái, điện thoại tôi hết pin trên tàu."
+],
+[
+"到达那座陌生的小城时，我既没有地图，也不知道宾馆在哪儿。",
+"Dàodá nà zuò mòshēng de xiǎo chéng shí, wǒ jì méiyǒu dìtú, yě bù zhīdào bīnguǎn zài nǎr.",
+"Khi đến thành phố nhỏ xa lạ ấy, tôi vừa không có bản đồ, vừa không biết khách sạn ở đâu."
+],
+[
+"我只好向路边卖水果的阿姨打听。",
+"Wǒ zhǐhǎo xiàng lùbiān mài shuǐguǒ de āyí dǎting.",
+"Tôi đành hỏi thăm cô bán hoa quả ven đường."
+],
+[
+"她不但给我指了路，还告诉我哪条街的早饭最地道。",
+"Tā bùdàn gěi wǒ zhǐle lù, hái gàosu wǒ nǎ tiáo jiē de zǎofàn zuì dìdao.",
+"Cô không chỉ chỉ đường mà còn cho tôi biết phố nào có bữa sáng đúng vị nhất."
+],
+[
+"第二天，我干脆把手机留在房间里，随便走，遇到路口就问人。",
+"Dì-èr tiān, wǒ gāncuì bǎ shǒujī liú zài fángjiān lǐ, suíbiàn zǒu, yùdào lùkǒu jiù wèn rén.",
+"Hôm sau, tôi dứt khoát để điện thoại ở phòng, đi tùy thích, gặp ngã rẽ thì hỏi người."
+],
+[
+"就这样，我认识了一位修伞的老人，还在河边听了一下午的戏。",
+"Jiù zhèyàng, wǒ rènshile yī wèi xiū sǎn de lǎorén, hái zài hébiān tīngle yī xiàwǔ de xì.",
+"Cứ thế, tôi quen một cụ già sửa ô, còn ngồi bờ sông nghe hát tuồng cả buổi chiều."
+],
+[
+"地图能告诉我们最近的路，却不能告诉我们最有意思的路。",
+"Dìtú néng gàosu wǒmen zuì jìn de lù, què bù néng gàosu wǒmen zuì yǒu yìsi de lù.",
+"Bản đồ cho ta biết con đường gần nhất, nhưng không cho biết con đường thú vị nhất."
+]
+],
+"extra": [
+[
+"陌生",
+"mòshēng",
+"xa lạ"
+],
+[
+"打听",
+"dǎting",
+"hỏi thăm"
+],
+[
+"地道",
+"dìdao",
+"chính gốc, đúng vị"
+],
+[
+"戏",
+"xì",
+"tuồng, kịch"
+]
+],
+"q": [
+{
+"q": [
+"第二天，“我”为什么没带手机？",
+"Dì-èr tiān, “wǒ” wèi shénme méi dài shǒujī?",
+"Hôm sau vì sao “tôi” không mang điện thoại?"
+],
+"o": [
+[
+"手机丢了",
+"shǒujī diū le",
+"mất điện thoại"
+],
+[
+"想随便走走",
+"xiǎng suíbiàn zǒuzou",
+"muốn đi dạo tùy thích"
+],
+[
+"手机坏了",
+"shǒujī huài le",
+"điện thoại hỏng"
+]
+],
+"a": 1
+},
+{
+"q": [
+"最后一句话是什么意思？",
+"Zuìhòu yī jù huà shì shénme yìsi?",
+"Câu cuối có ý gì?"
+],
+"o": [
+[
+"慢慢走会有意外的收获",
+"mànmàn zǒu huì yǒu yìwài de shōuhuò",
+"đi chậm sẽ có thu hoạch bất ngờ"
+],
+[
+"地图常常有错误",
+"dìtú chángcháng yǒu cuòwù",
+"bản đồ hay sai"
+],
+[
+"旅行应该走最近的路",
+"lǚxíng yīnggāi zǒu zuì jìn de lù",
+"đi du lịch nên đi đường gần nhất"
+]
+],
+"a": 0
+}
+],
+"task": "Viết 5 câu kể một lần bạn bị lạc đường hoặc đi mà không có kế hoạch."
+},
+{
+"id": "h6-do-cu",
+"kind": "Bài viết",
+"lv": 6,
+"l": "HSK 6",
+"title": [
+"扔，还是不扔？",
+"Rēng, háishi bù rēng?",
+"Vứt hay không vứt?"
+],
+"s": [
+[
+"近年来，“少而精”的生活方式越来越受到年轻人的追捧。",
+"Jìn nián lái, “shǎo ér jīng” de shēnghuó fāngshì yuè lái yuè shòudào niánqīng rén de zhuīpěng.",
+"Mấy năm gần đây, lối sống “ít mà chất” ngày càng được người trẻ ưa chuộng."
+],
+[
+"有人一口气扔掉了家里三分之二的东西，声称心情因此轻松了许多。",
+"Yǒu rén yīkǒuqì rēngdiàole jiālǐ sān fēn zhī èr de dōngxi, shēngchēng xīnqíng yīncǐ qīngsōngle xǔduō.",
+"Có người một mạch vứt bỏ hai phần ba đồ đạc trong nhà, nói rằng nhờ thế mà lòng nhẹ hẳn."
+],
+[
+"老一辈则难以理解：东西还能用，凭什么扔？",
+"Lǎo yī bèi zé nányǐ lǐjiě: dōngxi hái néng yòng, píng shénme rēng?",
+"Thế hệ trước thì khó hiểu: đồ còn dùng được, cớ gì phải vứt?"
+],
+[
+"对他们来说，一件旧棉衣不仅仅是衣服，更是艰苦岁月的见证。",
+"Duì tāmen lái shuō, yī jiàn jiù miányī bùjǐnjǐn shì yīfu, gèng shì jiānkǔ suìyuè de jiànzhèng.",
+"Với họ, chiếc áo bông cũ không chỉ là quần áo mà còn là chứng nhân của những năm tháng gian khó."
+],
+[
+"其实，双方争论的并非物品本身，而是如何对待过去。",
+"Qíshí, shuāngfāng zhēnglùn de bìngfēi wùpǐn běnshēn, ér shì rúhé duìdài guòqù.",
+"Thật ra, điều hai bên tranh luận không phải là bản thân đồ vật mà là cách đối xử với quá khứ."
+],
+[
+"与其争论该不该扔，不如先问自己：这件东西，我还需要它，还是只是舍不得那段记忆？",
+"Yǔqí zhēnglùn gāi bù gāi rēng, bùrú xiān wèn zìjǐ: zhè jiàn dōngxi, wǒ hái xūyào tā, háishi zhǐshì shěbude nà duàn jìyì?",
+"Thay vì tranh cãi nên vứt hay không, chi bằng tự hỏi trước: món đồ này mình còn cần, hay chỉ là không nỡ xa ký ức ấy?"
+],
+[
+"倘若是后者，拍张照片，写下它的故事，也许比锁在柜子里更好。",
+"Tǎngruò shì hòuzhě, pāi zhāng zhàopiàn, xiěxià tā de gùshi, yěxǔ bǐ suǒ zài guìzi lǐ gèng hǎo.",
+"Nếu là vế sau, chụp một tấm ảnh, viết lại câu chuyện của nó, có lẽ tốt hơn là khóa trong tủ."
+]
+],
+"extra": [
+[
+"追捧",
+"zhuīpěng",
+"ưa chuộng, săn đón"
+],
+[
+"艰苦",
+"jiānkǔ",
+"gian khổ"
+],
+[
+"见证",
+"jiànzhèng",
+"chứng nhân"
+],
+[
+"倘若",
+"tǎngruò",
+"nếu như"
+]
+],
+"q": [
+{
+"q": [
+"老一辈为什么不愿意扔旧东西？",
+"Lǎo yī bèi wèi shénme bù yuànyì rēng jiù dōngxi?",
+"Vì sao thế hệ trước không muốn vứt đồ cũ?"
+],
+"o": [
+[
+"旧东西很值钱",
+"jiù dōngxi hěn zhíqián",
+"đồ cũ rất có giá"
+],
+[
+"东西还能用，也有回忆",
+"dōngxi hái néng yòng, yě yǒu huíyì",
+"đồ còn dùng được, lại có kỷ niệm"
+],
+[
+"不知道扔在哪儿",
+"bù zhīdào rēng zài nǎr",
+"không biết vứt ở đâu"
+]
+],
+"a": 1
+},
+{
+"q": [
+"作者的建议是什么？",
+"Zuòzhě de jiànyì shì shénme?",
+"Tác giả khuyên gì?"
+],
+"o": [
+[
+"先想清楚自己是否需要",
+"xiān xiǎng qīngchu zìjǐ shìfǒu xūyào",
+"nghĩ rõ xem mình có cần không"
+],
+[
+"把东西都扔掉",
+"bǎ dōngxi dōu rēngdiào",
+"vứt hết đồ"
+],
+[
+"把东西都留下",
+"bǎ dōngxi dōu liúxià",
+"giữ lại tất cả"
+]
+],
+"a": 0
+}
+],
+"task": "Viết 5 câu về một món đồ cũ bạn không nỡ vứt."
+},
+{
+"id": "h4-bien-hieu",
+"kind": "Bài viết",
+"lv": 4,
+"l": "HSK 4",
+"title": [
+"街上的字",
+"Jiē shang de zì",
+"Những chữ trên phố"
+],
+"s": [
+[
+"刚到中国的时候，我听得懂一些话，但是看不懂街上的字。",
+"Gāng dào Zhōngguó de shíhou, wǒ tīng de dǒng yīxiē huà, dànshì kàn bù dǒng jiē shang de zì.",
+"Khi mới đến Trung Quốc, tôi nghe hiểu được ít nhiều nhưng không đọc được chữ trên phố."
+],
+[
+"有一次，我想去银行，却走进了一家宾馆。",
+"Yǒu yī cì, wǒ xiǎng qù yínháng, què zǒujìnle yī jiā bīnguǎn.",
+"Có lần tôi muốn đến ngân hàng mà lại đi vào một khách sạn."
+],
+[
+"服务员笑着问我：“您想住几天？”我的脸一下子就红了。",
+"Fúwùyuán xiàozhe wèn wǒ: “Nín xiǎng zhù jǐ tiān?” Wǒ de liǎn yīxiàzi jiù hóng le.",
+"Nhân viên cười hỏi tôi: “Anh muốn ở mấy ngày ạ?” Mặt tôi đỏ bừng ngay."
+],
+[
+"从那天起，我开始每天认识三个街上的字。",
+"Cóng nà tiān qǐ, wǒ kāishǐ měi tiān rènshi sān gè jiē shang de zì.",
+"Từ hôm đó, mỗi ngày tôi bắt đầu nhận mặt ba chữ trên phố."
+],
+[
+"等公共汽车的时候，我看站牌；吃饭的时候，我看菜单。",
+"Děng gōnggòng qìchē de shíhou, wǒ kàn zhànpái; chīfàn de shíhou, wǒ kàn càidān.",
+"Lúc đợi xe buýt tôi nhìn biển trạm, lúc ăn cơm tôi nhìn thực đơn."
+],
+[
+"不认识的字，我就用手机拍下来，晚上再查词典。",
+"Bù rènshi de zì, wǒ jiù yòng shǒujī pāi xiàlái, wǎnshang zài chá cídiǎn.",
+"Chữ nào không biết, tôi dùng điện thoại chụp lại, tối về tra từ điển."
+],
+[
+"慢慢地，我发现很多字都有相同的部分。",
+"Mànmàn de, wǒ fāxiàn hěn duō zì dōu yǒu xiāngtóng de bùfen.",
+"Dần dần, tôi phát hiện nhiều chữ có phần giống nhau."
+],
+[
+"比如“饭馆”和“饺子”，左边都和“吃”有关系。",
+"Bǐrú “fànguǎn” hé “jiǎozi”, zuǒbian dōu hé “chī” yǒu guānxi.",
+"Ví dụ 饭馆 (quán ăn) và 饺子 (sủi cảo), bên trái đều liên quan đến chuyện ăn."
+],
+[
+"三个月以后，走在同一条街上，我的感觉完全不同了。",
+"Sān gè yuè yǐhòu, zǒu zài tóng yī tiáo jiē shang, wǒ de gǎnjué wánquán bù tóng le.",
+"Ba tháng sau, đi trên cùng con phố ấy, cảm giác của tôi hoàn toàn khác."
+],
+[
+"那些字就像老朋友一样，一个一个地跟我打招呼。",
+"Nàxiē zì jiù xiàng lǎo péngyou yīyàng, yī gè yī gè de gēn wǒ dǎ zhāohu.",
+"Những chữ ấy như bạn cũ, từng chữ một chào tôi."
+]
+],
+"extra": [
+[
+"却",
+"què",
+"lại, nhưng lại"
+],
+[
+"站牌",
+"zhànpái",
+"biển trạm xe"
+],
+[
+"拍",
+"pāi",
+"chụp"
+],
+[
+"相同",
+"xiāngtóng",
+"giống nhau"
+],
+[
+"打招呼",
+"dǎ zhāohu",
+"chào hỏi"
+]
+],
+"q": [
+{
+"q": [
+"他为什么脸红了？",
+"Tā wèi shénme liǎn hóng le?",
+"Vì sao anh ấy đỏ mặt?"
+],
+"o": [
+[
+"走错了地方",
+"zǒucuòle dìfang",
+"đi nhầm chỗ"
+],
+[
+"没带钱",
+"méi dài qián",
+"không mang tiền"
+],
+[
+"说错了话",
+"shuōcuòle huà",
+"nói nhầm"
+]
+],
+"a": 0
+},
+{
+"q": [
+"看到不认识的字，他怎么办？",
+"Kàndào bù rènshi de zì, tā zěnme bàn?",
+"Gặp chữ không biết, anh ấy làm gì?"
+],
+"o": [
+[
+"马上问服务员",
+"mǎshàng wèn fúwùyuán",
+"hỏi nhân viên ngay"
+],
+[
+"用手机拍下来，晚上查",
+"yòng shǒujī pāi xiàlái, wǎnshang chá",
+"chụp lại, tối tra"
+],
+[
+"写在手上",
+"xiě zài shǒu shang",
+"viết lên tay"
+]
+],
+"a": 1
+},
+{
+"q": [
+"他发现了什么？",
+"Tā fāxiànle shénme?",
+"Anh ấy phát hiện ra điều gì?"
+],
+"o": [
+[
+"街上的字太少",
+"jiē shang de zì tài shǎo",
+"chữ trên phố quá ít"
+],
+[
+"很多字有相同的部分",
+"hěn duō zì yǒu xiāngtóng de bùfen",
+"nhiều chữ có phần giống nhau"
+],
+[
+"饺子很好吃",
+"jiǎozi hěn hǎochī",
+"sủi cảo rất ngon"
+]
+],
+"a": 1
+}
+],
+"task": "Kể về ba chữ Hán bạn nhìn thấy gần đây ngoài sách vở: ở đâu, nghĩa là gì, bạn nhớ nó bằng cách nào."
+},
+{
+"id": "h4-cai-ghe",
+"kind": "Truyện",
+"lv": 4,
+"l": "HSK 4",
+"title": [
+"楼梯上的椅子",
+"Lóutī shang de yǐzi",
+"Chiếc ghế ở cầu thang"
+],
+"s": [
+[
+"我们这座楼没有电梯，一共六层。",
+"Wǒmen zhè zuò lóu méiyǒu diàntī, yīgòng liù céng.",
+"Tòa nhà chúng tôi không có thang máy, tất cả sáu tầng."
+],
+[
+"有一天，三楼和四楼之间突然出现了一把旧椅子。",
+"Yǒu yī tiān, sān lóu hé sì lóu zhījiān tūrán chūxiànle yī bǎ jiù yǐzi.",
+"Một hôm, giữa tầng ba và tầng bốn bỗng xuất hiện một chiếc ghế cũ."
+],
+[
+"开始的时候，有人觉得它影响大家走路，想把它扔掉。",
+"Kāishǐ de shíhou, yǒu rén juéde tā yǐngxiǎng dàjiā zǒulù, xiǎng bǎ tā rēngdiào.",
+"Lúc đầu có người thấy nó vướng lối đi, muốn vứt nó đi."
+],
+[
+"可是第二天，椅子上多了一张纸条。",
+"Kěshì dì-èr tiān, yǐzi shang duōle yī zhāng zhǐtiáo.",
+"Nhưng hôm sau, trên ghế có thêm một mẩu giấy."
+],
+[
+"上面写着：“六楼的张奶奶今年八十岁，请让她在这儿休息一下。”",
+"Shàngmiàn xiězhe: “Liù lóu de Zhāng nǎinai jīnnián bāshí suì, qǐng ràng tā zài zhèr xiūxi yīxià.”",
+"Trên đó viết: “Bà Trương tầng sáu năm nay tám mươi tuổi, xin để bà nghỉ chân ở đây một chút.”"
+],
+[
+"从此，再也没有人说要扔椅子了。",
+"Cóngcǐ, zài yě méiyǒu rén shuō yào rēng yǐzi le.",
+"Từ đó không còn ai nói muốn vứt ghế nữa."
+],
+[
+"过了几天，有人在椅子上放了一个软软的垫子。",
+"Guòle jǐ tiān, yǒu rén zài yǐzi shang fàngle yī gè ruǎnruǎn de diànzi.",
+"Mấy hôm sau, có người đặt lên ghế một tấm đệm êm."
+],
+[
+"又过了几天，旁边的墙上多了一盏小灯。",
+"Yòu guòle jǐ tiān, pángbiān de qiáng shang duōle yī zhǎn xiǎo dēng.",
+"Lại mấy hôm nữa, bức tường bên cạnh có thêm một ngọn đèn nhỏ."
+],
+[
+"张奶奶每次坐在那儿，都会跟经过的邻居聊几句。",
+"Zhāng nǎinai měi cì zuò zài nàr, dōu huì gēn jīngguò de línjū liáo jǐ jù.",
+"Mỗi lần ngồi đó, bà Trương đều trò chuyện vài câu với hàng xóm đi qua."
+],
+[
+"以前，我们只知道邻居住几楼；现在，我们知道他们叫什么名字。",
+"Yǐqián, wǒmen zhǐ zhīdào línjū zhù jǐ lóu; xiànzài, wǒmen zhīdào tāmen jiào shénme míngzi.",
+"Trước kia chúng tôi chỉ biết hàng xóm ở tầng mấy, giờ chúng tôi biết họ tên là gì."
+]
+],
+"extra": [
+[
+"楼梯",
+"lóutī",
+"cầu thang"
+],
+[
+"扔",
+"rēng",
+"vứt"
+],
+[
+"纸条",
+"zhǐtiáo",
+"mẩu giấy"
+],
+[
+"垫子",
+"diànzi",
+"tấm đệm"
+],
+[
+"经过",
+"jīngguò",
+"đi qua"
+]
+],
+"q": [
+{
+"q": [
+"椅子为什么放在那儿？",
+"Yǐzi wèi shénme fàng zài nàr?",
+"Vì sao ghế đặt ở đó?"
+],
+"o": [
+[
+"没有人要了",
+"méiyǒu rén yào le",
+"không ai cần nữa"
+],
+[
+"让张奶奶休息",
+"ràng Zhāng nǎinai xiūxi",
+"để bà Trương nghỉ chân"
+],
+[
+"有人在搬家",
+"yǒu rén zài bānjiā",
+"có người đang chuyển nhà"
+]
+],
+"a": 1
+},
+{
+"q": [
+"后来椅子旁边多了什么？",
+"Hòulái yǐzi pángbiān duōle shénme?",
+"Sau đó cạnh ghế có thêm gì?"
+],
+"o": [
+[
+"一盏灯",
+"yī zhǎn dēng",
+"một ngọn đèn"
+],
+[
+"一张桌子",
+"yī zhāng zhuōzi",
+"một cái bàn"
+],
+[
+"一台电视",
+"yī tái diànshì",
+"một chiếc ti vi"
+]
+],
+"a": 0
+},
+{
+"q": [
+"这个故事想说什么？",
+"Zhège gùshi xiǎng shuō shénme?",
+"Câu chuyện muốn nói gì?"
+],
+"o": [
+[
+"旧东西应该扔掉",
+"jiù dōngxi yīnggāi rēngdiào",
+"đồ cũ nên vứt đi"
+],
+[
+"楼里应该有电梯",
+"lóu li yīnggāi yǒu diàntī",
+"trong nhà nên có thang máy"
+],
+[
+"小小的关心能让邻居变亲近",
+"xiǎoxiǎo de guānxīn néng ràng línjū biàn qīnjìn",
+"quan tâm nhỏ làm hàng xóm gần nhau hơn"
+]
+],
+"a": 2
+}
+],
+"task": "Viết 4 đến 5 câu về một việc nhỏ mà hàng xóm hoặc người lạ đã làm cho bạn."
+},
+{
+"id": "h4-nau-com",
+"kind": "Bài văn",
+"lv": 4,
+"l": "HSK 4",
+"title": [
+"周末我来做饭",
+"Zhōumò wǒ lái zuòfàn",
+"Cuối tuần để tôi nấu"
+],
+"s": [
+[
+"工作以后，我差不多每天都叫外卖。",
+"Gōngzuò yǐhòu, wǒ chàbuduō měi tiān dōu jiào wàimài.",
+"Từ khi đi làm, gần như ngày nào tôi cũng gọi đồ ăn ngoài."
+],
+[
+"外卖又快又方便，可是时间长了，我连自己想吃什么都不知道了。",
+"Wàimài yòu kuài yòu fāngbiàn, kěshì shíjiān cháng le, wǒ lián zìjǐ xiǎng chī shénme dōu bù zhīdào le.",
+"Đồ gọi về vừa nhanh vừa tiện, nhưng lâu dần tôi chẳng còn biết mình muốn ăn gì nữa."
+],
+[
+"上个月，我给自己定了一个计划：周末不叫外卖。",
+"Shàng gè yuè, wǒ gěi zìjǐ dìngle yī gè jìhuà: zhōumò bù jiào wàimài.",
+"Tháng trước tôi tự đặt một kế hoạch: cuối tuần không gọi đồ ăn ngoài."
+],
+[
+"第一次做西红柿鸡蛋，我把糖当成了盐。",
+"Dì-yī cì zuò xīhóngshì jīdàn, wǒ bǎ táng dàngchéngle yán.",
+"Lần đầu làm trứng cà chua, tôi nhầm đường thành muối."
+],
+[
+"朋友吃了一口，说：“味道很特别。”然后喝了两杯水。",
+"Péngyou chīle yī kǒu, shuō: “Wèidao hěn tèbié.” Ránhòu hēle liǎng bēi shuǐ.",
+"Bạn tôi ăn một miếng rồi nói: “Vị rất đặc biệt.” Sau đó uống hai cốc nước."
+],
+[
+"我没有放弃，给妈妈打电话，请她一步一步地教我。",
+"Wǒ méiyǒu fàngqì, gěi māma dǎ diànhuà, qǐng tā yī bù yī bù de jiāo wǒ.",
+"Tôi không bỏ cuộc, gọi điện cho mẹ, nhờ mẹ chỉ từng bước một."
+],
+[
+"原来，妈妈做菜从来不看时间，只看颜色、闻味道。",
+"Yuánlái, māma zuò cài cónglái bù kàn shíjiān, zhǐ kàn yánsè, wén wèidao.",
+"Hóa ra mẹ nấu ăn chẳng bao giờ xem giờ, chỉ nhìn màu và ngửi mùi."
+],
+[
+"现在我会做五个菜了，虽然都很简单，但是吃得很放心。",
+"Xiànzài wǒ huì zuò wǔ gè cài le, suīrán dōu hěn jiǎndān, dànshì chī de hěn fàngxīn.",
+"Giờ tôi biết nấu năm món, tuy đều đơn giản nhưng ăn rất yên tâm."
+],
+[
+"更重要的是，每个周末我都有理由给妈妈打一个长长的电话。",
+"Gèng zhòngyào de shì, měi gè zhōumò wǒ dōu yǒu lǐyóu gěi māma dǎ yī gè chángcháng de diànhuà.",
+"Quan trọng hơn là cuối tuần nào tôi cũng có cớ gọi cho mẹ một cuộc thật dài."
+]
+],
+"extra": [
+[
+"外卖",
+"wàimài",
+"đồ ăn giao tận nơi"
+],
+[
+"当成",
+"dàngchéng",
+"tưởng thành"
+],
+[
+"放弃",
+"fàngqì",
+"bỏ cuộc"
+],
+[
+"闻",
+"wén",
+"ngửi"
+],
+[
+"理由",
+"lǐyóu",
+"lý do"
+]
+],
+"q": [
+{
+"q": [
+"他为什么不想再叫外卖？",
+"Tā wèi shénme bù xiǎng zài jiào wàimài?",
+"Vì sao người viết không muốn gọi đồ ăn ngoài nữa?"
+],
+"o": [
+[
+"外卖太贵了",
+"wàimài tài guì le",
+"đồ gọi về quá đắt"
+],
+[
+"他不知道自己想吃什么了",
+"tā bù zhīdào zìjǐ xiǎng chī shénme le",
+"không còn biết mình muốn ăn gì"
+],
+[
+"外卖送得太慢",
+"wàimài sòng de tài màn",
+"giao quá chậm"
+]
+],
+"a": 1
+},
+{
+"q": [
+"朋友为什么喝了两杯水？",
+"Péngyou wèi shénme hēle liǎng bēi shuǐ?",
+"Vì sao người bạn uống hai cốc nước?"
+],
+"o": [
+[
+"菜的味道不对",
+"cài de wèidao bù duì",
+"món ăn sai vị"
+],
+[
+"天气很热",
+"tiānqì hěn rè",
+"trời nóng"
+],
+[
+"他刚跑完步",
+"tā gāng pǎowán bù",
+"vừa chạy bộ xong"
+]
+],
+"a": 0
+},
+{
+"q": [
+"妈妈做菜的时候看什么？",
+"Māma zuò cài de shíhou kàn shénme?",
+"Khi nấu ăn mẹ nhìn gì?"
+],
+"o": [
+[
+"看时间",
+"kàn shíjiān",
+"nhìn giờ"
+],
+[
+"看手机",
+"kàn shǒujī",
+"nhìn điện thoại"
+],
+[
+"看颜色",
+"kàn yánsè",
+"nhìn màu"
+]
+],
+"a": 2
+}
+],
+"task": "Viết cách làm một món ăn đơn giản bằng 5 câu, dùng 先, 然后, 最后."
+},
+{
+"id": "h5-tri-nho",
+"kind": "Bài viết",
+"lv": 5,
+"l": "HSK 5",
+"title": [
+"记得与忘记",
+"Jìde yǔ wàngjì",
+"Nhớ và quên"
+],
+"s": [
+[
+"很多学外语的人都害怕忘记，觉得忘了就等于白学了。",
+"Hěn duō xué wàiyǔ de rén dōu hàipà wàngjì, juéde wàngle jiù děngyú bái xué le.",
+"Nhiều người học ngoại ngữ sợ quên, cho rằng quên rồi thì coi như học uổng."
+],
+[
+"其实，忘记是大脑正常的工作方式。",
+"Qíshí, wàngjì shì dànǎo zhèngcháng de gōngzuò fāngshì.",
+"Thật ra, quên là cách làm việc bình thường của bộ não."
+],
+[
+"十九世纪，德国心理学家艾宾浩斯用自己做实验，记录忘记的速度。",
+"Shíjiǔ shìjì, Déguó xīnlǐxuéjiā Àibīnhàosī yòng zìjǐ zuò shíyàn, jìlù wàngjì de sùdù.",
+"Thế kỷ 19, nhà tâm lý học người Đức Ebbinghaus lấy chính mình làm thí nghiệm, ghi lại tốc độ quên."
+],
+[
+"他发现，刚学完的时候忘得最快，以后会越来越慢。",
+"Tā fāxiàn, gāng xuéwán de shíhou wàng de zuì kuài, yǐhòu huì yuè lái yuè màn.",
+"Ông phát hiện vừa học xong là lúc quên nhanh nhất, về sau chậm dần."
+],
+[
+"因此，与其一次复习三个小时，不如把时间分成几次。",
+"Yīncǐ, yǔqí yī cì fùxí sān gè xiǎoshí, bùrú bǎ shíjiān fēnchéng jǐ cì.",
+"Vì vậy, thay vì ôn một lần ba tiếng, chi bằng chia thời gian ra nhiều lần."
+],
+[
+"每次快要忘记的时候再想起来，记忆就会更牢固。",
+"Měi cì kuàiyào wàngjì de shíhou zài xiǎng qǐlái, jìyì jiù huì gèng láogù.",
+"Mỗi lần sắp quên mà nhớ lại được thì trí nhớ càng chắc."
+],
+[
+"还有一点常常被忽视：看着答案点头，不等于真的会了。",
+"Hái yǒu yī diǎn chángcháng bèi hūshì: kànzhe dá'àn diǎntóu, bù děngyú zhēn de huì le.",
+"Còn một điểm hay bị bỏ qua: nhìn đáp án rồi gật đầu không có nghĩa là thật sự biết."
+],
+[
+"把书合上，自己写出来、说出来，才能知道哪里不会。",
+"Bǎ shū héshàng, zìjǐ xiě chūlái, shuō chūlái, cái néng zhīdào nǎlǐ bù huì.",
+"Gấp sách lại, tự viết ra, nói ra thì mới biết chỗ nào chưa biết."
+],
+[
+"所以，下次忘了一个字，不必难过，这正是复习它的好时机。",
+"Suǒyǐ, xià cì wàngle yī gè zì, bùbì nánguò, zhè zhèng shì fùxí tā de hǎo shíjī.",
+"Cho nên lần sau quên một chữ thì đừng buồn, đó chính là lúc tốt để ôn lại nó."
+]
+],
+"extra": [
+[
+"等于",
+"děngyú",
+"bằng với, tức là"
+],
+[
+"实验",
+"shíyàn",
+"thí nghiệm"
+],
+[
+"与其……不如……",
+"yǔqí…… bùrú……",
+"thay vì… chi bằng…"
+],
+[
+"牢固",
+"láogù",
+"chắc chắn"
+],
+[
+"忽视",
+"hūshì",
+"xem nhẹ, bỏ qua"
+],
+[
+"时机",
+"shíjī",
+"thời cơ"
+]
+],
+"q": [
+{
+"q": [
+"什么时候忘得最快？",
+"Shénme shíhou wàng de zuì kuài?",
+"Khi nào quên nhanh nhất?"
+],
+"o": [
+[
+"刚学完的时候",
+"gāng xuéwán de shíhou",
+"vừa học xong"
+],
+[
+"一个月以后",
+"yī gè yuè yǐhòu",
+"sau một tháng"
+],
+[
+"考试以前",
+"kǎoshì yǐqián",
+"trước khi thi"
+]
+],
+"a": 0
+},
+{
+"q": [
+"作者建议怎么复习？",
+"Zuòzhě jiànyì zěnme fùxí?",
+"Tác giả khuyên ôn thế nào?"
+],
+"o": [
+[
+"一次复习很长时间",
+"yī cì fùxí hěn cháng shíjiān",
+"ôn một lần thật lâu"
+],
+[
+"分成几次复习",
+"fēnchéng jǐ cì fùxí",
+"chia thành nhiều lần"
+],
+[
+"只看答案",
+"zhǐ kàn dá'àn",
+"chỉ nhìn đáp án"
+]
+],
+"a": 1
+},
+{
+"q": [
+"怎样才能知道自己真的会了？",
+"Zěnyàng cái néng zhīdào zìjǐ zhēn de huì le?",
+"Làm sao biết mình thật sự biết?"
+],
+"o": [
+[
+"看着答案点头",
+"kànzhe dá'àn diǎntóu",
+"nhìn đáp án gật đầu"
+],
+[
+"多买几本书",
+"duō mǎi jǐ běn shū",
+"mua thêm vài cuốn sách"
+],
+[
+"合上书自己写和说",
+"héshàng shū zìjǐ xiě hé shuō",
+"gấp sách, tự viết và nói"
+]
+],
+"a": 2
+}
+],
+"task": "Viết 5 câu về cách bạn đang ôn chữ Hán, trong đó có một câu dùng 与其……不如……."
 }
 ]

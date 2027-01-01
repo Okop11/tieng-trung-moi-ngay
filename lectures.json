@@ -1121,6 +1121,170 @@
 ]
 },
 {
+"id": "phuong-vi-2",
+"han": "上",
+"cat": "Ngữ pháp",
+"lv": 2,
+"title": [
+"上、下、里、外",
+"Shàng, xià, lǐ, wài",
+"Chỉ vị trí: trên, dưới, trong, ngoài, trước, sau"
+],
+"secs": [
+{
+"t": "Từ chỉ vị trí đứng sau danh từ",
+"x": "Tiếng Việt nói “trên bàn”, tiếng Trung nói “bàn trên”. Danh từ luôn đứng trước.",
+"f": "danh từ + 上 / 下 / 里 / 外",
+"ex": [
+[
+"桌子上有一本书。",
+"Zhuōzi shang yǒu yī běn shū.",
+"Trên bàn có một quyển sách."
+],
+[
+"猫在椅子下面。",
+"Māo zài yǐzi xiàmiàn.",
+"Con mèo ở dưới ghế."
+],
+[
+"房间里没有人。",
+"Fángjiān lǐ méiyǒu rén.",
+"Trong phòng không có ai."
+]
+]
+},
+{
+"t": "Ba câu hay dùng với vị trí",
+"x": "在 nói đồ vật ở đâu, 有 nói nơi đó có gì, 是 nói cụ thể đó là gì.",
+"f": "vật + 在 + nơi; nơi + 有 + vật; nơi + 是 + vật",
+"ex": [
+[
+"学校在医院旁边。",
+"Xuéxiào zài yīyuàn pángbiān.",
+"Trường học ở cạnh bệnh viện."
+],
+[
+"医院旁边有一个学校。",
+"Yīyuàn pángbiān yǒu yī gè xuéxiào.",
+"Cạnh bệnh viện có một trường học."
+],
+[
+"我家后面是公园。",
+"Wǒ jiā hòumiàn shì gōngyuán.",
+"Sau nhà tôi là công viên."
+]
+]
+},
+{
+"t": "面 và 边",
+"x": "前, 后, 左, 右, 外 đứng một mình thì nên thêm 面 hoặc 边. Trái phải chỉ dùng 边.",
+"f": "前面, 后面, 外面; 左边, 右边, 旁边",
+"ex": [
+[
+"他坐在我前面。",
+"Tā zuò zài wǒ qiánmiàn.",
+"Anh ấy ngồi phía trước tôi."
+],
+[
+"洗手间在右边。",
+"Xǐshǒujiān zài yòubian.",
+"Nhà vệ sinh ở bên phải."
+],
+[
+"外面很冷。",
+"Wàimiàn hěn lěng.",
+"Bên ngoài rất lạnh."
+]
+]
+},
+{
+"t": "Khi nào không thêm 里",
+"x": "Tên nước, tên thành phố không thêm 里 ở sau. Nơi như trường học, công ty thì thêm hay không đều được.",
+"f": "在中国, không nói 在中国里",
+"ex": [
+[
+"我在中国学习。",
+"Wǒ zài Zhōngguó xuéxí.",
+"Tôi học ở Trung Quốc."
+],
+[
+"她在学校吃饭。",
+"Tā zài xuéxiào chīfàn.",
+"Cô ấy ăn cơm ở trường."
+]
+]
+}
+],
+"miss": "Người Việt hay nói 在上桌子 vì nghĩ theo thứ tự “ở trên bàn”. Câu đúng là 在桌子上: 在 đứng đầu, vị trí đứng cuối.",
+"q": [
+{
+"q": [
+"书在＿＿。",
+"Shū zài ＿＿.",
+"Sách ở trên bàn."
+],
+"o": [
+[
+"上桌子",
+"shàng zhuōzi",
+"(sai thứ tự)"
+],
+[
+"桌子上",
+"zhuōzi shang",
+"trên bàn"
+]
+],
+"a": 1
+},
+{
+"q": [
+"医院旁边＿＿一个商店。",
+"Yīyuàn pángbiān ＿＿ yī gè shāngdiàn.",
+"Cạnh bệnh viện có một cửa hàng."
+],
+"o": [
+[
+"有",
+"yǒu",
+"có"
+],
+[
+"在",
+"zài",
+"ở"
+]
+],
+"a": 0
+},
+{
+"q": [
+"我＿＿工作。",
+"Wǒ ＿＿ gōngzuò.",
+"Tôi làm việc ở Việt Nam."
+],
+"o": [
+[
+"在越南里",
+"zài Yuènán lǐ",
+"(thừa 里)"
+],
+[
+"越南在",
+"Yuènán zài",
+"(sai thứ tự)"
+],
+[
+"在越南",
+"zài Yuènán",
+"ở Việt Nam"
+]
+],
+"a": 2
+}
+]
+},
+{
 "id": "de-ba-loai",
 "lv": 3,
 "han": "的",
@@ -2386,6 +2550,1058 @@
 ]
 },
 {
+"id": "ton-tai-3",
+"han": "有",
+"cat": "Ngữ pháp",
+"lv": 3,
+"title": [
+"存现句",
+"Cúnxiànjù",
+"Câu tồn tại: chỗ nào có cái gì"
+],
+"secs": [
+{
+"t": "Nơi chốn đứng đầu câu",
+"x": "Khi muốn tả trong phòng, trên tường có gì, hãy đặt nơi chốn lên đầu và không thêm 在 ở trước.",
+"f": "nơi chốn + 有 + số lượng + danh từ",
+"ex": [
+[
+"桌子上有一杯咖啡。",
+"Zhuōzi shàng yǒu yī bēi kāfēi.",
+"Trên bàn có một cốc cà phê."
+],
+[
+"楼下有一家超市。",
+"Lóu xià yǒu yī jiā chāoshì.",
+"Dưới nhà có một siêu thị."
+]
+]
+},
+{
+"t": "Động từ + 着: nói rõ ở trạng thái nào",
+"x": "Thay 有 bằng động từ + 着 thì người nghe thấy luôn hình ảnh: treo, đặt, đứng, ngồi.",
+"f": "nơi chốn + động từ + 着 + số lượng + danh từ",
+"ex": [
+[
+"墙上挂着一张地图。",
+"Qiáng shàng guàzhe yī zhāng dìtú.",
+"Trên tường treo một tấm bản đồ."
+],
+[
+"门口站着两个人。",
+"Ménkǒu zhànzhe liǎng gè rén.",
+"Ở cửa có hai người đang đứng."
+]
+]
+},
+{
+"t": "Người hoặc vật vừa xuất hiện",
+"x": "Dùng với 来, 走, 开过来. Người mới xuất hiện đứng sau động từ vì người nghe chưa biết là ai.",
+"f": "nơi chốn + động từ + 了 + danh từ",
+"ex": [
+[
+"前面来了一辆车。",
+"Qiánmiàn láile yī liàng chē.",
+"Phía trước có một chiếc xe đi tới."
+],
+[
+"我们班来了一个新同学。",
+"Wǒmen bān láile yī gè xīn tóngxué.",
+"Lớp tôi có một bạn mới đến."
+]
+]
+},
+{
+"t": "So với câu dùng 在",
+"x": "Câu có 在 hỏi vật đã biết nằm ở đâu. Câu tồn tại hỏi chỗ đó có gì.",
+"f": "danh từ đã biết + 在 + nơi chốn",
+"ex": [
+[
+"你的书在桌子上。",
+"Nǐ de shū zài zhuōzi shàng.",
+"Sách của bạn ở trên bàn."
+],
+[
+"桌子上放着几本书。",
+"Zhuōzi shàng fàngzhe jǐ běn shū.",
+"Trên bàn đặt mấy quyển sách."
+]
+]
+}
+],
+"miss": "Người Việt nói “ở trên bàn có” nên hay viết 在桌子上有. Trong câu tồn tại hãy bỏ 在 ở đầu.",
+"q": [
+{
+"q": [
+"“Trên tường treo một bức tranh” nói thế nào?",
+"–",
+"–"
+],
+"o": [
+[
+"墙上挂着一张画儿。",
+"Qiáng shàng guàzhe yī zhāng huàr.",
+"Trên tường treo một bức tranh."
+],
+[
+"一张画儿墙上挂着。",
+"Yī zhāng huàr qiáng shàng guàzhe.",
+"(sai trật tự)"
+]
+],
+"a": 0
+},
+{
+"q": [
+"Muốn hỏi quyển sách của mình ở đâu thì dùng chữ nào?",
+"–",
+"–"
+],
+"o": [
+[
+"有",
+"yǒu",
+"có"
+],
+[
+"在",
+"zài",
+"ở"
+],
+[
+"着",
+"zhe",
+"đang"
+]
+],
+"a": 1
+}
+]
+},
+{
+"id": "kiem-ngu-3",
+"han": "让",
+"cat": "Ngữ pháp",
+"lv": 3,
+"title": [
+"请、让、叫的句子",
+"Qǐng, ràng, jiào de jùzi",
+"Nhờ, bảo, khiến ai làm gì: 请, 让, 叫"
+],
+"secs": [
+{
+"t": "Một người đứng giữa làm hai việc",
+"x": "Trong 妈妈让我学习, chữ 我 vừa là người được bảo, vừa là người học. Trật tự giống tiếng Việt.",
+"f": "A + 让 / 叫 / 请 + B + động từ",
+"ex": [
+[
+"妈妈让我早点儿睡觉。",
+"Māma ràng wǒ zǎo diǎnr shuìjiào.",
+"Mẹ bảo tôi ngủ sớm một chút."
+],
+[
+"老师叫你去办公室。",
+"Lǎoshī jiào nǐ qù bàngōngshì.",
+"Thầy gọi bạn đến văn phòng."
+]
+]
+},
+{
+"t": "请 lịch sự, 叫 thân mật",
+"x": "请 dùng khi mời hoặc nhờ. 让 trung tính, dùng được ở mọi nơi. 叫 hay dùng khi nói chuyện.",
+"f": "",
+"ex": [
+[
+"我想请你帮个忙。",
+"Wǒ xiǎng qǐng nǐ bāng gè máng.",
+"Tôi muốn nhờ bạn giúp một việc."
+],
+[
+"他请我们吃了晚饭。",
+"Tā qǐng wǒmen chīle wǎnfàn.",
+"Anh ấy mời chúng tôi ăn tối."
+]
+]
+},
+{
+"t": "让 còn có nghĩa “khiến, làm cho”",
+"x": "Theo sau là cảm xúc hoặc trạng thái.",
+"f": "điều gì + 让 + người + cảm xúc",
+"ex": [
+[
+"这件事让大家很高兴。",
+"Zhè jiàn shì ràng dàjiā hěn gāoxìng.",
+"Việc này làm mọi người rất vui."
+],
+[
+"他的话让我很生气。",
+"Tā de huà ràng wǒ hěn shēngqì.",
+"Lời anh ấy làm tôi rất giận."
+]
+]
+},
+{
+"t": "Phủ định đặt trước 让",
+"x": "Muốn nói “không cho ai làm gì”, đặt 不 hoặc 没 trước 让.",
+"f": "A + 不让 / 没让 + B + động từ",
+"ex": [
+[
+"医生不让他喝酒。",
+"Yīshēng bù ràng tā hē jiǔ.",
+"Bác sĩ không cho anh ấy uống rượu."
+],
+[
+"爸爸没让我一个人去。",
+"Bàba méi ràng wǒ yī gè rén qù.",
+"Bố không cho tôi đi một mình."
+]
+]
+}
+],
+"miss": "Đừng đặt 不 sau tên người khi muốn nói “không cho”. 医生让他不喝酒 nghe không tự nhiên, hãy nói 医生不让他喝酒.",
+"q": [
+{
+"q": [
+"“Bố không cho em xem tivi” là câu nào?",
+"–",
+"–"
+],
+"o": [
+[
+"爸爸不让弟弟看电视。",
+"Bàba bù ràng dìdi kàn diànshì.",
+"Bố không cho em trai xem tivi."
+],
+[
+"爸爸让不弟弟看电视。",
+"Bàba ràng bù dìdi kàn diànshì.",
+"(sai trật tự)"
+]
+],
+"a": 0
+},
+{
+"q": [
+"这个消息让我很难过。",
+"Zhège xiāoxi ràng wǒ hěn nánguò.",
+"Chữ 让 trong câu này nghĩa là gì?"
+],
+"o": [
+[
+"mời",
+"–",
+"–"
+],
+[
+"làm cho",
+"–",
+"–"
+],
+[
+"nhường",
+"–",
+"–"
+]
+],
+"a": 1
+}
+]
+},
+{
+"id": "you-zai-hai-3",
+"han": "又",
+"cat": "Ngữ pháp",
+"lv": 3,
+"title": [
+"又、再、还",
+"Yòu, zài, hái",
+"“Lại, nữa, còn”: 又, 再, 还"
+],
+"secs": [
+{
+"t": "又: đã lặp lại rồi",
+"x": "Việc đã xảy ra thêm một lần. Cuối câu thường có 了.",
+"f": "又 + động từ + 了",
+"ex": [
+[
+"他今天又迟到了。",
+"Tā jīntiān yòu chídào le.",
+"Hôm nay anh ấy lại đến muộn."
+],
+[
+"我又忘了带钥匙。",
+"Wǒ yòu wàngle dài yàoshi.",
+"Tôi lại quên mang chìa khóa."
+]
+]
+},
+{
+"t": "再: sẽ lặp lại",
+"x": "Việc chưa xảy ra, hay dùng trong lời đề nghị và lời mời.",
+"f": "再 + động từ",
+"ex": [
+[
+"请再说一遍。",
+"Qǐng zài shuō yī biàn.",
+"Xin nói lại một lần nữa."
+],
+[
+"我们明天再来吧。",
+"Wǒmen míngtiān zài lái ba.",
+"Ngày mai chúng ta lại đến nhé."
+]
+]
+},
+{
+"t": "还: vẫn còn, còn thêm",
+"x": "还 nói việc đang tiếp tục, hoặc kể thêm một việc nữa. 还 đứng trước 想, 要, 会.",
+"f": "还 + động từ / 还想 + động từ",
+"ex": [
+[
+"他还在睡觉。",
+"Tā hái zài shuìjiào.",
+"Anh ấy vẫn đang ngủ."
+],
+[
+"我还想去一次北京。",
+"Wǒ hái xiǎng qù yī cì Běijīng.",
+"Tôi còn muốn đi Bắc Kinh một lần nữa."
+]
+]
+},
+{
+"t": "再 còn nghĩa “rồi mới”",
+"x": "Nói việc nào làm trước, việc nào để sau.",
+"f": "先 + việc 1, 再 + việc 2",
+"ex": [
+[
+"先写作业，再看电视。",
+"Xiān xiě zuòyè, zài kàn diànshì.",
+"Làm bài tập trước rồi mới xem tivi."
+],
+[
+"等雨停了再走吧。",
+"Děng yǔ tíngle zài zǒu ba.",
+"Đợi mưa tạnh rồi hãy đi."
+]
+]
+}
+],
+"miss": "Tiếng Việt dùng một chữ “lại” cho cả quá khứ và tương lai. Hãy tự hỏi: đã xảy ra thì dùng 又, chưa xảy ra thì dùng 再.",
+"q": [
+{
+"q": [
+"昨天他＿＿来了。",
+"Zuótiān tā ＿＿ lái le.",
+"Hôm qua anh ấy lại đến."
+],
+"o": [
+[
+"又",
+"yòu",
+"lại (đã xảy ra)"
+],
+[
+"再",
+"zài",
+"lại (chưa xảy ra)"
+]
+],
+"a": 0
+},
+{
+"q": [
+"我＿＿想吃一个。",
+"Wǒ ＿＿ xiǎng chī yī gè.",
+"Tôi còn muốn ăn một cái nữa."
+],
+"o": [
+[
+"又",
+"yòu",
+"lại"
+],
+[
+"再",
+"zài",
+"lại"
+],
+[
+"还",
+"hái",
+"còn"
+]
+],
+"a": 2
+}
+]
+},
+{
+"id": "uoc-luong-3",
+"han": "几",
+"cat": "Ngữ pháp",
+"lv": 3,
+"title": [
+"大概的数字",
+"Dàgài de shùzì",
+"Nói con số ước chừng: 几, 多, 左右, 差不多"
+],
+"secs": [
+{
+"t": "Hai số liền nhau",
+"x": "Nói hai số cạnh nhau là “hai ba, bảy tám”. Không thêm chữ nào ở giữa.",
+"f": "số nhỏ + số lớn + lượng từ",
+"ex": [
+[
+"我等了三四十分钟。",
+"Wǒ děngle sān sìshí fēnzhōng.",
+"Tôi đợi ba bốn mươi phút."
+],
+[
+"教室里有七八个人。",
+"Jiàoshì lǐ yǒu qī bā gè rén.",
+"Trong lớp có bảy tám người."
+]
+]
+},
+{
+"t": "几 là “vài”, không phải lúc nào cũng là “mấy?”",
+"x": "Trong câu kể, 几 chỉ một số nhỏ dưới mười. 十几 là mười mấy, 几十 là mấy chục.",
+"f": "十几 / 几十 + lượng từ",
+"ex": [
+[
+"他有十几本中文书。",
+"Tā yǒu shíjǐ běn Zhōngwén shū.",
+"Anh ấy có mười mấy quyển sách tiếng Trung."
+],
+[
+"公司有几十个人。",
+"Gōngsī yǒu jǐshí gè rén.",
+"Công ty có mấy chục người."
+]
+]
+},
+{
+"t": "多 đặt ở hai chỗ khác nhau",
+"x": "Số tròn chục thì 多 đứng trước lượng từ: 二十多个. Số lẻ dưới mười thì 多 đứng sau lượng từ: 三个多月.",
+"f": "số tròn + 多 + lượng từ; số + lượng từ + 多",
+"ex": [
+[
+"这件衣服两百多块。",
+"Zhè jiàn yīfu liǎngbǎi duō kuài.",
+"Cái áo này hơn hai trăm tệ."
+],
+[
+"我学了三个多月。",
+"Wǒ xuéle sān gè duō yuè.",
+"Tôi học hơn ba tháng."
+]
+]
+},
+{
+"t": "左右 và 差不多",
+"x": "左右 đứng sau con số, 差不多 đứng trước con số.",
+"f": "con số + 左右; 差不多 + con số",
+"ex": [
+[
+"他四十岁左右。",
+"Tā sìshí suì zuǒyòu.",
+"Anh ấy khoảng bốn mươi tuổi."
+],
+[
+"差不多要两个小时。",
+"Chàbuduō yào liǎng gè xiǎoshí.",
+"Mất gần hai tiếng."
+]
+]
+}
+],
+"miss": "Tiếng Việt nói “khoảng 40 tuổi” nên dễ đặt 左右 lên trước. 左右 luôn đứng sau con số.",
+"q": [
+{
+"q": [
+"“Khoảng mười phút” là câu nào?",
+"–",
+"–"
+],
+"o": [
+[
+"左右十分钟",
+"zuǒyòu shí fēnzhōng",
+"(sai trật tự)"
+],
+[
+"十分钟左右",
+"shí fēnzhōng zuǒyòu",
+"khoảng mười phút"
+]
+],
+"a": 1
+},
+{
+"q": [
+"“Hơn ba mươi người” là câu nào?",
+"–",
+"–"
+],
+"o": [
+[
+"三十多个人",
+"sānshí duō gè rén",
+"hơn ba mươi người"
+],
+[
+"三十个多人",
+"sānshí gè duō rén",
+"(sai trật tự)"
+]
+],
+"a": 0
+}
+]
+},
+{
+"id": "doan-am-3",
+"han": "青",
+"cat": "Từ vựng",
+"lv": 3,
+"title": [
+"怎么猜汉字的读音",
+"Zěnme cāi Hànzì de dúyīn",
+"Nhìn chữ lạ đoán được âm đọc"
+],
+"secs": [
+{
+"t": "Một nửa gợi nghĩa, một nửa gợi âm",
+"x": "Hơn nửa số chữ Hán ghép như vậy. Phần nhỏ bên trái thường gợi nghĩa, phần còn lại gợi âm. Bạn đã nghe quen âm thì chỉ cần nhìn phần gợi âm là nhớ ra chữ.",
+"f": "phần gợi nghĩa + phần gợi âm",
+"ex": [
+[
+"妈妈",
+"māma",
+"mẹ: 女 là phụ nữ, 马 (mǎ) gợi âm"
+],
+[
+"请问",
+"qǐngwèn",
+"xin hỏi: 讠 là lời nói, 青 (qīng) gợi âm"
+],
+[
+"饱了",
+"bǎo le",
+"no rồi: 饣 là đồ ăn, 包 (bāo) gợi âm"
+]
+]
+},
+{
+"t": "Nhóm 青: đọc gần qing",
+"x": "Thấy 青 ở bên phải thì thử đọc qing, rồi nhìn phần bên trái để chọn nghĩa.",
+"f": "氵 nước, 日 trời nắng, 忄 lòng, 讠 lời nói, 目 mắt",
+"ex": [
+[
+"水很清。",
+"Shuǐ hěn qīng.",
+"Nước rất trong."
+],
+[
+"今天是晴天。",
+"Jīntiān shì qíngtiān.",
+"Hôm nay trời nắng."
+],
+[
+"我的心情很好。",
+"Wǒ de xīnqíng hěn hǎo.",
+"Tâm trạng tôi rất tốt."
+],
+[
+"请进！",
+"Qǐng jìn!",
+"Mời vào!"
+]
+]
+},
+{
+"t": "Nhóm 包: đọc gần bao, pao",
+"x": "Chân là chạy, tay là ôm, đồ ăn là no.",
+"f": "⻊ chân, 扌 tay, 饣 đồ ăn",
+"ex": [
+[
+"他跑得很快。",
+"Tā pǎo de hěn kuài.",
+"Anh ấy chạy rất nhanh."
+],
+[
+"妈妈抱着孩子。",
+"Māma bàozhe háizi.",
+"Mẹ bế con."
+],
+[
+"我吃饱了。",
+"Wǒ chībǎo le.",
+"Tôi ăn no rồi."
+]
+]
+},
+{
+"t": "Nhóm 方: đọc gần fang",
+"x": "方 đứng một mình đọc fāng. Các chữ có 方 chỉ khác thanh điệu.",
+"f": "户 nhà cửa, 攵 hành động, 讠 lời nói",
+"ex": [
+[
+"我的房间在二楼。",
+"Wǒ de fángjiān zài èr lóu.",
+"Phòng tôi ở tầng hai."
+],
+[
+"把书放在桌子上。",
+"Bǎ shū fàng zài zhuōzi shàng.",
+"Đặt sách lên bàn."
+],
+[
+"记者访问了老师。",
+"Jìzhě fǎngwènle lǎoshī.",
+"Phóng viên phỏng vấn thầy giáo."
+]
+]
+},
+{
+"t": "Khi phần gợi âm không giúp được",
+"x": "Âm cổ đã đổi nên có nhiều chữ lệch hẳn, ví dụ 江 (jiāng) có 工 (gōng). Gặp chữ như vậy thì nhớ cả từ, đừng cố đoán.",
+"f": "đoán trước, rồi nghe lại để kiểm tra",
+"ex": [
+[
+"长江",
+"Cháng Jiāng",
+"sông Trường Giang: 工 đọc gōng nhưng 江 đọc jiāng"
+],
+[
+"等一下",
+"děng yīxià",
+"đợi một chút: 寺 đọc sì nhưng 等 đọc děng"
+]
+]
+}
+],
+"miss": "Phần gợi âm thường chỉ cho biết âm gần đúng, không cho biết thanh điệu. Đoán xong vẫn phải nghe lại.",
+"q": [
+{
+"q": [
+"“晴”和哪个字的读音最像？",
+"“Qíng” hé nǎge zì de dúyīn zuì xiàng?",
+"Chữ 晴 đọc giống chữ nào nhất?"
+],
+"o": [
+[
+"请",
+"qǐng",
+"mời"
+],
+[
+"放",
+"fàng",
+"đặt"
+],
+[
+"跑",
+"pǎo",
+"chạy"
+]
+],
+"a": 0
+},
+{
+"q": [
+"Chữ nào liên quan đến chân?",
+"–",
+"–"
+],
+"o": [
+[
+"抱",
+"bào",
+"ôm, bế"
+],
+[
+"饱",
+"bǎo",
+"no"
+],
+[
+"跑",
+"pǎo",
+"chạy"
+]
+],
+"a": 2
+}
+]
+},
+{
+"id": "chu-giong-3",
+"han": "己",
+"cat": "Từ vựng",
+"lv": 3,
+"title": [
+"长得很像的字",
+"Zhǎng de hěn xiàng de zì",
+"Những cặp chữ dễ nhìn nhầm nhất"
+],
+"secs": [
+{
+"t": "Khác nhau một nét",
+"x": "Nhìn kỹ đúng một chỗ khác nhau, đừng nhìn cả chữ.",
+"f": "chỗ khác = nét đầu, nét cuối hoặc nét chấm",
+"ex": [
+[
+"我买一本书。",
+"Wǒ mǎi yī běn shū.",
+"Tôi mua một quyển sách. (买 mua: không có 十 ở trên)"
+],
+[
+"他卖水果。",
+"Tā mài shuǐguǒ.",
+"Anh ấy bán hoa quả. (卖 bán: có 十 ở trên)"
+],
+[
+"今天天气很好。",
+"Jīntiān tiānqì hěn hǎo.",
+"Hôm nay thời tiết đẹp. (天 trời: nét trên không nhô)"
+],
+[
+"我丈夫是医生。",
+"Wǒ zhàngfu shì yīshēng.",
+"Chồng tôi là bác sĩ. (夫 chồng: nét dọc nhô lên)"
+]
+]
+},
+{
+"t": "Khác phần bên trái",
+"x": "Nửa phải giống hệt nhau, nhìn bên trái để biết nghĩa.",
+"f": "目 mắt, 日 mặt trời, 氵 nước, 讠 lời nói",
+"ex": [
+[
+"他的眼睛很大。",
+"Tā de yǎnjing hěn dà.",
+"Mắt anh ấy rất to. (睛 có 目 là mắt)"
+],
+[
+"明天是晴天。",
+"Míngtiān shì qíngtiān.",
+"Mai trời nắng. (晴 có 日 là mặt trời)"
+],
+[
+"我在等你。",
+"Wǒ zài děng nǐ.",
+"Tôi đang đợi bạn. (等 có ⺮ ở trên)"
+],
+[
+"他对我特别好。",
+"Tā duì wǒ tèbié hǎo.",
+"Anh ấy đối với tôi rất tốt. (特 có 牛 bên trái)"
+]
+]
+},
+{
+"t": "Khác ở miệng mở hay đóng",
+"x": "已, 己: chỗ trống bên trái mở nhiều hay ít.",
+"f": "己 mở hẳn, 已 mở một nửa",
+"ex": [
+[
+"我自己做。",
+"Wǒ zìjǐ zuò.",
+"Tôi tự làm. (己 mở hẳn)"
+],
+[
+"他已经走了。",
+"Tā yǐjīng zǒu le.",
+"Anh ấy đi rồi. (已 mở một nửa)"
+]
+]
+},
+{
+"t": "Khác phần bên trong",
+"x": "Khung giống nhau, nhìn phần ở trong hoặc ở dưới.",
+"f": "门 cửa + 口, 耳, 日",
+"ex": [
+[
+"我问老师。",
+"Wǒ wèn lǎoshī.",
+"Tôi hỏi cô giáo. (问 có 口 là miệng)"
+],
+[
+"你听新闻了吗？",
+"Nǐ tīng xīnwén le ma?",
+"Bạn nghe tin tức chưa? (闻 có 耳 là tai)"
+],
+[
+"你有时间吗？",
+"Nǐ yǒu shíjiān ma?",
+"Bạn có thời gian không? (间 có 日 là mặt trời)"
+]
+]
+},
+{
+"t": "Khác tổng thể nhưng thoáng nhìn giống",
+"x": "Các cặp này hay lẫn khi đọc nhanh.",
+"f": "nhìn phần dưới trước",
+"ex": [
+[
+"我喜欢喝茶。",
+"Wǒ xǐhuan hē chá.",
+"Tôi thích uống trà. (茶 ở giữa là 人)"
+],
+[
+"这道菜很好吃。",
+"Zhè dào cài hěn hǎochī.",
+"Món này rất ngon. (菜 dưới là 采)"
+],
+[
+"老人坐在这儿。",
+"Lǎorén zuò zài zhèr.",
+"Cụ già ngồi ở đây. (老 dưới là 匕)"
+],
+[
+"我考试考得很好。",
+"Wǒ kǎoshì kǎo de hěn hǎo.",
+"Tôi thi rất tốt. (考 dưới là nét gập)"
+]
+]
+}
+],
+"miss": "Đừng học hai chữ giống nhau tách rời. Viết chúng cạnh nhau, khoanh chỗ khác, rồi đặt mỗi chữ vào một câu. Trang Mặt chữ có bài Soi chữ sai để luyện tiếp.",
+"q": [
+{
+"q": [
+"我＿＿经吃饭了。",
+"Wǒ ＿＿jīng chīfàn le.",
+"Tôi ăn cơm rồi."
+],
+"o": [
+[
+"己",
+"jǐ",
+"bản thân"
+],
+[
+"已",
+"yǐ",
+"đã"
+]
+],
+"a": 1
+},
+{
+"q": [
+"我没有钱＿＿这件衣服。",
+"Wǒ méiyǒu qián ＿＿ zhè jiàn yīfu.",
+"Tôi không có tiền mua cái áo này."
+],
+"o": [
+[
+"买",
+"mǎi",
+"mua"
+],
+[
+"卖",
+"mài",
+"bán"
+]
+],
+"a": 0
+},
+{
+"q": [
+"我想＿＿你一个问题。",
+"Wǒ xiǎng ＿＿ nǐ yī gè wèntí.",
+"Tôi muốn hỏi bạn một câu."
+],
+"o": [
+[
+"闻",
+"wén",
+"nghe, ngửi"
+],
+[
+"间",
+"jiān",
+"gian, khoảng"
+],
+[
+"问",
+"wèn",
+"hỏi"
+]
+],
+"a": 2
+}
+]
+},
+{
+"id": "li-hop-3",
+"han": "觉",
+"cat": "Ngữ pháp",
+"lv": 3,
+"title": [
+"离合词",
+"Líhécí",
+"Động từ tách được: 见面, 睡觉, 帮忙"
+],
+"secs": [
+{
+"t": "Một từ nhưng có hai mảnh",
+"x": "Những từ này gồm một động từ và một danh từ. Dịch ra tiếng Việt chỉ là một từ nên dễ quên là tách được.",
+"f": "见 + 面, 睡 + 觉, 帮 + 忙, 生 + 气, 散 + 步",
+"ex": [
+[
+"我们明天见面吧。",
+"Wǒmen míngtiān jiànmiàn ba.",
+"Mai chúng ta gặp nhau nhé."
+],
+[
+"他每天十点睡觉。",
+"Tā měi tiān shí diǎn shuìjiào.",
+"Anh ấy ngày nào cũng ngủ lúc mười giờ."
+],
+[
+"别生气了。",
+"Bié shēngqì le.",
+"Đừng giận nữa."
+]
+]
+},
+{
+"t": "了, 过 và thời gian chen vào giữa",
+"x": "Mảnh đầu là động từ thật, nên 了, 过, số lần, thời gian đều đứng ngay sau nó.",
+"f": "động từ + 了 / 过 + số lần, thời gian + danh từ",
+"ex": [
+[
+"我们见过一次面。",
+"Wǒmen jiànguo yī cì miàn.",
+"Chúng tôi đã gặp nhau một lần."
+],
+[
+"我睡了九个小时觉。",
+"Wǒ shuìle jiǔ gè xiǎoshí jiào.",
+"Tôi ngủ chín tiếng."
+],
+[
+"晚饭以后他们散了一会儿步。",
+"Wǎnfàn yǐhòu tāmen sànle yīhuìr bù.",
+"Sau bữa tối họ đi dạo một lát."
+]
+]
+},
+{
+"t": "Người đứng ở đâu",
+"x": "Không đặt người ở sau. Dùng 跟 hoặc 给 đặt trước, hoặc chen người + 的 vào giữa.",
+"f": "跟 + người + 见面; 帮 + người + 的忙; 生 + người + 的气",
+"ex": [
+[
+"我想跟老师见面。",
+"Wǒ xiǎng gēn lǎoshī jiànmiàn.",
+"Tôi muốn gặp cô giáo."
+],
+[
+"你能帮我一个忙吗？",
+"Nǐ néng bāng wǒ yī gè máng ma?",
+"Bạn giúp tôi một việc được không?"
+],
+[
+"她还在生我的气。",
+"Tā hái zài shēng wǒ de qì.",
+"Cô ấy vẫn đang giận tôi."
+]
+]
+},
+{
+"t": "Lặp lại thì chỉ lặp mảnh đầu",
+"x": "Muốn nói “một chút, thử xem” thì lặp động từ.",
+"f": "AAB: 散散步, 聊聊天, 帮帮忙",
+"ex": [
+[
+"我们去公园散散步吧。",
+"Wǒmen qù gōngyuán sànsan bù ba.",
+"Mình ra công viên đi dạo chút đi."
+],
+[
+"周末我喜欢跟朋友聊聊天。",
+"Zhōumò wǒ xǐhuan gēn péngyou liáoliao tiān.",
+"Cuối tuần tôi thích trò chuyện với bạn."
+]
+]
+}
+],
+"miss": "Lỗi hay gặp nhất là 我见面他 và 我帮忙你. Câu đúng: 我跟他见面, 我帮你 hoặc 我帮你的忙. Phần Sửa lỗi người Việt hay sai có nhóm luyện riêng cho loại từ này.",
+"q": [
+{
+"q": [
+"昨天我＿＿。",
+"Zuótiān wǒ ＿＿.",
+"Hôm qua tôi đã gặp anh ấy."
+],
+"o": [
+[
+"见面他了",
+"jiànmiàn tā le",
+"(sai)"
+],
+[
+"跟他见面了",
+"gēn tā jiànmiàn le",
+"đã gặp anh ấy"
+]
+],
+"a": 1
+},
+{
+"q": [
+"我们＿＿。",
+"Wǒmen ＿＿.",
+"Chúng tôi đã gặp nhau ba lần."
+],
+"o": [
+[
+"见过三次面",
+"jiànguo sān cì miàn",
+"gặp nhau ba lần"
+],
+[
+"见面过三次",
+"jiànmiàn guo sān cì",
+"(sai)"
+]
+],
+"a": 0
+},
+{
+"q": [
+"吃完饭，我们去＿＿吧。",
+"Chīwán fàn, wǒmen qù ＿＿ ba.",
+"Ăn xong mình đi dạo nhé."
+],
+"o": [
+[
+"散步散步",
+"sànbù sànbù",
+"(sai)"
+],
+[
+"散步步",
+"sànbù bù",
+"(sai)"
+],
+[
+"散散步",
+"sànsan bù",
+"đi dạo một chút"
+]
+],
+"a": 2
+}
+]
+},
+{
 "id": "cau-truc-de-hsk4",
 "lv": 4,
 "han": "考",
@@ -3279,6 +4495,527 @@
 ]
 },
 {
+"id": "ba-nang-cao-4",
+"han": "把",
+"cat": "Ngữ pháp",
+"lv": 4,
+"title": [
+"把字句的四种用法",
+"Bǎ zì jù de sì zhǒng yòngfǎ",
+"Câu chữ 把 nâng cao: 成, 到, 给, 得"
+],
+"secs": [
+{
+"t": "Đổi cái này thành cái khác",
+"x": "Dùng 成 sau động từ: dịch thành, coi thành, viết thành.",
+"f": "把 A + động từ + 成 + B",
+"ex": [
+[
+"请把这段话翻译成中文。",
+"Qǐng bǎ zhè duàn huà fānyì chéng Zhōngwén.",
+"Hãy dịch đoạn này sang tiếng Trung."
+],
+[
+"我把“大”看成了“太”。",
+"Wǒ bǎ “dà” kànchéngle “tài”.",
+"Tôi nhìn 大 thành 太."
+]
+]
+},
+{
+"t": "Chuyển vật đến một chỗ",
+"x": "Dùng 到 hoặc 在 sau động từ.",
+"f": "把 A + động từ + 到 / 在 + nơi chốn",
+"ex": [
+[
+"你把椅子搬到外面去吧。",
+"Nǐ bǎ yǐzi bāndào wàimiàn qù ba.",
+"Bạn chuyển ghế ra ngoài đi."
+],
+[
+"他把名字写在第一页。",
+"Tā bǎ míngzi xiě zài dì-yī yè.",
+"Anh ấy viết tên ở trang đầu."
+]
+]
+},
+{
+"t": "Chuyển vật đến một người",
+"x": "Dùng 给 sau động từ.",
+"f": "把 A + động từ + 给 + người",
+"ex": [
+[
+"别忘了把钱还给他。",
+"Bié wàngle bǎ qián huán gěi tā.",
+"Đừng quên trả tiền cho anh ấy."
+],
+[
+"我已经把材料发给经理了。",
+"Wǒ yǐjīng bǎ cáiliào fā gěi jīnglǐ le.",
+"Tôi đã gửi tài liệu cho giám đốc rồi."
+]
+]
+},
+{
+"t": "Kết quả ra sao",
+"x": "Sau động từ phải có thêm gì đó: kết quả, mức độ, hoặc động từ lặp lại.",
+"f": "把 A + động từ + 得 / 完 / 一下",
+"ex": [
+[
+"她把房间打扫得很干净。",
+"Tā bǎ fángjiān dǎsǎo de hěn gānjìng.",
+"Cô ấy dọn phòng rất sạch."
+],
+[
+"把问题再检查一下。",
+"Bǎ wèntí zài jiǎnchá yīxià.",
+"Kiểm tra lại câu hỏi một chút."
+]
+]
+}
+],
+"miss": "Câu chữ 把 không kết thúc bằng một động từ trơ trọi. 不, 没, 想, 应该 đứng trước 把, không đứng sau.",
+"q": [
+{
+"q": [
+"Câu nào đúng?",
+"–",
+"–"
+],
+"o": [
+[
+"我没把作业写完。",
+"Wǒ méi bǎ zuòyè xiěwán.",
+"Tôi chưa viết xong bài tập."
+],
+[
+"我把作业没写完。",
+"Wǒ bǎ zuòyè méi xiěwán.",
+"(sai trật tự)"
+]
+],
+"a": 0
+},
+{
+"q": [
+"请把这本书＿＿小王。",
+"Qǐng bǎ zhè běn shū ＿＿ Xiǎo Wáng.",
+"Hãy trả quyển sách này cho Tiểu Vương."
+],
+"o": [
+[
+"还成",
+"huán chéng",
+"(sai)"
+],
+[
+"还在",
+"huán zài",
+"(sai)"
+],
+[
+"还给",
+"huán gěi",
+"trả cho"
+]
+],
+"a": 2
+}
+]
+},
+{
+"id": "qilai-xiaqu-4",
+"han": "起",
+"cat": "Ngữ pháp",
+"lv": 4,
+"title": [
+"起来、下去、下来、出来",
+"Qǐlái, xiàqù, xiàlái, chūlái",
+"Nghĩa bóng của 起来, 下去, 下来, 出来"
+],
+"secs": [
+{
+"t": "起来: bắt đầu rồi tiếp diễn, hoặc nhận xét",
+"x": "Với động từ và tính từ, 起来 nghĩa là bắt đầu. Với 看, 听, 吃 thì nghĩa là “trông, nghe, ăn có vẻ”.",
+"f": "động từ / tính từ + 起来",
+"ex": [
+[
+"听到这个消息，她笑了起来。",
+"Tīngdào zhège xiāoxi, tā xiàole qǐlái.",
+"Nghe tin này, cô ấy bật cười."
+],
+[
+"这个菜看起来很好吃。",
+"Zhège cài kàn qǐlái hěn hǎochī.",
+"Món này trông rất ngon."
+]
+]
+},
+{
+"t": "下去: tiếp tục về sau",
+"x": "Việc đang làm và sẽ làm tiếp.",
+"f": "động từ + 下去",
+"ex": [
+[
+"虽然很难，但是我要坚持下去。",
+"Suīrán hěn nán, dànshì wǒ yào jiānchí xiàqù.",
+"Tuy rất khó nhưng tôi phải kiên trì tiếp."
+],
+[
+"请你说下去。",
+"Qǐng nǐ shuō xiàqù.",
+"Xin bạn nói tiếp."
+]
+]
+},
+{
+"t": "下来: giữ lại, hoặc từ nhanh về chậm",
+"x": "Ghi lại, nhớ lại để không mất, hoặc trở nên yên, chậm, tối.",
+"f": "động từ / tính từ + 下来",
+"ex": [
+[
+"请把电话号码记下来。",
+"Qǐng bǎ diànhuà hàomǎ jì xiàlái.",
+"Hãy ghi lại số điện thoại."
+],
+[
+"教室里慢慢安静下来了。",
+"Jiàoshì lǐ mànmàn ānjìng xiàlái le.",
+"Trong lớp dần yên lặng lại."
+]
+]
+},
+{
+"t": "出来: nhận ra, làm ra được",
+"x": "Từ không biết thành biết, từ chưa có thành có.",
+"f": "động từ + 出来",
+"ex": [
+[
+"我听出来了，是你的声音。",
+"Wǒ tīng chūlái le, shì nǐ de shēngyīn.",
+"Tôi nghe ra rồi, là giọng của bạn."
+],
+[
+"他想出来一个好办法。",
+"Tā xiǎng chūlái yī gè hǎo bànfǎ.",
+"Anh ấy nghĩ ra một cách hay."
+]
+]
+}
+],
+"miss": "想起来 và 想出来 khác nhau. 想起来 là nhớ lại điều đã biết, 想出来 là nghĩ ra điều mới.",
+"q": [
+{
+"q": [
+"我＿＿了，他叫李明。",
+"Wǒ ＿＿ le, tā jiào Lǐ Míng.",
+"Tôi nhớ ra rồi, anh ấy tên là Lý Minh."
+],
+"o": [
+[
+"想出来",
+"xiǎng chūlái",
+"nghĩ ra điều mới"
+],
+[
+"想起来",
+"xiǎng qǐlái",
+"nhớ lại"
+],
+[
+"想下去",
+"xiǎng xiàqù",
+"nghĩ tiếp"
+]
+],
+"a": 1
+},
+{
+"q": [
+"“Học tiếp” là từ nào?",
+"–",
+"–"
+],
+"o": [
+[
+"学下去",
+"xué xiàqù",
+"học tiếp"
+],
+[
+"学起来",
+"xué qǐlái",
+"khi học, bắt đầu học"
+]
+],
+"a": 0
+}
+]
+},
+{
+"id": "que-jingran-4",
+"han": "却",
+"cat": "Ngữ pháp",
+"lv": 4,
+"title": [
+"却、竟然、到底、千万",
+"Què, jìngrán, dàodǐ, qiānwàn",
+"Phó từ tạo giọng: 却, 竟然, 到底, 千万"
+],
+"secs": [
+{
+"t": "却: nhưng lại",
+"x": "却 đứng sau chủ ngữ, không đứng đầu vế câu. Có thể đi cùng 但是.",
+"f": "chủ ngữ + 却 + động từ",
+"ex": [
+[
+"外面很冷，他却只穿一件衬衫。",
+"Wàimiàn hěn lěng, tā què zhǐ chuān yī jiàn chènshān.",
+"Bên ngoài rất lạnh, anh ấy lại chỉ mặc một chiếc sơ mi."
+],
+[
+"我等了很久，他却没有来。",
+"Wǒ děngle hěn jiǔ, tā què méiyǒu lái.",
+"Tôi đợi rất lâu, anh ấy lại không đến."
+]
+]
+},
+{
+"t": "竟然: không ngờ",
+"x": "Kết quả khác hẳn điều người nói nghĩ.",
+"f": "竟然 + động từ",
+"ex": [
+[
+"这么难的题，他竟然做对了。",
+"Zhème nán de tí, tā jìngrán zuòduì le.",
+"Câu khó thế mà anh ấy lại làm đúng."
+],
+[
+"他竟然忘了自己的生日。",
+"Tā jìngrán wàngle zìjǐ de shēngrì.",
+"Anh ấy quên cả sinh nhật của mình."
+]
+]
+},
+{
+"t": "到底: rốt cuộc",
+"x": "Hỏi dồn để biết câu trả lời thật. Không dùng với câu hỏi có 吗.",
+"f": "到底 + câu hỏi có từ để hỏi, 是不是, 还是",
+"ex": [
+[
+"你到底去不去？",
+"Nǐ dàodǐ qù bù qù?",
+"Rốt cuộc bạn có đi không?"
+],
+[
+"到底是谁说的？",
+"Dàodǐ shì shéi shuō de?",
+"Rốt cuộc là ai nói?"
+]
+]
+},
+{
+"t": "千万: nhất định phải nhớ",
+"x": "Lời dặn tha thiết, thường đi với 别, 不要 hoặc 要.",
+"f": "千万 + 别 / 不要 / 要",
+"ex": [
+[
+"开车的时候千万别看手机。",
+"Kāichē de shíhou qiānwàn bié kàn shǒujī.",
+"Khi lái xe tuyệt đối đừng xem điện thoại."
+],
+[
+"明天的考试千万不要迟到。",
+"Míngtiān de kǎoshì qiānwàn bùyào chídào.",
+"Kỳ thi ngày mai tuyệt đối đừng đến muộn."
+]
+]
+}
+],
+"miss": "Người Việt dịch “nhưng anh ấy” rồi viết 却他. Trật tự đúng là 他却.",
+"q": [
+{
+"q": [
+"Câu nào đúng?",
+"–",
+"–"
+],
+"o": [
+[
+"你到底来吗？",
+"Nǐ dàodǐ lái ma?",
+"(sai, không dùng với 吗)"
+],
+[
+"你到底来不来？",
+"Nǐ dàodǐ lái bù lái?",
+"Rốt cuộc bạn có đến không?"
+]
+],
+"a": 1
+},
+{
+"q": [
+"过马路的时候＿＿要小心。",
+"Guò mǎlù de shíhou ＿＿ yào xiǎoxīn.",
+"Khi qua đường nhất định phải cẩn thận."
+],
+"o": [
+[
+"千万",
+"qiānwàn",
+"nhất định phải"
+],
+[
+"竟然",
+"jìngrán",
+"không ngờ"
+],
+[
+"却",
+"què",
+"nhưng lại"
+]
+],
+"a": 0
+}
+]
+},
+{
+"id": "phan-van-4",
+"han": "难",
+"cat": "Ngữ pháp",
+"lv": 4,
+"title": [
+"反问句和强调",
+"Fǎnwènjù hé qiángdiào",
+"Câu hỏi tu từ và cách nhấn mạnh"
+],
+"secs": [
+{
+"t": "不是……吗？ để nhắc điều đã biết",
+"x": "Người nói không hỏi thật, mà nhắc rằng việc đó là đúng.",
+"f": "不是 + điều đã biết + 吗？",
+"ex": [
+[
+"你不是说今天不来吗？",
+"Nǐ bù shì shuō jīntiān bù lái ma?",
+"Chẳng phải bạn nói hôm nay không đến sao?"
+],
+[
+"我不是告诉过你吗？",
+"Wǒ bù shì gàosuguo nǐ ma?",
+"Chẳng phải tôi đã nói với bạn rồi sao?"
+]
+]
+},
+{
+"t": "难道……吗？ để tỏ ý không tin",
+"x": "Nghĩa thật ngược với mặt chữ.",
+"f": "难道 + câu + 吗？",
+"ex": [
+[
+"难道你不知道吗？",
+"Nándào nǐ bù zhīdào ma?",
+"Lẽ nào bạn không biết?"
+],
+[
+"难道我说错了吗？",
+"Nándào wǒ shuōcuò le ma?",
+"Lẽ nào tôi nói sai?"
+]
+]
+},
+{
+"t": "哪儿, 怎么 để phủ định mạnh",
+"x": "我哪儿知道 nghĩa là “tôi không biết”, không phải hỏi chỗ nào.",
+"f": "哪儿 / 怎么 + động từ",
+"ex": [
+[
+"我哪儿有时间看电影？",
+"Wǒ nǎr yǒu shíjiān kàn diànyǐng?",
+"Tôi làm gì có thời gian xem phim?"
+],
+[
+"这么贵，我怎么买得起？",
+"Zhème guì, wǒ zěnme mǎi de qǐ?",
+"Đắt thế này, tôi mua sao nổi?"
+]
+]
+},
+{
+"t": "非……不可 và 不得不",
+"x": "非……不可 là nhất định phải. 不得不 là đành phải, không còn cách khác.",
+"f": "非 + động từ + 不可; 不得不 + động từ",
+"ex": [
+[
+"今天的工作非做完不可。",
+"Jīntiān de gōngzuò fēi zuòwán bùkě.",
+"Việc hôm nay nhất định phải làm xong."
+],
+[
+"下大雨了，我们不得不回家。",
+"Xià dàyǔ le, wǒmen bùdébù huí jiā.",
+"Mưa to rồi, chúng tôi đành phải về nhà."
+]
+]
+}
+],
+"miss": "Trong bài nghe, gặp 我哪儿知道啊 mà chọn “anh ấy hỏi địa điểm” là sai. Hãy nghe giọng và nghĩ đến nghĩa ngược.",
+"q": [
+{
+"q": [
+"我哪儿有钱啊？",
+"Wǒ nǎr yǒu qián a?",
+"Người nói muốn nói gì?"
+],
+"o": [
+[
+"Tiền tôi ở đâu?",
+"–",
+"–"
+],
+[
+"Tôi không có tiền.",
+"–",
+"–"
+],
+[
+"Tôi có rất nhiều tiền.",
+"–",
+"–"
+]
+],
+"a": 1
+},
+{
+"q": [
+"我不得不去。",
+"Wǒ bùdébù qù.",
+"Câu này muốn nói gì?"
+],
+"o": [
+[
+"đành phải đi",
+"–",
+"–"
+],
+[
+"không được đi",
+"–",
+"–"
+],
+[
+"không muốn đi",
+"–",
+"–"
+]
+],
+"a": 0
+}
+]
+},
+{
 "id": "van-viet-5",
 "han": "则",
 "cat": "Ngữ pháp",
@@ -3575,6 +5312,478 @@
 "人山人海",
 "rénshānrénhǎi",
 "đông như biển người"
+]
+],
+"a": 0
+}
+]
+},
+{
+"id": "nhan-qua-5",
+"han": "致",
+"cat": "Ngữ pháp",
+"lv": 5,
+"title": [
+"表示结果的说法",
+"Biǎoshì jiéguǒ de shuōfǎ",
+"Nói về hậu quả: 导致, 造成, 使得, 以致"
+],
+"secs": [
+{
+"t": "导致: dẫn đến kết quả xấu",
+"x": "Sau 导致 là một việc hoặc một câu ngắn nói kết quả.",
+"f": "nguyên nhân + 导致 + kết quả",
+"ex": [
+[
+"长期熬夜会导致身体出现问题。",
+"Chángqī áoyè huì dǎozhì shēntǐ chūxiàn wèntí.",
+"Thức khuya lâu ngày sẽ khiến cơ thể có vấn đề."
+],
+[
+"大雪导致航班取消。",
+"Dàxuě dǎozhì hángbān qǔxiāo.",
+"Tuyết lớn khiến chuyến bay bị hủy."
+]
+]
+},
+{
+"t": "造成: gây ra",
+"x": "Sau 造成 thường là danh từ: 损失, 影响, 污染, 误会.",
+"f": "造成 + (了) + danh từ",
+"ex": [
+[
+"这场大火造成了很大的损失。",
+"Zhè chǎng dàhuǒ zàochéngle hěn dà de sǔnshī.",
+"Trận hỏa hoạn gây tổn thất rất lớn."
+],
+[
+"他的话造成了一些误会。",
+"Tā de huà zàochéngle yīxiē wùhuì.",
+"Lời anh ấy gây ra vài hiểu lầm."
+]
+]
+},
+{
+"t": "使得: làm cho",
+"x": "Dùng được với cả kết quả tốt và xấu, hay gặp trong văn viết.",
+"f": "sự việc + 使得 + ai / cái gì + thay đổi",
+"ex": [
+[
+"新技术使得工作更加方便。",
+"Xīn jìshù shǐde gōngzuò gèngjiā fāngbiàn.",
+"Công nghệ mới làm công việc tiện hơn."
+],
+[
+"他的努力使得大家很感动。",
+"Tā de nǔlì shǐde dàjiā hěn gǎndòng.",
+"Sự cố gắng của anh ấy làm mọi người cảm động."
+]
+]
+},
+{
+"t": "以致: đến nỗi",
+"x": "Đứng đầu vế sau, nói kết quả không mong muốn của vế trước.",
+"f": "vế 1, 以致 + kết quả xấu",
+"ex": [
+[
+"他走得太急，以致忘了带钥匙。",
+"Tā zǒu de tài jí, yǐzhì wàngle dài yàoshi.",
+"Anh ấy đi vội quá đến nỗi quên mang chìa khóa."
+],
+[
+"雨下得太大，以致比赛停了。",
+"Yǔ xià de tài dà, yǐzhì bǐsài tíng le.",
+"Mưa to quá đến nỗi trận đấu phải dừng."
+]
+]
+}
+],
+"miss": "导致 và 造成 không dùng cho kết quả tốt. Muốn nói “mang lại kết quả tốt” thì dùng 带来 hoặc 使得.",
+"q": [
+{
+"q": [
+"新技术＿＿生活更方便。",
+"Xīn jìshù ＿＿ shēnghuó gèng fāngbiàn.",
+"Công nghệ mới làm cuộc sống tiện hơn."
+],
+"o": [
+[
+"造成",
+"zàochéng",
+"gây ra"
+],
+[
+"使得",
+"shǐde",
+"làm cho"
+],
+[
+"以致",
+"yǐzhì",
+"đến nỗi"
+]
+],
+"a": 1
+},
+{
+"q": [
+"吸烟会＿＿严重的疾病。",
+"Xīyān huì ＿＿ yánzhòng de jíbìng.",
+"Hút thuốc sẽ dẫn đến bệnh nặng."
+],
+"o": [
+[
+"导致",
+"dǎozhì",
+"dẫn đến"
+],
+[
+"以致",
+"yǐzhì",
+"đến nỗi"
+]
+],
+"a": 0
+}
+]
+},
+{
+"id": "nhuong-bo-5",
+"han": "哪",
+"cat": "Ngữ pháp",
+"lv": 5,
+"title": [
+"让步和条件",
+"Ràngbù hé tiáojiàn",
+"Nhượng bộ và điều kiện: 哪怕, 即便, 一旦, 除非"
+],
+"secs": [
+{
+"t": "哪怕 và 即便: cho dù",
+"x": "Nêu tình huống cực đoan, vế sau không thay đổi. 哪怕 là văn nói, 即便 trang trọng hơn.",
+"f": "哪怕 / 即便 + tình huống, 也 + kết quả",
+"ex": [
+[
+"哪怕只有一分钟，我也要见他。",
+"Nǎpà zhǐyǒu yī fēnzhōng, wǒ yě yào jiàn tā.",
+"Cho dù chỉ có một phút, tôi cũng phải gặp anh ấy."
+],
+[
+"即便失败了，也没有什么可后悔的。",
+"Jíbiàn shībài le, yě méiyǒu shénme kě hòuhuǐ de.",
+"Cho dù thất bại cũng chẳng có gì hối hận."
+]
+]
+},
+{
+"t": "一旦: một khi",
+"x": "Việc chưa xảy ra, nhưng hễ xảy ra thì có hậu quả lớn.",
+"f": "一旦 + điều kiện, 就 + kết quả",
+"ex": [
+[
+"一旦签了合同，就不能改了。",
+"Yīdàn qiānle hétong, jiù bù néng gǎi le.",
+"Một khi đã ký hợp đồng thì không sửa được."
+],
+[
+"习惯一旦养成，就很难改变。",
+"Xíguàn yīdàn yǎngchéng, jiù hěn nán gǎibiàn.",
+"Thói quen một khi hình thành thì rất khó đổi."
+]
+]
+},
+{
+"t": "除非: trừ phi",
+"x": "Nêu điều kiện duy nhất. Vế sau thường có 否则 hoặc 才.",
+"f": "除非 + điều kiện, 否则 + kết quả",
+"ex": [
+[
+"除非你道歉，否则他不会原谅你。",
+"Chúfēi nǐ dàoqiàn, fǒuzé tā bù huì yuánliàng nǐ.",
+"Trừ phi bạn xin lỗi, nếu không anh ấy sẽ không tha thứ."
+],
+[
+"除非下大雨，否则比赛不会取消。",
+"Chúfēi xià dàyǔ, fǒuzé bǐsài bù huì qǔxiāo.",
+"Trừ phi mưa to, nếu không trận đấu sẽ không hủy."
+]
+]
+}
+],
+"miss": "哪怕 đi với 也, 一旦 đi với 就. Trong bài điền từ, nhìn chữ ở vế sau là chọn được vế trước.",
+"q": [
+{
+"q": [
+"＿＿失败，我也要试一次。",
+"＿＿ shībài, wǒ yě yào shì yī cì.",
+"Cho dù thất bại tôi cũng muốn thử một lần."
+],
+"o": [
+[
+"哪怕",
+"nǎpà",
+"cho dù"
+],
+[
+"一旦",
+"yīdàn",
+"một khi"
+],
+[
+"除非",
+"chúfēi",
+"trừ phi"
+]
+],
+"a": 0
+},
+{
+"q": [
+"＿＿发现问题，就马上告诉我。",
+"＿＿ fāxiàn wèntí, jiù mǎshàng gàosu wǒ.",
+"Một khi phát hiện vấn đề thì báo tôi ngay."
+],
+"o": [
+[
+"即便",
+"jíbiàn",
+"cho dù"
+],
+[
+"一旦",
+"yīdàn",
+"một khi"
+]
+],
+"a": 1
+}
+]
+},
+{
+"id": "bo-ngu-nang-cao-5",
+"han": "透",
+"cat": "Ngữ pháp",
+"lv": 5,
+"title": [
+"程度补语和可能补语",
+"Chéngdù bǔyǔ hé kěnéng bǔyǔ",
+"Bổ ngữ hay gặp ở HSK5: 透了, 不得了, 不过来, 不起"
+],
+"secs": [
+{
+"t": "Mức độ rất cao sau tính từ",
+"x": "Dùng 极了, 透了, 得不得了, 得要命. 透了 và 要命 thường đi với ý không hay.",
+"f": "tính từ + 极了 / 透了; tính từ + 得 + 不得了",
+"ex": [
+[
+"听到这个消息，他高兴得不得了。",
+"Tīngdào zhège xiāoxi, tā gāoxìng de bùdéliǎo.",
+"Nghe tin này, anh ấy vui khôn tả."
+],
+[
+"今天的运气坏透了。",
+"Jīntiān de yùnqi huài tòu le.",
+"Hôm nay vận may tệ hết chỗ nói."
+]
+]
+},
+{
+"t": "不过来: làm không xuể",
+"x": "Việc quá nhiều, không đủ sức hoặc thời gian.",
+"f": "động từ + 不过来 / 得过来",
+"ex": [
+[
+"客人太多，我一个人忙不过来。",
+"Kèrén tài duō, wǒ yī gè rén máng bù guòlái.",
+"Khách đông quá, mình tôi làm không xuể."
+],
+[
+"这么多书，哪里看得过来？",
+"Zhème duō shū, nǎlǐ kàn de guòlái?",
+"Nhiều sách thế này sao đọc cho xuể?"
+]
+]
+},
+{
+"t": "不起: không đủ tiền hoặc không dám",
+"x": "买不起 là không đủ tiền mua. 对不起, 看不起 đã thành từ riêng.",
+"f": "động từ + 不起 / 得起",
+"ex": [
+[
+"这么贵的房子，我买不起。",
+"Zhème guì de fángzi, wǒ mǎi bù qǐ.",
+"Nhà đắt thế này tôi không mua nổi."
+],
+[
+"别看不起任何人。",
+"Bié kàn bù qǐ rènhé rén.",
+"Đừng coi thường bất cứ ai."
+]
+]
+},
+{
+"t": "不了: không thể",
+"x": "Dùng khi hoàn cảnh không cho phép, hoặc không hết được.",
+"f": "động từ + 不了 / 得了",
+"ex": [
+[
+"明天的聚会我去不了。",
+"Míngtiān de jùhuì wǒ qù bù liǎo.",
+"Buổi gặp mai tôi không đi được."
+],
+[
+"这碗饭太多，我吃不了。",
+"Zhè wǎn fàn tài duō, wǒ chī bù liǎo.",
+"Bát cơm này nhiều quá, tôi ăn không hết."
+]
+]
+}
+],
+"miss": "买不到 là không có hàng để mua, 买不起 là không đủ tiền. Hai câu này rất hay bị lẫn khi dịch “không mua được”.",
+"q": [
+{
+"q": [
+"“Hết vé rồi nên không mua được” dùng từ nào?",
+"–",
+"–"
+],
+"o": [
+[
+"买不起",
+"mǎi bù qǐ",
+"không đủ tiền mua"
+],
+[
+"买不到",
+"mǎi bù dào",
+"không có để mua"
+]
+],
+"a": 1
+},
+{
+"q": [
+"作业太多，我写＿＿。",
+"Zuòyè tài duō, wǒ xiě ＿＿.",
+"Bài tập nhiều quá, tôi viết không xuể."
+],
+"o": [
+[
+"不过来",
+"bù guòlái",
+"không xuể"
+],
+[
+"不起",
+"bù qǐ",
+"không nổi vì thiếu tiền"
+]
+],
+"a": 0
+}
+]
+},
+{
+"id": "sap-xep-5",
+"han": "序",
+"cat": "Kỹ năng thi",
+"lv": 5,
+"title": [
+"怎么读长句子",
+"Zěnme dú cháng jùzi",
+"Đọc câu dài: tìm khung câu trước"
+],
+"secs": [
+{
+"t": "Bước 1: tìm động từ chính",
+"x": "Gạch bỏ phần đứng trước 的, rồi tìm động từ nói chủ ngữ làm gì.",
+"f": "(phần bổ nghĩa 的) + chủ ngữ + động từ + tân ngữ",
+"ex": [
+[
+"每天坚持锻炼的人更健康。",
+"Měi tiān jiānchí duànliàn de rén gèng jiànkāng.",
+"Người ngày nào cũng kiên trì tập thì khỏe hơn."
+],
+[
+"他买了一本介绍中国文化的书。",
+"Tā mǎile yī běn jièshào Zhōngguó wénhuà de shū.",
+"Anh ấy mua một quyển sách giới thiệu văn hóa Trung Quốc."
+]
+]
+},
+{
+"t": "Bước 2: tách phần thời gian, nơi chốn",
+"x": "Cụm có 在, 从, 当……的时候 thường đứng trước và có thể tạm bỏ qua.",
+"f": "当……的时候, khung câu",
+"ex": [
+[
+"当你觉得累的时候，可以听听音乐。",
+"Dāng nǐ juéde lèi de shíhou, kěyǐ tīngting yīnyuè.",
+"Khi thấy mệt bạn có thể nghe nhạc."
+],
+[
+"在老师的帮助下，他进步很快。",
+"Zài lǎoshī de bāngzhù xià, tā jìnbù hěn kuài.",
+"Dưới sự giúp đỡ của thầy, cậu ấy tiến bộ nhanh."
+]
+]
+},
+{
+"t": "Bước 3: nhìn từ nối để đoán ý",
+"x": "然而, 却 báo ý ngược. 因此, 于是 báo kết quả. 此外 báo thêm ý.",
+"f": "từ nối + ý chính",
+"ex": [
+[
+"价格很低，然而质量不错。",
+"Jiàgé hěn dī, rán'ér zhìliàng bùcuò.",
+"Giá rất thấp, thế nhưng chất lượng khá tốt."
+],
+[
+"他没带伞，于是在商店里等雨停。",
+"Tā méi dài sǎn, yúshì zài shāngdiàn lǐ děng yǔ tíng.",
+"Anh ấy không mang ô, thế là đợi mưa tạnh trong cửa hàng."
+]
+]
+}
+],
+"miss": "Đừng dừng lại tra từng chữ lạ. Hãy tìm xong khung câu, đoán nghĩa, rồi mới quay lại chữ chưa biết.",
+"q": [
+{
+"q": [
+"他认识那个正在打电话的女人。",
+"Tā rènshi nàge zhèngzài dǎ diànhuà de nǚrén.",
+"Động từ chính của câu này là gì?"
+],
+"o": [
+[
+"打",
+"dǎ",
+"gọi"
+],
+[
+"认识",
+"rènshi",
+"quen biết"
+]
+],
+"a": 1
+},
+{
+"q": [
+"“然而”后面的意思通常是：",
+"“Rán'ér” hòumiàn de yìsi tōngcháng shì:",
+"Ý sau 然而 thường là:"
+],
+"o": [
+[
+"和前面相反",
+"hé qiánmiàn xiāngfǎn",
+"trái với ý trước"
+],
+[
+"和前面一样",
+"hé qiánmiàn yīyàng",
+"giống ý trước"
 ]
 ],
 "a": 0
